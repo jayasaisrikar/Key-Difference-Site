@@ -1,10 +1,12 @@
 import { chromium } from 'playwright'; import { PNG } from 'pngjs'; import fs from 'node:fs';
-const args = process.argv.slice(2).filter(a => a !== '--site'); const out = args[0]; const only = args[1];
+const args = process.argv.slice(2).filter(a => a !== '--site' && !a.startsWith('--routes=')); const out = args[0]; const only = args[1];
 const m = JSON.parse(fs.readFileSync('snapshots/manifest.json','utf8')).pages;
 // --site compares the main-site pages (src/components/site/index.json) instead of the Wire pages.
 const site = process.argv.includes('--site');
 const list = site ? JSON.parse(fs.readFileSync('src/components/site/index.json','utf8')).pages : JSON.parse(fs.readFileSync('src/components/wire/pages/index.json','utf8'));
-const idx = list.filter(p => !only || p.route === only);
+// --routes=/a/,/b/ compares exactly these routes.
+const routesArg = process.argv.find(a => a.startsWith('--routes='));
+const idx = routesArg ? routesArg.slice(9).split(',').map(route => ({ route, slug: route.replace(/\W+/g, '-').replace(/^-|-$/g, '') || 'home' })) : list.filter(p => !only || p.route === only);
 const b = await chromium.launch();
 async function shot(url, html) {
   const p = await b.newPage({ viewport: { width: 1440, height: 900 } });

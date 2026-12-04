@@ -3,9 +3,9 @@
 import WireNode from '../wire/pages/WireNode.astro';
 import type { LayoutNode } from '../wire/pages/node.ts';
 type Content = { sections: { id: string; hidden: boolean; blocks: { id: string; content: { discriminant: string; value: any } }[] }[] };
-interface Props { layout: LayoutNode[]; content: Content }
-const { layout, content } = Astro.props;
+interface Props { layout: LayoutNode[]; content: Content; transform?: (id: string, html: string) => string }
+const { layout, content, transform } = Astro.props;
 const byId = new Map(layout.map(s => [s.id, s]));
 const sections = content.sections.filter(s => !s.hidden && byId.has(s.id)).map(s => ({ node: byId.get(s.id)!, blocks: new Map(s.blocks.map(b => [b.id, b.content])) }));
 ---
-{sections.map(s => <WireNode node={s.node} blocks={s.blocks} />)}
+{sections.map(s => <WireNode node={s.node} blocks={s.blocks} transform={transform} />)}

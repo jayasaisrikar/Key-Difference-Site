@@ -3,6 +3,9 @@
 // Every other route is still served from its imported snapshot by serveSite().
 import SiteRegion from '../components/site/SiteRegion.astro';
 import { serveSite } from '../lib/site.ts';
+import { liveTransform } from '../lib/live-lists.ts';
+import { renderSingle } from '../lib/render-wp.ts';
+import { getPost } from '../lib/wp.ts';
 
 export const prerender = false;
 
@@ -19,12 +22,19 @@ const path = '/' + (Astro.params.path ?? '').replace(/^\/|\/$/g, '') + (Astro.pa
 const slug = path === '/' ? 'home' : path.replace(/^\/|\/$/g, '').replace(/\//g, '--');
 const layout = pick(pages, `${slug}.layout.json`);
 const content = pick(pageContent, `${slug}.json`);
-if (!layout || !content || layout.route !== path) return serveSite(Astro.request);
+if (!layout || !content || layout.route !== path) {
+  // A one-segment URL that is not a page may be a WordPress blog post (/<post-slug>/).
+  const single = path.match(/^\/([a-z0-9-]+)\/$/i);
+  const post = single ? await getPost(single[1]) : null;
+  if (post) return new Response(renderSingle('post', post), { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=60, stale-while-revalidate=300' } });
+  return serveSite(Astro.request);
+}
 
 // The original <body> is kept as a frame; each marker is replaced by its rebuilt region.
 const parts = layout.frame.split(/<!--kd-region:\d+-->/);
+const transform = await liveTransform(layout.sections);
 const regions = layout.regions.map(r => r.type === 'wp-page'
-  ? { layout: layout.sections, content }
+  ? { layout: layout.sections, content, transform }
   : { layout: pick(templates, `${r.id}.layout.json`)!.sections, content: pick(templateContent, `${r.id}.json`)! });
 const indexing = process.env.KD_ENABLE_INDEXING === '1';
 ---

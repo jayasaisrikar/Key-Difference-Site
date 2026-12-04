@@ -73,6 +73,24 @@ The main pages are built from components too: `/`, `/labs/`, `/media/`, `/lisk/`
 
 Not converted: blog posts and product pages (WordPress post/product templates) and the old draft pages `/home3/`–`/home5/`, `/test/`, `/community/`. The contact/apply forms are QuillForms (a WordPress plugin) and do not work outside WordPress; they need a replacement form.
 
+## 3a-4. Live content from WordPress (blog posts and newsroom)
+
+Blog posts and newsroom press releases are not copied into this project. They are read from the keydifference.com WordPress REST API on each request (cached in memory for 5 minutes), so anything published in WordPress appears here automatically. Pages stay in Keystatic.
+
+| URL | Source |
+| --- | --- |
+| `/newsroom/<slug>/` | Keystatic article if one exists, else WordPress `newsroom` post |
+| `/newsroom/`, `/newsroom/page/<n>/` | WordPress `newsroom` archive |
+| `/<slug>/` (not a page) | WordPress blog post |
+| list on `/wire/newsroom/` (+ "Show More" via `/wire/newsroom/<n>/`) | Keystatic articles, then WordPress `newsroom` |
+| list on `/blog/` | WordPress posts |
+
+- Code: `src/lib/wp.ts` (API client), `src/lib/render-wp.ts` (fills the theme templates in `src/templates/`), `src/lib/live-lists.ts` (lists inside component pages).
+- Settings: `WP_URL` (default `https://keydifference.com`), `WP_NEWSROOM_TYPE` (REST base of the newsroom post type, default `newsroom`), `WP_CACHE_SECONDS` (default 300).
+- The newsroom post type must be exposed in the REST API (`show_in_rest`). The dateline location is read from an ACF field `location` (`acf.location`) if WordPress exposes it; otherwise it is left out.
+- If WordPress is unreachable, archive pages return 503 and single posts 404; pages are unaffected.
+- Local testing without the real API: `npm run mock:wp` (serves `tests/fixtures/wp-*.json` on port 4500), then `WP_URL=http://127.0.0.1:4500 npm run dev`.
+
 ## 3b. Writing newsroom articles
 
 Keystatic → **Newsroom → Newsroom articles**: headline, URL slug, date, location, byline, featured image, SEO description, a draft switch and the article body (headings, bold, links, lists, images). Saved to `content/articles/<slug>.mdoc`.

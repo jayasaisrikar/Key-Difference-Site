@@ -23,7 +23,8 @@
     "extract:wire-pages": "node --experimental-strip-types scripts/extract-wire-pages.ts",
     "diff:wire-pages": "node scripts/diff-wire-pages.mjs",
     "extract:site-pages": "node --experimental-strip-types scripts/extract-site-pages.ts",
-    "diff:site-pages": "node scripts/diff-wire-pages.mjs \"\" \"\" --site"
+    "diff:site-pages": "node scripts/diff-wire-pages.mjs \"\" \"\" --site",
+    "mock:wp": "node --experimental-strip-types tests/mock-wp.ts"
   },
   "dependencies": {
     "astro": "^5.0.0",

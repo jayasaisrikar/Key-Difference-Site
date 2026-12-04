@@ -5,7 +5,7 @@
 import WireLayout from '../../layouts/WireLayout.astro';
 import WireNode from '../../components/wire/pages/WireNode.astro';
 import type { LayoutNode } from '../../components/wire/pages/node.ts';
-import { injectIntoList, listArticles } from '../../lib/articles.ts';
+import { liveTransform } from '../../lib/live-lists.ts';
 import { serveSite } from '../../lib/site.ts';
 
 export const prerender = false;
@@ -18,7 +18,10 @@ const heads = import.meta.glob<string>('../../layouts/wire/pages/*.head.html', {
 const tails = import.meta.glob<string>('../../layouts/wire/pages/*.body-end.html', { eager: true, query: '?raw', import: 'default' });
 const pick = <T,>(all: Record<string, T>, suffix: string) => Object.entries(all).find(([k]) => k.endsWith('/' + suffix))?.[1];
 
-const slug = (Astro.params.slug ?? '').replace(/\/$/, '').replace(/\//g, '--');
+// /wire/newsroom/<n>/ is page n of the newsroom list (fetched by Elementor's "Show More" button).
+const raw = (Astro.params.slug ?? '').replace(/\/$/, '');
+const listPage = raw.match(/^newsroom\/(\d+)$/);
+const slug = listPage ? 'newsroom' : raw.replace(/\//g, '--');
 const layout = pick(layouts, `${slug}.layout.json`);
 const content = pick(contents, `${slug}.json`);
 if (!layout || !content) return serveSite(Astro.request); // anything else under /wire/ stays as imported
@@ -30,9 +33,8 @@ const sections = content.sections.filter(s => !s.hidden && byId.has(s.id)).map(s
   blocks: new Map(s.blocks.map(b => [b.id, b.content])),
 }));
 
-// The newsroom list also shows articles written in Keystatic, first.
-const articles = slug === 'newsroom' ? await listArticles() : [];
-const transform = articles.length ? (_id: string, html: string) => (html.includes('e-loop-item') ? injectIntoList(html, articles, true) : html) : undefined;
+// Post lists on the page show live WordPress content (and Keystatic articles first in the newsroom).
+const transform = await liveTransform(layout.sections, { page: listPage ? Number(listPage[1]) : 1, loopBase: '/wire/newsroom/' });
 ---
 <WireLayout title={content.seo.title} description={content.seo.description} pageId={layout.pageId} bodyClass={layout.bodyClass} shell={layout.shell}
   head={pick(heads, `${slug}.head.html`)} bodyEnd={pick(tails, `${slug}.body-end.html`)}>

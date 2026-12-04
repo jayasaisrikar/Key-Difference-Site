@@ -98,7 +98,7 @@ export default config({
   storage: { kind: 'local' },
   ui: {
     brand: { name: 'KEY Difference' },
-    navigation: { 'Newsroom': ['articles'], 'Wire (components)': ['wireHome', 'wireChrome'], 'Wire pages': Object.keys(wirePageSingletons) as any, 'Main site pages': Object.keys(sitePageSingletons) as any, 'Main site headers & footers': Object.keys(siteTemplateSingletons) as any, 'Imported pages': ['pages', 'releases', 'events'] },
+    navigation: { 'Newsroom': ['articles'], 'Wire (components)': ['wireHome', 'wireChrome'], 'Wire pages': Object.keys(wirePageSingletons) as any, 'Main site pages': Object.keys(sitePageSingletons) as any, 'Main site headers & footers': Object.keys(siteTemplateSingletons) as any, 'Imported pages (not yet rebuilt)': ['pages', 'events'] },
   },
   singletons: {
     ...wirePageSingletons,
@@ -194,8 +194,7 @@ export default config({
         body: fields.markdoc({ label: 'Article', options: { image: { directory: 'public/uploads/articles', publicPath: '/uploads/articles/' } } }),
       },
     }),
-    pages: snapshotCollection('Corporate and Wire pages', 'pages'),
-    releases: snapshotCollection('Imported press releases', 'press-releases'),
+    pages: snapshotCollection('Other imported pages (case studies, products, jobs…)', 'pages'),
     events: snapshotCollection('Imported event pages', 'events'),
   },
 });
