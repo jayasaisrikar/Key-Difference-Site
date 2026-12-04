@@ -1,0 +1,62 @@
+[
+ {
+  "route": "/wire/about-us/",
+  "slug": "about-us",
+  "title": "KEY Difference Wire - About Us"
+ },
+ {
+  "route": "/wire/editorial-guidelines/",
+  "slug": "editorial-guidelines",
+  "title": "KEY Difference Wire - Editorial Guidelines"
+ },
+ {
+  "route": "/wire/events/",
+  "slug": "events",
+  "title": "Events"
+ },
+ {
+  "route": "/wire/newsroom/",
+  "slug": "newsroom",
+  "title": "Newsroom"
+ },
+ {
+  "route": "/wire/pricing/",
+  "slug": "pricing",
+  "title": "KEY Difference Wire - Press Release Packages Pricing"
+ },
+ {
+  "route": "/wire/pricing/key-package-coverage-report/",
+  "slug": "pricing--key-package-coverage-report",
+  "title": "Key Package Coverage Report"
+ },
+ {
+  "route": "/wire/pricing/other-distribution/",
+  "slug": "pricing--other-distribution",
+  "title": "Other Distribution"
+ },
+ {
+  "route": "/wire/pricing/premium-package-coverage-report/",
+  "slug": "pricing--premium-package-coverage-report",
+  "title": "Premium Package Coverage Report"
+ },
+ {
+  "route": "/wire/pricing/select-package-coverage-report/",
+  "slug": "pricing--select-package-coverage-report",
+  "title": "Select Package Coverage Report"
+ },
+ {
+  "route": "/wire/privacy-policy/",
+  "slug": "privacy-policy",
+  "title": "KEY Difference Wire - Privacy Policy"
+ },
+ {
+  "route": "/wire/success-stories/",
+  "slug": "success-stories",
+  "title": "Success Stories"
+ },
+ {
+  "route": "/wire/terms-of-service/",
+  "slug": "terms-of-service",
+  "title": "KEY Difference Wire - Terms of Service"
+ }
+]

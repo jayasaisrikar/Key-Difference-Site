@@ -1,0 +1,41 @@
+---
+// Renders one Elementor element of a Wire page from its layout node (structure) and the Keystatic blocks (content).
+// Containers recurse; editable widgets use the Elementor primitives; everything else keeps its original markup.
+import El from '../../el/El.astro';
+import Heading from '../../el/Heading.astro';
+import Image from '../../el/Image.astro';
+import Button from '../../el/Button.astro';
+import { iconList, type BlockContent, type LayoutNode } from './node.ts';
+
+interface Props { node: LayoutNode; blocks: Map<string, BlockContent>; transform?: (id: string, html: string) => string }
+const { node, blocks, transform } = Astro.props;
+const x = node.extra ?? {};
+const block = blocks.get(node.id);
+const v = block?.value ?? {};
+const kind = node.c ? 'container' : node.kind === 'raw' ? 'raw' : (block?.discriminant ?? 'none');
+const children = node.c ?? [];
+const wrapTag = x.wrap ? x.wrap.split('.')[0] : '';
+const wrapClass = x.wrap ? x.wrap.slice(wrapTag.length + 1) : '';
+const Wrap = wrapTag as any;
+const raw = kind === 'raw' ? (transform ? transform(node.id, node.raw ?? '') : (node.raw ?? '')) : '';
+const list = kind === 'list' ? iconList(x, v.items ?? []) : '';
+const isContainer = kind === 'container';
+const isRaw = kind === 'raw';
+const isHeading = kind === 'heading';
+const isHtml = kind === 'html';
+const isImage = kind === 'image';
+const isButton = kind === 'button';
+const isList = kind === 'list';
+---
+{isContainer && (
+  <El id={node.id} href={x.href} target={x.target}>
+    {x.pre && <Fragment set:html={x.pre} />}
+    {wrapTag ? <Wrap class={wrapClass}>{children.map(child => <Astro.self node={child} blocks={blocks} transform={transform} />)}</Wrap> : children.map(child => <Astro.self node={child} blocks={blocks} transform={transform} />)}
+  </El>
+)}
+{isRaw && <El id={node.id}><Fragment set:html={raw} /></El>}
+{isHeading && <Heading id={node.id} text={v.text} tag={v.tag} href={v.href || undefined} />}
+{isHtml && <El id={node.id}><Fragment set:html={v.html} /></El>}
+{isImage && <Image id={node.id} src={v.src} alt={v.alt} upload={v.upload} href={v.href || undefined} class={x.class} />}
+{isButton && <Button id={node.id} label={v.label} href={v.href || undefined} linkId={x.linkId || undefined} />}
+{isList && <El id={node.id}><Fragment set:html={list} /></El>}

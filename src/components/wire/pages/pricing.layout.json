@@ -1,0 +1,1084 @@
+{
+ "route": "/wire/pricing/",
+ "pageId": "7828",
+ "bodyClass": "wp-singular page-template page-template-elementor_header_footer page page-id-7828 page-parent page-child parent-pageid-7601 wp-theme-astra theme-astra woocommerce-no-js ast-desktop ast-page-builder-template ast-no-sidebar astra-4.11.5 group-blog ast-single-post ast-inherit-site-logo-transparent ast-hfb-header thjmf-theme-astra elementor-page-3299 elementor-default elementor-template-full-width elementor-kit-7 elementor-page elementor-page-7828",
+ "shell": {
+  "open": "<div class=\"ast-container\"><div data-elementor-type=\"wp-page\" data-elementor-id=\"7828\" class=\"elementor elementor-7828\" data-elementor-post-type=\"page\">",
+  "close": "</div></div>"
+ },
+ "sections": [
+  {
+   "id": "6a77cd1",
+   "c": [
+    {
+     "id": "4e1e5d6",
+     "c": [
+      {
+       "id": "eb6fe99",
+       "kind": "heading"
+      },
+      {
+       "id": "05e1294",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "ecc7900",
+       "c": [
+        {
+         "id": "f59cec3",
+         "c": [
+          {
+           "id": "0ffa802",
+           "c": [
+            {
+             "id": "5895d94",
+             "c": [
+              {
+               "id": "f00f034",
+               "c": [
+                {
+                 "id": "1e59c96",
+                 "kind": "heading"
+                },
+                {
+                 "id": "86ab055",
+                 "kind": "html"
+                },
+                {
+                 "id": "4694715",
+                 "kind": "raw",
+                 "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+                },
+                {
+                 "id": "a11103f",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "90a7e8e",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+              },
+              {
+               "id": "14ae484",
+               "kind": "heading"
+              }
+             ]
+            },
+            {
+             "id": "75b1c4e",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+            },
+            {
+             "id": "9897166",
+             "c": [
+              {
+               "id": "b4a9f55",
+               "c": [
+                {
+                 "id": "74b20ab",
+                 "kind": "heading"
+                },
+                {
+                 "id": "582d333",
+                 "kind": "heading"
+                },
+                {
+                 "id": "7989ee4",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "50886cf",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+              },
+              {
+               "id": "2e9f1a4",
+               "kind": "raw",
+               "raw": "<ul class=\"elementor-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Distribution to 10 crypto news outlets, including: <img decoding=\"async\" src=\"/_kd-assets/9e4a1e8dbd5b52ae56043b1cd6b304aa.webp\" alt=\"Times Tabloid Cryptopolitan Bticoin News Coinpaper\" style=\"display: inline;border-radius: 7px;width: 290px;height: auto;margin-top: 7px\" title=\"Pricing 1\"></span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">250+ general media publications included <img decoding=\"async\" src=\"/_kd-assets/81bf5419d8eba3fb25a06ba895c03510.webp\" alt=\"Benzinga CoinMarketCap Binance Square AP\" style=\"display: inline;border-radius: 7px;width: 290px;height: auto;margin-top: 7px\" title=\"Pricing 2\"></span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Featured on the homepage of all news outlets</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Customer support</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">SEO adjustments</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Editorial Assistance</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Comprehensive Reports with Live Links</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Targeted Journalist Outreach</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Up to 5 images included</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Up to 1 embedded video</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "fae0850",
+           "c": [
+            {
+             "id": "0239f9a",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "149158c",
+             "kind": "raw",
+             "raw": "<a rel=\"nofollow\" href=\"/wire/pricing/?utm_source=cp&amp;utm_medium=web&amp;utm_campaign=inlineads3&amp;add-to-cart=9169\" data-quantity=\"1\" data-product_id=\"9169\" class=\"product_type_simple add_to_cart_button ajax_add_to_cart elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Get Started</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>"
+            },
+            {
+             "id": "ffd561f",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "707ded1",
+             "kind": "button",
+             "extra": {
+              "linkId": ""
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "6aabd7c",
+         "c": [
+          {
+           "id": "3b80464",
+           "c": [
+            {
+             "id": "4fb8d83",
+             "c": [
+              {
+               "id": "acacb3b",
+               "c": [
+                {
+                 "id": "1c5f71f",
+                 "kind": "heading"
+                },
+                {
+                 "id": "deb11f8",
+                 "kind": "html"
+                },
+                {
+                 "id": "927f444",
+                 "kind": "raw",
+                 "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+                },
+                {
+                 "id": "bb3b4c6",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "8b49bd4",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+              },
+              {
+               "id": "4efa0cf",
+               "kind": "heading"
+              }
+             ]
+            },
+            {
+             "id": "cfcd4a1",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+            },
+            {
+             "id": "64ba83c",
+             "c": [
+              {
+               "id": "7f020fa",
+               "c": [
+                {
+                 "id": "10b4fe1",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "11a1937",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+              },
+              {
+               "id": "05d82b5",
+               "kind": "raw",
+               "raw": "<ul class=\"elementor-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Distribution to 16 crypto news outlets, including: <img decoding=\"async\" src=\"/_kd-assets/f07c39b841ed023ad9c74ce694aa2cee.webp\" alt=\"The Bitcoin News NewsBTC Cryptopolitan Crypto Wisser Bitcoinist MPost\" style=\"display: inline;border-radius: 7px;width: 290px;height: auto;margin-top: 7px\" title=\"Pricing 3\"></span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">250+ general media publications included <img decoding=\"async\" src=\"/_kd-assets/81bf5419d8eba3fb25a06ba895c03510.webp\" alt=\"Benzinga CoinMarketCap Binance Square AP\" style=\"display: inline;border-radius: 7px;width: 290px;height: auto;margin-top: 7px\" title=\"Pricing 2\"></span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Featured on the homepage of all news outlets</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Customer support</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">SEO adjustments</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Editorial Assistance</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Comprehensive Reports with Live Links</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Targeted Journalist Outreach</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Up to 5 images included</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Up to 1 embedded video</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "b3f3a74",
+           "c": [
+            {
+             "id": "8f1dfc7",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "7ebe5e8",
+             "kind": "raw",
+             "raw": "<a rel=\"nofollow\" href=\"/wire/pricing/?utm_source=cp&amp;utm_medium=web&amp;utm_campaign=inlineads3&amp;add-to-cart=9168\" data-quantity=\"1\" data-product_id=\"9168\" class=\"product_type_simple add_to_cart_button ajax_add_to_cart elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Get Started</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>"
+            },
+            {
+             "id": "4cd2af7",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "9fa8655",
+             "kind": "button",
+             "extra": {
+              "linkId": ""
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "405f392",
+         "c": [
+          {
+           "id": "c1b8e63",
+           "c": [
+            {
+             "id": "bb99fa7",
+             "c": [
+              {
+               "id": "a77db3b",
+               "c": [
+                {
+                 "id": "ea28e3e",
+                 "kind": "heading"
+                },
+                {
+                 "id": "b468e79",
+                 "kind": "html"
+                },
+                {
+                 "id": "a864edc",
+                 "kind": "raw",
+                 "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+                },
+                {
+                 "id": "cf23471",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "3fa852b",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+              },
+              {
+               "id": "e0aa3c2",
+               "kind": "heading"
+              }
+             ]
+            },
+            {
+             "id": "8784d6b",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+            },
+            {
+             "id": "4bd8cc5",
+             "c": [
+              {
+               "id": "9527d2b",
+               "c": [
+                {
+                 "id": "9c165c8",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "5edfbfe",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+              },
+              {
+               "id": "9aedc1e",
+               "kind": "raw",
+               "raw": "<ul class=\"elementor-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Distribution to 12 crypto news outlets, including: <img decoding=\"async\" src=\"/_kd-assets/b69a5783c2eab3881f026f974d4986ea.webp\" alt=\"Cryptopolitan The Coin Republic coincodex Coin Gabbar Bitcoinist AMB Crypto\" style=\"display: inline;border-radius: 7px;width: 290px;height: auto;margin-top: 7px\" title=\"Pricing 5\"></span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">250+ general media publications included <img decoding=\"async\" src=\"/_kd-assets/81bf5419d8eba3fb25a06ba895c03510.webp\" alt=\"Benzinga CoinMarketCap Binance Square AP\" style=\"display: inline;border-radius: 7px;width: 290px;height: auto;margin-top: 7px\" title=\"Pricing 2\"></span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Featured on the homepage of all news outlets</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Customer support</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">SEO adjustments</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Editorial Assistance</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Comprehensive Reports with Live Links</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Targeted Journalist Outreach</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Up to 5 images included</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Up to 1 embedded video</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "8270948",
+           "c": [
+            {
+             "id": "5389a89",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "ecbda47",
+             "kind": "raw",
+             "raw": "<a rel=\"nofollow\" href=\"/wire/pricing/?utm_source=cp&amp;utm_medium=web&amp;utm_campaign=inlineads3&amp;add-to-cart=9167\" data-quantity=\"1\" data-product_id=\"9167\" class=\"product_type_simple add_to_cart_button ajax_add_to_cart elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Get Started</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>"
+            },
+            {
+             "id": "600b75b",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "de828ea",
+             "kind": "button",
+             "extra": {
+              "linkId": ""
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "a4e7503",
+         "c": [
+          {
+           "id": "6c18462",
+           "c": [
+            {
+             "id": "fa52746",
+             "c": [
+              {
+               "id": "e71780e",
+               "c": [
+                {
+                 "id": "5298729",
+                 "kind": "heading"
+                },
+                {
+                 "id": "df4871f",
+                 "kind": "html"
+                },
+                {
+                 "id": "9cf03c5",
+                 "kind": "raw",
+                 "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+                },
+                {
+                 "id": "161d45b",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "f1fd08f",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+              },
+              {
+               "id": "7c54e53",
+               "kind": "heading"
+              }
+             ]
+            },
+            {
+             "id": "e7c01ad",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+            },
+            {
+             "id": "0d679f2",
+             "c": [
+              {
+               "id": "325514d",
+               "c": [
+                {
+                 "id": "2c92f62",
+                 "kind": "heading"
+                },
+                {
+                 "id": "ac52fb6",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "f27a88e",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+              },
+              {
+               "id": "152a349",
+               "kind": "raw",
+               "raw": "<ul class=\"elementor-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Distribution to 10 crypto news outlets, including: <img decoding=\"async\" src=\"/_kd-assets/70089c5762146ee6d1113ce5aafc80fb.webp\" alt=\"Cointelegraph Decrypt Coin Edition Coin Gabbar U Today Hackernoon\" style=\"display: inline;border-radius: 7px;width: 290px;height: auto;margin-top: 7px\" title=\"Pricing 7\"></span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">250+ general media publications included <img decoding=\"async\" src=\"/_kd-assets/81bf5419d8eba3fb25a06ba895c03510.webp\" alt=\"Benzinga CoinMarketCap Binance Square AP\" style=\"display: inline;border-radius: 7px;width: 290px;height: auto;margin-top: 7px\" title=\"Pricing 2\"></span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Featured on the homepage of all news outlets</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Customer support</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">SEO adjustments</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Editorial Assistance</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Comprehensive Reports with Live Links</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Targeted Journalist Outreach</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Up to 5 images included</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Up to 1 embedded video</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "64e8530",
+           "c": [
+            {
+             "id": "aaef3bb",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "b89cf6e",
+             "kind": "raw",
+             "raw": "<a rel=\"nofollow\" href=\"/wire/pricing/?utm_source=cp&amp;utm_medium=web&amp;utm_campaign=inlineads3&amp;add-to-cart=17150\" data-quantity=\"1\" data-product_id=\"17150\" class=\"product_type_simple add_to_cart_button ajax_add_to_cart elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Get Started</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "7368092",
+         "c": [
+          {
+           "id": "0e3b712",
+           "c": [
+            {
+             "id": "30f7329",
+             "c": [
+              {
+               "id": "8aa7256",
+               "c": [
+                {
+                 "id": "76969d9",
+                 "kind": "heading"
+                },
+                {
+                 "id": "4849d71",
+                 "kind": "raw",
+                 "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+                }
+               ]
+              },
+              {
+               "id": "16f8a52",
+               "kind": "heading"
+              }
+             ]
+            },
+            {
+             "id": "24bfc57",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+            },
+            {
+             "id": "43bacae",
+             "c": [
+              {
+               "id": "ffba4d3",
+               "c": [
+                {
+                 "id": "6c9de9a",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "a879cbd",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+              },
+              {
+               "id": "6df035d",
+               "kind": "raw",
+               "raw": "<ul class=\"elementor-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\"><img decoding=\"async\" src=\"/_kd-assets/aefc882459da553e53e2ac77d53c4b54.webp\" alt=\"The Bitcoin News NewsBTC Cryptopolitan Crypto Wisser Bitcoinist MPost\" style=\"display: inline;border-radius: 7px;width: 290px;height: auto;margin-top: 7px\" title=\"Pricing 9\"></span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Customer support</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">SEO adjustments</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Editorial Assistance</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Comprehensive Reports with Live Links</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "4f3f131",
+           "c": [
+            {
+             "id": "dee61df",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "54512d8",
+             "kind": "raw",
+             "raw": "<a rel=\"nofollow\" href=\"/wire/pricing/?utm_source=cp&amp;utm_medium=web&amp;utm_campaign=inlineads3&amp;add-to-cart=18137\" data-quantity=\"1\" data-product_id=\"18137\" class=\"product_type_simple add_to_cart_button ajax_add_to_cart elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Get Started</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>"
+            },
+            {
+             "id": "8e475e0",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "f3de522",
+         "c": [
+          {
+           "id": "7c7da14",
+           "c": [
+            {
+             "id": "05d3211",
+             "c": [
+              {
+               "id": "a07e53b",
+               "c": [
+                {
+                 "id": "ce0346d",
+                 "kind": "heading"
+                },
+                {
+                 "id": "b50bc55",
+                 "kind": "raw",
+                 "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+                }
+               ]
+              },
+              {
+               "id": "53b8b20",
+               "kind": "heading"
+              }
+             ]
+            },
+            {
+             "id": "f7cd5bb",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+            },
+            {
+             "id": "aeae1c1",
+             "c": [
+              {
+               "id": "e7ce2d7",
+               "c": [
+                {
+                 "id": "ba74c9e",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "d5fb115",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+              },
+              {
+               "id": "19b54a1",
+               "kind": "raw",
+               "raw": "<ul class=\"elementor-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\"><img decoding=\"async\" src=\"/_kd-assets/66da213a1d132370b71de3cda8b9dc49.webp\" alt=\"The Bitcoin News NewsBTC Cryptopolitan Crypto Wisser Bitcoinist MPost\" style=\"display: inline;border-radius: 7px;width: 290px;height: auto;margin-top: 7px\" title=\"Pricing 10\"></span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Customer support</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">SEO adjustments</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Editorial Assistance</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Comprehensive Reports with Live Links</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "1f93b9a",
+           "c": [
+            {
+             "id": "8445eb0",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "056de73",
+             "kind": "raw",
+             "raw": "<a rel=\"nofollow\" href=\"/wire/pricing/?utm_source=cp&amp;utm_medium=web&amp;utm_campaign=inlineads3&amp;add-to-cart=18138\" data-quantity=\"1\" data-product_id=\"18138\" class=\"product_type_simple add_to_cart_button ajax_add_to_cart elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Get Started</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>"
+            },
+            {
+             "id": "c193f88",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "90353c9",
+         "c": [
+          {
+           "id": "484188f",
+           "c": [
+            {
+             "id": "c218aa3",
+             "c": [
+              {
+               "id": "dea864a",
+               "c": [
+                {
+                 "id": "f7a741d",
+                 "kind": "heading"
+                },
+                {
+                 "id": "e5e514b",
+                 "kind": "raw",
+                 "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+                }
+               ]
+              },
+              {
+               "id": "41c9c9e",
+               "kind": "heading"
+              }
+             ]
+            },
+            {
+             "id": "2fb930e",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+            },
+            {
+             "id": "edede70",
+             "c": [
+              {
+               "id": "a44260c",
+               "c": [
+                {
+                 "id": "e20f5d5",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "69d7f7b",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+              },
+              {
+               "id": "627d60b",
+               "kind": "raw",
+               "raw": "<ul class=\"elementor-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\"><img decoding=\"async\" src=\"/_kd-assets/3f885f07fca668ed475f3a410d14352b.webp\" alt=\"The Bitcoin News NewsBTC Cryptopolitan Crypto Wisser Bitcoinist MPost\" style=\"display: inline;border-radius: 7px;width: 290px;height: auto;margin-top: 7px\" title=\"Pricing 11\"></span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Customer support</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">SEO adjustments</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Editorial Assistance</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Comprehensive Reports with Live Links</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "c6e3b59",
+           "c": [
+            {
+             "id": "7605f5a",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "303ce70",
+             "kind": "raw",
+             "raw": "<a rel=\"nofollow\" href=\"/wire/pricing/?utm_source=cp&amp;utm_medium=web&amp;utm_campaign=inlineads3&amp;add-to-cart=18139\" data-quantity=\"1\" data-product_id=\"18139\" class=\"product_type_simple add_to_cart_button ajax_add_to_cart elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Get Started</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>"
+            },
+            {
+             "id": "ba0bcdf",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43fff27",
+   "c": [
+    {
+     "id": "487ec99",
+     "kind": "heading"
+    },
+    {
+     "id": "98441d2",
+     "kind": "raw",
+     "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+    },
+    {
+     "id": "eae4f9a",
+     "kind": "html"
+    },
+    {
+     "id": "742021c",
+     "kind": "raw",
+     "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+    },
+    {
+     "id": "dd9ba81",
+     "c": [
+      {
+       "id": "1bc3041",
+       "kind": "button",
+       "extra": {
+        "linkId": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bea4f5f",
+   "c": [
+    {
+     "id": "6f04fb9",
+     "c": [
+      {
+       "id": "31bdd71",
+       "kind": "heading"
+      },
+      {
+       "id": "8155d2a",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "87eaa37",
+       "kind": "heading"
+      },
+      {
+       "id": "a4c533c",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      }
+     ]
+    },
+    {
+     "id": "713baa5",
+     "c": [
+      {
+       "id": "a5354b5",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-image-carousel-wrapper swiper\" role=\"region\" aria-roledescription=\"carousel\" aria-label=\"Image Carousel\" dir=\"rtl\">\n\t\t\t<div class=\"elementor-image-carousel swiper-wrapper swiper-image-stretch\" aria-live=\"off\">\n\t\t\t\t\t\t\t\t<div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/464babc98c1b01eef2aec069dde4987a.webp\" alt=\"IM-1\" title=\"Pricing 12\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/ce71487f478711cf32effbec317131e9.webp\" alt=\"logo-news-21\" title=\"Pricing 13\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"3 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/46caf934f4aa707b47142e8ffc6f51ce.webp\" alt=\"logo-news-17\" title=\"Pricing 14\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"4 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/f6b11b413270dd5076943ba3ab505642.webp\" alt=\"CT-1\" title=\"Pricing 15\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"5 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/1804bb19d294b81a6abdf01f7f0cdd64.webp\" alt=\"CD-1\" title=\"Pricing 16\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"6 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/25787a93b35bc682cc3ea4f5d86fa4ee.webp\" alt=\"logo-news-22\" title=\"Pricing 17\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"7 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/e0abf5ef0859f49a458cfb84ba45bada.webp\" alt=\"Bitcoinist-1\" title=\"Pricing 18\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"8 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/2f8214b6946650e981cb1230eb4ae84e.webp\" alt=\"logo-news-13\" title=\"Pricing 19\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"9 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/3367020a3d2e1ffd14175107cb58e645.webp\" alt=\"logo-news-20\" title=\"Pricing 20\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"10 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/89b6ba93b4e6b65ae8b192468f7b8c91.webp\" alt=\"logo-news-19\" title=\"Pricing 21\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"11 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/72188c21aefee5dbfbac9e49e6e0f2cc.webp\" alt=\"logo-news-25\" title=\"Pricing 22\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"12 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/66e8a1fcba17cc35479db56cd31e7181.webp\" alt=\"CMC-l\" title=\"Pricing 23\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"13 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/9672b10421a403e25ebc0c16221ba68a.webp\" alt=\"cryptopolitan\" title=\"Pricing 24\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"14 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/4113bf4c13566ab88d20958bd8d53f7f.webp\" alt=\"the-Cryptonomist\" title=\"Pricing 25\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"15 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/fca9e00f0d1e5fc3f4c4bc45d496733c.webp\" alt=\"mpost\" title=\"Pricing 26\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"16 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/9ccb425774849e2fda52f1417f16d2c9.webp\" alt=\"Coin-Journal\" title=\"Pricing 27\"></figure></div>\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t</div>"
+      },
+      {
+       "id": "48a8813",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-image-carousel-wrapper swiper\" role=\"region\" aria-roledescription=\"carousel\" aria-label=\"Image Carousel\" dir=\"ltr\">\n\t\t\t<div class=\"elementor-image-carousel swiper-wrapper swiper-image-stretch\" aria-live=\"off\">\n\t\t\t\t\t\t\t\t<div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/1446c1541a0001ad207e9f2c04fd8a42.webp\" alt=\"logo-news-27\" title=\"Pricing 28\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/cdb9d096ab0bcb972ebf669b3457100d.webp\" alt=\"logo-news-9\" title=\"Pricing 29\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"3 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/f249699b1d00b986002a4916c4df2013.webp\" alt=\"logo-news-11\" title=\"Pricing 30\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"4 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/7b1587f0c1d39b513c0f07f06e1a77f0.webp\" alt=\"logo-news-1\" title=\"Pricing 31\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"5 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/c503767d28ea90777a35eacadd3cf7ec.webp\" alt=\"logo-news-2\" title=\"Pricing 32\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"6 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/bc26034495efc0ed7fa8b754e130fdbf.webp\" alt=\"logo-news-7\" title=\"Pricing 33\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"7 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/d4b2892174d6540e633d147aa2132301.webp\" alt=\"logo-news-8\" title=\"Pricing 34\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"8 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/26e74db107879356dc92a23459dbcd5f.webp\" alt=\"logo-news-6\" title=\"Pricing 35\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"9 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/a0e69c88ccf3b619132d78455fac1d58.webp\" alt=\"logo-news-5\" title=\"Pricing 36\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"10 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/b3d6ac90ec4b0ef6e3aadaa2e37f60c6.webp\" alt=\"CR-1\" title=\"Pricing 37\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"11 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/cd7e0d9cd7df9bde93ac48023ab1b6bc.webp\" alt=\"BS-l\" title=\"Pricing 38\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"12 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/57a56d9ec5fe2ec8f6394b0441ef6876.webp\" alt=\"logo-news-24\" title=\"Pricing 39\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"13 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/a4b4ccec5ad67548c66d405203ebeaa4.webp\" alt=\"logo-news-3\" title=\"Pricing 40\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"14 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/8aae9f4faf3273c986d43b6a19305159.webp\" alt=\"Coin-Gape\" title=\"Pricing 41\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"15 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/203fcc06702a805850964bf2c9f1c65e.webp\" alt=\"Bitcoin-Insider\" title=\"Pricing 42\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"16 of 16\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/8c6e308901d13e4cef95a80cf6728ee5.webp\" alt=\"invezz\" title=\"Pricing 43\"></figure></div>\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t</div>"
+      },
+      {
+       "id": "a55be29",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-image-carousel-wrapper swiper\" role=\"region\" aria-roledescription=\"carousel\" aria-label=\"Image Carousel\" dir=\"rtl\">\n\t\t\t<div class=\"elementor-image-carousel swiper-wrapper swiper-image-stretch\" aria-live=\"off\">\n\t\t\t\t\t\t\t\t<div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/6655b2caa69d61f9b85c13735f5f7368.webp\" alt=\"logo-news-12\" title=\"Pricing 44\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/2a17aa4fe69d87c419daf12b1591bb1c.webp\" alt=\"logo-news-10\" title=\"Pricing 45\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"3 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/22e4f46cfb5937186bcc0157ab3ebd49.webp\" alt=\"logo-news-4\" title=\"Pricing 46\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"4 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/eba5d15a49982f08cddd6f199a0c824a.webp\" alt=\"logo-news-26\" title=\"Pricing 47\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"5 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/c2899ac315fc15e9d00695d2686ab580.webp\" alt=\"logo-news-15\" title=\"Pricing 48\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"6 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/86d116a6745d8e8758a3643cb36e3be5.webp\" alt=\"logo-news-16\" title=\"Pricing 49\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"7 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/b9503806e3085daddc6fb0adaca8a631.webp\" alt=\"logo-news-23\" title=\"Pricing 50\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"8 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/78fdf70ca32a1c019f0e4465b770d94c.webp\" alt=\"TCR-1\" title=\"Pricing 51\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"9 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/63806eea0e3606d459e47999a3693628.webp\" alt=\"logo-news-18\" title=\"Pricing 52\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"10 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/6623357484fb51fba3ecc4f7ba19de44.webp\" alt=\"logo-news-14\" title=\"Pricing 53\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"11 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/c1ef392b46bafa27a4b217a22543443c.webp\" alt=\"crypto-news\" title=\"Pricing 54\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"12 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/4283b991e013e4918bec7d52eff80ccd.webp\" alt=\"cryptopiannews\" title=\"Pricing 55\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"13 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/7b06b6bf5683864c670c5e9ad1e9276e.webp\" alt=\"CryptoNewsZ\" title=\"Pricing 56\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"14 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/e2f51a1eadcb235e977f4a5d6befed59.webp\" alt=\"Analytics-insight\" title=\"Pricing 57\"></figure></div><div class=\"swiper-slide\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"15 of 15\"><figure class=\"swiper-slide-inner\"><img decoding=\"async\" class=\"swiper-slide-image\" src=\"/_kd-assets/7c35cceeb1e96b8a6599d55ef25116f4.webp\" alt=\"Finance Magnates logo1\" title=\"Pricing 58\"></figure></div>\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t</div>"
+      },
+      {
+       "id": "6199a31",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "2c2503d",
+       "kind": "heading"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cc35e9c",
+   "c": [
+    {
+     "id": "f86fcee",
+     "c": [
+      {
+       "id": "4fffc0e",
+       "kind": "heading"
+      },
+      {
+       "id": "7b3a3ad",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "9072382",
+       "kind": "heading"
+      },
+      {
+       "id": "5b26e46",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "12b078d",
+       "c": [
+        {
+         "id": "13d1de4",
+         "c": [
+          {
+           "id": "39eeca7",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-7909",
+            "width": "151",
+            "height": "52"
+           }
+          }
+         ]
+        },
+        {
+         "id": "11daf27",
+         "c": [
+          {
+           "id": "955cab7",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-7912",
+            "width": "151",
+            "height": "52"
+           }
+          }
+         ]
+        },
+        {
+         "id": "f52360e",
+         "c": [
+          {
+           "id": "b3368da",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-7906",
+            "width": "151",
+            "height": "52"
+           }
+          }
+         ]
+        },
+        {
+         "id": "090fca9",
+         "c": [
+          {
+           "id": "add3982",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-7907",
+            "width": "150",
+            "height": "52"
+           }
+          }
+         ]
+        },
+        {
+         "id": "b4e4482",
+         "c": [
+          {
+           "id": "877ef13",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-7911",
+            "width": "151",
+            "height": "52"
+           }
+          }
+         ]
+        },
+        {
+         "id": "fd46279",
+         "c": [
+          {
+           "id": "f71d251",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-7910",
+            "width": "151",
+            "height": "52"
+           }
+          }
+         ]
+        },
+        {
+         "id": "9c2ecf2",
+         "c": [
+          {
+           "id": "44dca25",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-7908",
+            "width": "151",
+            "height": "52"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7f66b48",
+   "c": [
+    {
+     "id": "7153876",
+     "c": [
+      {
+       "id": "800ad59",
+       "c": [
+        {
+         "id": "f376bf3",
+         "kind": "heading"
+        },
+        {
+         "id": "0dd808f",
+         "kind": "raw",
+         "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+        },
+        {
+         "id": "6bb9f12",
+         "kind": "heading"
+        }
+       ]
+      },
+      {
+       "id": "c882446",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "1888472",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-shortcode\">\n<table id=\"tablepress-1\" class=\"tablepress tablepress-id-1 tbody-has-connected-cells\">\n<thead>\n<tr class=\"row-1\">\n\t<td class=\"column-1\"></td><th class=\"column-2\"><div style=\"display: block;\"><picture><source srcset=\"/_kd-assets/207211de406b9007b3534c679452782f.webp\" type=\"image/webp\"><img loading=\"lazy\" decoding=\"async\" style=\"margin-bottom: 8px;\" src=\"/_kd-assets/2d1d70f10606b22e5f00cfa91e6b8c5e.png\" alt=\"logo\" width=\"112\" height=\"23\" class=\"alignnone size-full wp-image-8301\" title=\"Pricing 66\" data-eio=\"p\"></picture>$1,300</div></th><td class=\"column-3\"></td><th class=\"column-4\">ChainWire<br>\n$1,399</th><td class=\"column-5\"></td><th class=\"column-6\">Cision<br>\n$1,600</th><td class=\"column-7\"></td><th class=\"column-8\">BusinessWire<br>\nUpon Request</th><td class=\"column-9\"></td><th class=\"column-10\">AccessWire<br>\n$1,095</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"row-2\">\n\t<td class=\"column-1\">Distribution to web3 news outlets</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td>\n</tr>\n<tr class=\"row-3\">\n\t<td class=\"column-1\">Homepage exposure</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td>\n</tr>\n<tr class=\"row-4\">\n\t<td class=\"column-1\">Pay with crypto</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td>\n</tr>\n<tr class=\"row-5\">\n\t<td class=\"column-1\">News outlets guaranteed</td><td class=\"column-2\">250+</td><td class=\"column-3\"></td><td class=\"column-4\"><span style=\"color:#FF0000; font-weight:600;\">0</span></td><td class=\"column-5\"></td><td class=\"column-6\">1000+</td><td class=\"column-7\"></td><td class=\"column-8\">100+</td><td class=\"column-9\"></td><td class=\"column-10\">N/A</td>\n</tr>\n<tr class=\"row-6\">\n\t<td class=\"column-1\">Crypto news sites guaranteed</td><td class=\"column-2\">10</td><td class=\"column-3\"></td><td class=\"column-4\">8</td><td class=\"column-5\"></td><td class=\"column-6\"><span style=\"color:#FF0000; font-weight:600;\">0</span></td><td class=\"column-7\"></td><td class=\"column-8\">NA</td><td class=\"column-9\"></td><td class=\"column-10\">3+</td>\n</tr>\n<tr class=\"row-7\">\n\t<td class=\"column-1\">Number of free Embedded Images</td><td class=\"column-2\">5</td><td class=\"column-3\"></td><td class=\"column-4\">1</td><td class=\"column-5\"></td><td class=\"column-6\"><span style=\"color:#FF0000; font-weight:600;\">0</span></td><td class=\"column-7\"></td><td class=\"column-8\">1</td><td class=\"column-9\"></td><td class=\"column-10\">N/A</td>\n</tr>\n<tr class=\"row-8\">\n\t<td class=\"column-1\">Number of free Embedded Videos</td><td class=\"column-2\">1</td><td class=\"column-3\"></td><td class=\"column-4\">1</td><td class=\"column-5\"></td><td class=\"column-6\"><span style=\"color:#FF0000; font-weight:600;\">0</span></td><td class=\"column-7\"></td><td class=\"column-8\"><span style=\"color:#FF0000; font-weight:600;\">0</span></td><td class=\"column-9\"></td><td class=\"column-10\">N/A</td>\n</tr>\n<tr class=\"row-9\">\n\t<td class=\"column-1\">Word Limit</td><td class=\"column-2\">2500</td><td class=\"column-3\"></td><td class=\"column-4\">1000</td><td class=\"column-5\"></td><td class=\"column-6\">400+</td><td class=\"column-7\"></td><td class=\"column-8\">400</td><td class=\"column-9\"></td><td class=\"column-10\">N/A</td>\n</tr>\n<tr class=\"row-10\">\n\t<td class=\"column-1\">Internet Society</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td>\n</tr>\n<tr class=\"row-11\">\n\t<td class=\"column-1\">Google News</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td>\n</tr>\n<tr class=\"row-12\">\n\t<td class=\"column-1\">Placement on AP News (Associated Press)</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td>\n</tr>\n<tr class=\"row-13\">\n\t<td class=\"column-1\">with a Potential Reach of 35 Million Unique Monthly Visitors</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td>\n</tr>\n<tr class=\"row-14\">\n\t<td class=\"column-1\">Indexed on Google Search Engine</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td>\n</tr>\n<tr class=\"row-15\">\n\t<td class=\"column-1\">Indexed on Yahoo Search Engine</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td>\n</tr>\n<tr class=\"row-16\">\n\t<td class=\"column-1\">Indexed on Bing Search Engine</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td>\n</tr>\n<tr class=\"row-17\">\n\t<td class=\"column-1\">Push to Bloomberg Terminals</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td>\n</tr>\n<tr class=\"row-18\">\n\t<td class=\"column-1\">Push to MuckRack</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td>\n</tr>\n<tr class=\"row-19\">\n\t<td class=\"column-1\">Push to Moody's NewsEdge</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td>\n</tr>\n<tr class=\"row-20\">\n\t<td class=\"column-1\">Push to Naviga</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td>\n</tr>\n<tr class=\"row-21\">\n\t<td class=\"column-1\">Push to MenaFN</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td>\n</tr>\n<tr class=\"row-22\">\n\t<td class=\"column-1\">Exclusive Placement on 3,900+ Affinity Group Publications Based on Relevance</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td>\n</tr>\n<tr class=\"row-23\">\n\t<td class=\"column-1\">Distributed to U.S. TV/Radio (Based on Relevance)</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td>\n</tr>\n<tr class=\"row-24\">\n\t<td colspan=\"10\" class=\"column-1\"><strong>Features &amp; Services</strong></td>\n</tr>\n<tr class=\"row-25\">\n\t<td class=\"column-1\">Release Time Scheduling</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td>\n</tr>\n<tr class=\"row-26\">\n\t<td class=\"column-1\">Featured on the homepage of all crypto news outlets</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png\" alt=\"SVG 1\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8303\" title=\"Pricing 69\"></td>\n</tr>\n<tr class=\"row-27\">\n\t<td class=\"column-1\">Same-day distribution (subject to editorial approval)</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td>\n</tr>\n<tr class=\"row-28\">\n\t<td class=\"column-1\">Editorial/SEO adjustments</td><td class=\"column-2\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-3\"></td><td class=\"column-4\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-5\"></td><td class=\"column-6\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-7\"></td><td class=\"column-8\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td><td class=\"column-9\"></td><td class=\"column-10\"><img loading=\"lazy\" decoding=\"async\" src=\"/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png\" alt=\"SVG\" width=\"16\" height=\"16\" class=\"alignnone size-full wp-image-8302\" title=\"Pricing 67\"></td>\n</tr>\n</tbody>\n</table>\n<!-- #tablepress-1 from cache --></div>"
+      },
+      {
+       "id": "71f36cd",
+       "c": [
+        {
+         "id": "2721aa8",
+         "kind": "button",
+         "extra": {
+          "linkId": "view-more-button"
+         }
+        }
+       ]
+      },
+      {
+       "id": "4e82c90",
+       "kind": "raw",
+       "raw": "<script>\ndocument.addEventListener('DOMContentLoaded', function () {\n    var tableContainer = document.getElementById('table-container');\n    var viewMoreBtn = document.getElementById('view-more-button');\n\n    viewMoreBtn.addEventListener('click', function () {\n        if (tableContainer.classList.contains('collapsed')) {\n            tableContainer.classList.remove('collapsed');\n            tableContainer.classList.add('expanded');\n            viewMoreBtn.innerText = 'View Less';\n        } else {\n            tableContainer.classList.remove('expanded');\n            tableContainer.classList.add('collapsed');\n            viewMoreBtn.innerText = 'View More';\n\n            tableContainer.scrollIntoView({ behavior: 'smooth' });\n        }\n    });\n});\n</script>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4286fc",
+   "c": [
+    {
+     "id": "29f9830",
+     "c": [
+      {
+       "id": "e5d5a23",
+       "kind": "heading"
+      },
+      {
+       "id": "529def3",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "b8e45c1",
+       "kind": "heading"
+      },
+      {
+       "id": "6ddce30",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "013443a",
+       "c": [
+        {
+         "id": "d53e997",
+         "c": [
+          {
+           "id": "11f7cb7",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14750",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "1ffdddf",
+         "c": [
+          {
+           "id": "b1b5af7",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14752",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "bd61922",
+         "c": [
+          {
+           "id": "80d7871",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14753",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "d45bc1d",
+         "c": [
+          {
+           "id": "032f4ca",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14751",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "babc54d",
+         "c": [
+          {
+           "id": "c38f78f",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14755",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "506ad05",
+         "c": [
+          {
+           "id": "630a17e",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14754",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

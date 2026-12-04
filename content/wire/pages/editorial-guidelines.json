@@ -1,0 +1,1312 @@
+{
+  "seo": {
+    "title": "KEY Difference Wire - Editorial Guidelines",
+    "description": "Submit and store content with Key Difference Wire while adhering to our editorial guidelines. Maximize media reach and ensure syndication by traditional media sites."
+  },
+  "sections": [
+    {
+      "id": "77bb6d2",
+      "label": "Some of our Services allow you to submit or store content in",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "f98dcee",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<h1 class=\"elementor-heading-title elementor-size-default\"><strong style=\"color:#ffffff\">Editorial</strong> <br>Guidelines</h1>"
+            }
+          }
+        },
+        {
+          "id": "ad1ca22",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Some of our Services allow you to submit or store content including but not limited to press releases. When submitting or storing content to or through our Services, you must adhere to our editorial guidelines for a maximum media reach. Please read them carefully to ensure your content gets syndicated by traditional media sites.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6e26c8c",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<p class=\"elementor-heading-title elementor-size-default\">By using our Services, you are agreeing to the <a href=\"/wire/terms-of-service/\" style=\"color:#ffffff;text-decoration: underline\">Terms of Service</a> (“Terms”)</p>"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "eab0ac7",
+      "label": "quick content links",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "56ede6c",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/c0a0a9bac6279952d7608031babd858d.webp",
+              "alt": "BG Illustration",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "354f4e5",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "quick content links",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "9ecc01d",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Quality Content",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "f1a6fb5",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Excluded Content",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "38243d4",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Legal News Guidelines",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "9c548d9",
+      "label": "Quality Content",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "4da9eee",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/513745ac758a9a325062e67e9cbcdfa0.svg",
+              "alt": "BG CheckCircle",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "97afb2e",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Quality Content",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "11fc5ca",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "All press releases submitted to KEY Difference Wire should:",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "8d6d861",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<ul><li>Be written in an acceptable press release format</li><li>Avoid inflammatory language, hyperbole, and unattributed opinion, or invasion of someone’s privacy</li><li>Be accurate and free of potentially libelous material</li><li>Clearly identify opinions in quotes or attribute these statements as opinions belonging to the organization, and not state them as fact</li><li>Cite from a fact-checked news source</li><li>Contain explicit attribution to an authorized source such as court documents</li><li>Be free of content intended to harm or exact revenge upon an individual or group</li><li>Not be threatening, abusive, menacing, offensive, violent, intimidating or otherwise objectionable</li><li>Not make attempts to incite fear or panic, including but not limited to releases predicting the end of the world or terrorist attacks</li><li>Not intend to harm or exact revenge upon an individual or group, which is defined as content that is deemed intended to: (i) incite, advocate or express hatred, bigotry, racism or gratuitous violence; (ii) promote personal opinions attacking an individual or group; (iii) maliciously affect a company’s stock; (d) stalk, defame, defraud, degrade, shame or victimize an individual or group</li></ul>"
+            }
+          }
+        },
+        {
+          "id": "b716c06",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/da8ed870b5f58de2f411fe2b37480339.webp",
+              "alt": "Clip path group",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "94bc7ea",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<p class=\"elementor-heading-title elementor-size-default\">KEY Difference Wire will review your press releases before distribution to ensure that content is newsworthy, accurate, and in an acceptable format. <span style=\"color:#DEFF60;font-weight:400\">Attention to the following guidelines</span> will help your press release get speedy approval and distribution on our platform.</p>"
+            }
+          }
+        },
+        {
+          "id": "eabccd1",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/7511532e4a4b5a79a4d54a0deccfae4f.webp",
+              "alt": "Line Eg",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "abfbf0f",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/3b59b5b89f3ebe021251cb87f1e62895.png",
+              "alt": "Line 5",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6fb913f",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<p class=\"elementor-heading-title elementor-size-default\">All press releases <span style=\"color:#DEFF60;font-weight:400\">must contain</span> a clear, timely and newsworthy angle, and be free of advertising hype, direct address, and spam. Press releases should incorporate the following features/qualities:</p>"
+            }
+          }
+        },
+        {
+          "id": "2e2f942",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Newsworthy Content",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "bf42c70",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Common news angles include timely information about a new product or service, business expansion or recent event, an organizational or a community milestone like an anniversary or award or the issuance of a tip sheet or expert opinion on a topic currently in the news. The news announcement must be clearly stated in the headline.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "baf907b",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Objective Tone",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "8fe72e9",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire press releases should be free of hype flags and direct addresses (i.e. “you”, “I”, “we”, etc.) unless used within a quotation from a spokesperson from a company or organization. Direct address is a flag that the content is an advertisement rather than a news release. Similarly, hype flags — exclamation points, hyperbolic product/service claims, descriptions of a product or service as AMAZING, or the use of upper case characters to create emphasis — challenge the credibility of your news announcement.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "684b38f",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Written Authorization",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7b4dc29",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "In certain cases, such as with network marketing companies, with the use of a stock ticker symbol, or with major corporate announcements such as (but not limited to) those related to M&A, KEY Difference Wire may require written authorization from a company executive before a press release is approved for distribution. Independent representatives of network marketing companies, MLM or party plan companies must always obtain the express consent of the company’s executive.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "3241e38",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Financial topics/Cryptocurrency",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "a24f68c",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Any financial-related topics including but not limited to Cryptocurrency, NFT, etc. must provide full transparency for verification, including contact information and postal address on the website(s) and/or social media pages.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "3952d04",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Valid Contact Information",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "97bdfe2",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire press releases must contain a valid contact name, phone number, and email address in the contact information.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "758abd3",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Accepted File Types",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "f57d636",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire only accepts releases containing images with the following extensions: .jpeg, .gif, .png.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "b6d9190",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Legally Accurate",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "2f1db56",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire requires a case number, court of record, complaint number or other sufficient documentation for all press releases referencing legal action or criminal matters.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "a2fdc80",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Formatting",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "b3a84e8",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire press releases cannot contain HTML tags and other formatting such as non-standard characters, tables, or forced line breaks. Releases also should not be written partially or entirely in all capital letters. Before submitting your release, please ensure all links in your release are fully functional. If your website is not available or fully functional at the time of editorial review, you will need to remove the links from your release or wait until the website is in operation to submit.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "c11c13e",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "A Clear News Source",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "02919ee",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire requires a clear news source to be identified in the headline. The news source is the company or organization that is issuing the release. If your agency, firm or business is distributing on behalf of a client, then the source would be the client’s company or organization’s name. It should also be clear how that company or organization relates to the news announcement.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "5597cae",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Standard Grammar and Spelling",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "f24c6b4",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire press releases should be free of spelling and grammatical errors. Although jargon and acronyms are commonplace in natural language, make sure to include definitions for industry jargon so the average person can understand as well.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "129b71a",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Email Addresses",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "589433e",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not recommend the use of email addresses within the body of the press release. If an email address is included, our editorial team will modify the email address to be in this format Name (at) example (dot) com",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "fd8625e",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Standard Length",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "f6aac64",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire press releases should be between 300 and 800 words. The length of your release directly affects its distribution; press releases that are overly short or long may have trouble being indexed in search engines.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "391cc3c",
+      "label": "Excluded Content",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "b564e32",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/1a50d51449f86a78abb5691182b38cf3.svg",
+              "alt": "BG XCircle",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "68dc36f",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Excluded Content",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "f8e2ed7",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not distribute:",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "31acc91",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Potentially Malicious",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "697455e",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not distribute content that in our opinion could harm or exact revenge upon an individual or group. This content is defined as anything that may: incite, advocate or express hatred, bigotry, racism or gratuitous violence; promote personal opinions attacking an individual or group; maliciously affect a company’s stock; or stalk, defame, defraud, degrade, shame, or victimize an individual or group.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "49ad5fb",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Payday or Short-Term Loans",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "a4d81d6",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not publish releases that promote or link to payday, short-term or other unsecured loan services.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "b8703d2",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "False or Misleading Content",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "1d59773",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Content that is verifiably untrue or misleading.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "2251088",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Adverse to our Ethos",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "e11e236",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not distribute content that is contrary to our beliefs in promoting an open and inclusive society.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "2d0e0c9",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Weight Loss Products",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7733018",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not allow any weight loss products or ingredients.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "51d20e0",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Advertisements",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "9135ec3",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "If your press release is primarily aimed at selling a product or service, then it is an advertisement and not a press release. A good press release informs the media and the general public about a newsworthy topic. If the primary purpose of the document is to sell without any other newsworthy element, then it will be denied publication.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6f69691",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Sexually Explicit Content",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "701b436",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "To ensure the integrity of our service for all, KEY Difference Wire does not accept content about sexually explicit material or products. Press releases should not contain references or links to explicitly sexual material, illegal material or profane language. Please note that all 18-and-older websites are considered sexually explicit.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "2c56a17",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Link SPAM",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "4f31fed",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Please limit your link count to 1 per 100 words. This policy is in place to protect the value of the links in a press release and the value of links within the KEY Difference Wire network.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "df91eaa",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Reprints",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "c9a5695",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "News and feature images, articles, opinion columns, editorials or news stories from other websites or publications, especially if they are copyrighted, are not press releases.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "63c89c9",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Online Gambling",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "4450aec",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not publish releases that promote or link to online gambling, fantasy sports, and related sites that utilize a “pay-to-play” model for participation.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "262e417",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Academic Writing Services",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "34b29e3",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY  Wire does not publish releases that promote and/or link to academic writing services. This includes essay, dissertation, thesis, application, research, paper, assignment, and/or homework writing services.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "62a4b43",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Duplicate Content",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "55e7dff",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Each press release can only be distributed once through KEY  Wire. In addition, a significant majority of each press release must be original content. Templated content is not permitted. Using copyrighted content from other sources is a violation of KEY Difference Wire's Terms of Service.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "f48a369",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Health Supplements",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "85503fe",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not publish releases that promote or link to online gambling, fantasy sports, and related sites that utilize a “pay-to-play” model for participation.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "70bd73a",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Easy Money Schemes",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "0b7d458",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not accept releases that promote make-money-online, work-from-home programs or get-rich-quick schemes",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "d02f2e0",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Sexual Enhancement Products",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7310158",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not allow press releases that promote sexual enhancement products",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "1929375",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Online Pharmaceuticals",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "56020a2",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not accept releases from online pharmacies or websites that sell prescription drugs unless both the website and release explicitly state that a doctor’s prescription is required for purchase. In addition, pharmaceutical sites that are acceptable must be located within the United States or the United Kingdom.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "ea1db05",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Third-Party Legal Releases",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "195e468",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire only accepts press releases from law firms in which the firm is representing one of the parties in the case. KEY Difference Wire does not accept press releases regarding legal cases from third-party firms.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "16d1811",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Unauthorized Ticker Symbols",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "1ccac86",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "While we encourage our clients to use any ticker symbols they are authorized to use in their press releases, we will need to receive the proper authorization from the source company for each ticker symbol used.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7879fd6",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "BlackHat SEO Tactics",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "658b06e",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not allow releases to promote or link to Black Hat SEO tactics and services. These types of services include, but are not limited to, keyword stuffing, link buying, and selling, link stuffing, over-hyphenated domains, paid social media followers, and reputation management.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "9f3a414",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Forex Trading Platforms",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "08b2ffc",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not accept releases that promote the use of Forex trading platforms, Forex trading demo accounts, Leveraged or Funded Forex trading accounts, or AI-based Forex trading tools or bots. Organizations may submit releases that promote news about the Forex industry as a whole.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "09c6958",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Viruses, Scripts, and Codes",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "a0d33a2",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not accept releases that contain or link to any viruses, scripts, programs, web pages or any code that destroys, alters, or inhibits the operation of any computer systems.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "ded3b24",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Tobacco",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "4faa5d0",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Press releases promoting the sale of tobacco or any products containing tobacco, its consumption, or simulate tobacco smoking, e.g. vaping, e-cigarettes, herbal cigarettes.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "171373a",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Stock Recommendations",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "d530acf",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire does not accept releases that promote stock picks, trading bots, newsletters, alerts, recommendations, advice, or reviews. Publicly traded companies may still promote their own news.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "2ac8fe1",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Gun Topics",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6c4edcc",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Press releases promoting the sale of handguns, rifles, shotguns, hunting guns, functioning antique guns, airsoft guns, paintball guns, bb guns, 3D-printed guns and any parts or component, whether finished or unfinished, that’s essential to or enhances the functionality of a gun.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "b39fcfa",
+      "label": "Legal News Guidelines",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "c84a788",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Legal News Guidelines",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7f393a6",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<p class=\"elementor-heading-title elementor-size-default\">Legal press releases should <span style=\"color: #FFFFFF\">only</span> be accepted <span style=\"color: #FFFFFF\">if</span>:</p>"
+            }
+          }
+        },
+        {
+          "id": "4ac44df",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "1",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "20517b7",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "The client is a law firm, or represented by an agency or agent who is clearly identifiable and the address of the law firm is clearly presented on their website.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "c52377f",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "2",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "608628a",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "The purpose of the release is not to influence public opinion about a particular case or announce a pending filing of a lawsuit.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "c26331d",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "3",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "70112b3",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "It includes the case number(s) related to the content.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "16a091f",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<p class=\"elementor-heading-title elementor-size-default\">Press releases about legal cases and political matters <span style=\"color: #FFFFFF\">can</span>:</p>"
+            }
+          }
+        },
+        {
+          "id": "b8b5ca4",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Express the opinion or official stance of an organization on a public issue or current event, however, opinions must be put into the form of a quote and properly attributed to the organization making the statement",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "59f7273",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Contain fair comment of a political or public figure as long as this content does not cross over into libel territory",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "c0829ea",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Announce the winning of a lawsuit.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "5b3eaf6",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/61d684016e2ce28a75b3afafc6d979ca.webp",
+              "alt": "Line eg",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6bf9bbe",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<p class=\"elementor-heading-title elementor-size-default\">Press releases about legal cases  <span style=\"color: #FFFFFF\">are not</span>:</p>"
+            }
+          }
+        },
+        {
+          "id": "4f0c684",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Potentially libelous, which is defined as content that falsely depicts or implies a person: (a) has committed a crime or is guilty of illegal activity; (b) lacks mental capacity; (c) has engaged in immoral behavior; (d) has a loathsome disease.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "fa03180",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/61d684016e2ce28a75b3afafc6d979ca.webp",
+              "alt": "Line eg",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "1387310",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Announcements of intentions to file a court case against an individual or group.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7d6bfc1",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Express the opinion or official stance of an organization on a public issue or current event, however, opinions must be put into the form of a quote and properly attributed to the organization making the statement",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "60803e0",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<p class=\"elementor-heading-title elementor-size-default\">Political press releases should <span style=\"color: #FFFFFF\">only</span> be accepted <span style=\"color: #FFFFFF\">if</span>:</p>"
+            }
+          }
+        },
+        {
+          "id": "6489cd1",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "1",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6cd2af8",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Local races for smaller offices will be more difficult to evaluate because they might not always have a website or structured campaign operations. However, our client should always be identifiable through social media presence. The client must share their LinkedIn page with us.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6b2e5ea",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "2",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "3636898",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "We should presume that State & National political campaigns will have an email address, a campaign address, and a website. These should be required to use an email address associated with the campaign website",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "a5b17f2",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "3",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "ca05dbe",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Releases should not be accusatory or negative. They should represent the policies, activities, and goals of the candidate(s).",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -19,7 +19,9 @@
     "test:browser:fixture": "node --experimental-strip-types tests/browser-fixture.ts",
     "import:site": "node --experimental-strip-types scripts/import-site.ts",
     "make:editable": "node --experimental-strip-types scripts/make-editable.ts",
-    "extract:wire": "node --experimental-strip-types scripts/extract-wire.ts"
+    "extract:wire": "node --experimental-strip-types scripts/extract-wire.ts",
+    "extract:wire-pages": "node --experimental-strip-types scripts/extract-wire-pages.ts",
+    "diff:wire-pages": "node scripts/diff-wire-pages.mjs"
   },
   "dependencies": {
     "astro": "^5.0.0",

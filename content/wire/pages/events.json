@@ -1,0 +1,154 @@
+{
+  "seo": {
+    "title": "Events - KEY Difference",
+    "description": "Events"
+  },
+  "sections": [
+    {
+      "id": "322cc7c",
+      "label": "Upcoming",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "31bda4e",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Upcoming",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "5ccfabf",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Events",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "62550aa",
+      "label": "Section 2",
+      "hidden": false,
+      "blocks": []
+    },
+    {
+      "id": "3fa77fa",
+      "label": "Past Events",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "bcc5e90",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Past Events",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "6284157",
+      "label": "Looking For More?",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "c9ed372",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Looking For More?",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "aebb74b",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<p class=\"elementor-heading-title elementor-size-default\">Boost your press release’s visibility with our&nbsp;top-tier publication&nbsp;add-on.&nbsp;Simply&nbsp;<a href=\"/cdn-cgi/l/email-protection#7a0d13081f3a111f031e131c1c1f081f14191f54191517\" style=\"color: #DEFF60;font-family: 'Work Sans', Sans-serif;font-weight: 600;text-decoration: none\">LET US KNOW</a>&nbsp;your selection and we’ll take care of the rest. It’s that easy!&nbsp;</p>"
+            }
+          }
+        },
+        {
+          "id": "90f9547",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/459baee709fc85221d02b67ced8f71cc.webp",
+              "alt": "cointelegraph l1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "c1fbc5c",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/6dd557bc76a87a0b3ea906845d63cda0.webp",
+              "alt": "TheBlock l1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6dbf9b3",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/7c29c0fbd110bd29c64195a65e882630.webp",
+              "alt": "CoinDesk l1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "11bc3c2",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/dd453b509930ff549440a989e59f79dd.webp",
+              "alt": "hackernnon l1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "907c808",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/07154f0c2988ba1e5072d905fa2720e0.webp",
+              "alt": "FXSTREET l1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "4b2c062",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/225d109076958566cb83bb3d6ccc32dc.webp",
+              "alt": "CryptoDaily l1",
+              "href": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

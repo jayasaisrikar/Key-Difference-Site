@@ -1,0 +1,473 @@
+{
+ "route": "/wire/about-us/",
+ "pageId": "7936",
+ "bodyClass": "wp-singular page-template-default page page-id-7936 page-child parent-pageid-7601 wp-theme-astra theme-astra woocommerce-no-js ast-desktop ast-page-builder-template ast-no-sidebar astra-4.11.5 group-blog ast-single-post ast-inherit-site-logo-transparent ast-hfb-header thjmf-theme-astra elementor-page-3299 elementor-default elementor-kit-7 elementor-page elementor-page-7936",
+ "shell": {
+  "open": "<div class=\"ast-container\"><div id=\"primary\" class=\"content-area primary\"><main id=\"main\" class=\"site-main\"><article class=\"post-7936 page type-page status-publish ast-article-single\" id=\"post-7936\" itemtype=\"https://schema.org/CreativeWork\" itemscope=\"itemscope\"><div class=\"entry-content clear\" itemprop=\"text\"><div data-elementor-type=\"wp-page\" data-elementor-id=\"7936\" class=\"elementor elementor-7936\" data-elementor-post-type=\"page\">",
+  "close": "</div></div></article></main></div></div>"
+ },
+ "sections": [
+  {
+   "id": "461747b",
+   "c": [
+    {
+     "id": "9c9e318",
+     "c": [
+      {
+       "id": "b4d524d",
+       "kind": "heading"
+      },
+      {
+       "id": "99a6eb6",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "cc2c19c",
+       "kind": "heading"
+      },
+      {
+       "id": "e537087",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "beedd52",
+       "c": [
+        {
+         "id": "3aa4369",
+         "c": [
+          {
+           "id": "05e2110",
+           "kind": "heading"
+          }
+         ]
+        },
+        {
+         "id": "75eb8a9",
+         "c": [
+          {
+           "id": "f39cb30",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-7951",
+            "width": "210",
+            "height": "168"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dc626b8",
+   "c": [
+    {
+     "id": "7585932",
+     "c": [
+      {
+       "id": "bdf151c",
+       "c": [
+        {
+         "id": "b106253",
+         "c": [
+          {
+           "id": "d5ef061",
+           "kind": "heading"
+          },
+          {
+           "id": "1a64f4e",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-large size-large wp-image-7620",
+            "width": "415",
+            "height": "85"
+           }
+          }
+         ]
+        },
+        {
+         "id": "a70aeaa",
+         "kind": "raw",
+         "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+        },
+        {
+         "id": "7f71fef",
+         "c": [
+          {
+           "id": "30775e2",
+           "kind": "heading"
+          }
+         ]
+        },
+        {
+         "id": "ad17b01",
+         "kind": "raw",
+         "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+        },
+        {
+         "id": "a8f46c3",
+         "c": [
+          {
+           "id": "9b511e0",
+           "c": [
+            {
+             "id": "7f2e7a9",
+             "c": [
+              {
+               "id": "3d2a51b",
+               "kind": "heading"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "bc361ff",
+           "c": [
+            {
+             "id": "9c5b243",
+             "c": [
+              {
+               "id": "e2b4458",
+               "kind": "heading"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "1abfeec",
+           "c": [
+            {
+             "id": "4c74276",
+             "c": [
+              {
+               "id": "925ad38",
+               "kind": "heading"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "07b69ec",
+       "c": [
+        {
+         "id": "390adfb",
+         "c": [
+          {
+           "id": "9d66a7d",
+           "kind": "raw",
+           "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+          },
+          {
+           "id": "cf6007c",
+           "c": [
+            {
+             "id": "310de6c",
+             "kind": "heading"
+            },
+            {
+             "id": "6705353",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "2f7620f",
+             "kind": "heading"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "78f37a6",
+         "c": [
+          {
+           "id": "93bee25",
+           "kind": "raw",
+           "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+          },
+          {
+           "id": "724a364",
+           "c": [
+            {
+             "id": "5c65037",
+             "kind": "heading"
+            },
+            {
+             "id": "fb53cda",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "469931c",
+             "kind": "heading"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "d61d20d",
+         "c": [
+          {
+           "id": "8d594e5",
+           "kind": "raw",
+           "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+          },
+          {
+           "id": "141f540",
+           "c": [
+            {
+             "id": "9f1d460",
+             "kind": "heading"
+            },
+            {
+             "id": "400f6b9",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "7787835",
+             "kind": "heading"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "56a0197",
+   "c": [
+    {
+     "id": "6c76bb6",
+     "c": [
+      {
+       "id": "9d9d294",
+       "c": [
+        {
+         "id": "4ec9237",
+         "c": [
+          {
+           "id": "ded37a1",
+           "kind": "heading"
+          },
+          {
+           "id": "6bfc39f",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-large size-large wp-image-7620",
+            "width": "415",
+            "height": "85"
+           }
+          }
+         ]
+        },
+        {
+         "id": "3182f70",
+         "kind": "raw",
+         "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+        },
+        {
+         "id": "1c9a088",
+         "c": [
+          {
+           "id": "4e772ec",
+           "kind": "heading"
+          }
+         ]
+        },
+        {
+         "id": "acae0df",
+         "kind": "raw",
+         "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+        }
+       ]
+      },
+      {
+       "id": "3e3c4ac",
+       "c": [
+        {
+         "id": "ef0cea6",
+         "c": [
+          {
+           "id": "12d0293",
+           "kind": "heading"
+          }
+         ]
+        },
+        {
+         "id": "e733f8e",
+         "c": [
+          {
+           "id": "4d37332",
+           "kind": "raw",
+           "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+          },
+          {
+           "id": "5119b3f",
+           "c": [
+            {
+             "id": "a9ea4f6",
+             "kind": "heading"
+            },
+            {
+             "id": "e5cfd63",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "78590c6",
+             "kind": "heading"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "78296ca",
+         "c": [
+          {
+           "id": "d2a3e7e",
+           "kind": "heading"
+          }
+         ]
+        },
+        {
+         "id": "1024711",
+         "c": [
+          {
+           "id": "bc7f03a",
+           "kind": "raw",
+           "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+          },
+          {
+           "id": "4d7307c",
+           "c": [
+            {
+             "id": "dd3b4a5",
+             "kind": "heading"
+            },
+            {
+             "id": "35421b4",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "881386c",
+             "kind": "heading"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "8378d7e",
+         "c": [
+          {
+           "id": "8e19f0a",
+           "kind": "heading"
+          }
+         ]
+        },
+        {
+         "id": "c5c84ef",
+         "c": [
+          {
+           "id": "7123727",
+           "kind": "raw",
+           "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+          },
+          {
+           "id": "9bf871e",
+           "c": [
+            {
+             "id": "0779a8a",
+             "kind": "heading"
+            },
+            {
+             "id": "9d0f960",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "f80a02c",
+             "kind": "heading"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb33247",
+   "c": [
+    {
+     "id": "1c3adb7",
+     "c": [
+      {
+       "id": "d9a84ef",
+       "c": [
+        {
+         "id": "fbbf2f3",
+         "c": [
+          {
+           "id": "ae56bd1",
+           "c": [
+            {
+             "id": "ea2d9f7",
+             "kind": "heading"
+            },
+            {
+             "id": "b4d081e",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "0ea7b4a",
+             "kind": "heading"
+            }
+           ]
+          },
+          {
+           "id": "8530447",
+           "c": [
+            {
+             "id": "76c919f",
+             "kind": "button",
+             "extra": {
+              "linkId": ""
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

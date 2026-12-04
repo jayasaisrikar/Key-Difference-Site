@@ -1,0 +1,93 @@
+{
+ "route": "/wire/terms-of-service/",
+ "pageId": "9549",
+ "bodyClass": "wp-singular page-template-default page page-id-9549 page-child parent-pageid-7601 wp-theme-astra theme-astra woocommerce-no-js ast-desktop ast-page-builder-template ast-no-sidebar astra-4.11.5 group-blog ast-single-post ast-inherit-site-logo-transparent ast-hfb-header thjmf-theme-astra elementor-page-3299 elementor-default elementor-kit-7 elementor-page elementor-page-9549",
+ "shell": {
+  "open": "<div class=\"ast-container\"><div id=\"primary\" class=\"content-area primary\"><main id=\"main\" class=\"site-main\"><article class=\"post-9549 page type-page status-publish ast-article-single\" id=\"post-9549\" itemtype=\"https://schema.org/CreativeWork\" itemscope=\"itemscope\"><div class=\"entry-content clear\" itemprop=\"text\"><div data-elementor-type=\"wp-page\" data-elementor-id=\"9549\" class=\"elementor elementor-9549\" data-elementor-post-type=\"page\">",
+  "close": "</div></div></article></main></div></div>"
+ },
+ "sections": [
+  {
+   "id": "9e22bba",
+   "c": [
+    {
+     "id": "5c87768",
+     "c": [
+      {
+       "id": "ba287e5",
+       "kind": "heading"
+      },
+      {
+       "id": "f56ad7e",
+       "kind": "html"
+      },
+      {
+       "id": "b51e1b8",
+       "kind": "heading"
+      },
+      {
+       "id": "058276e",
+       "kind": "html"
+      },
+      {
+       "id": "0e32714",
+       "kind": "heading"
+      },
+      {
+       "id": "b13fdab",
+       "kind": "html"
+      },
+      {
+       "id": "8898ba7",
+       "kind": "heading"
+      },
+      {
+       "id": "375d7ea",
+       "kind": "html"
+      },
+      {
+       "id": "4e9ffea",
+       "kind": "heading"
+      },
+      {
+       "id": "6da2c4c",
+       "kind": "html"
+      },
+      {
+       "id": "7d5f4e3",
+       "kind": "heading"
+      },
+      {
+       "id": "05a5ca9",
+       "kind": "html"
+      },
+      {
+       "id": "e03a856",
+       "kind": "heading"
+      },
+      {
+       "id": "ccb84bb",
+       "kind": "html"
+      },
+      {
+       "id": "c615c6e",
+       "kind": "heading"
+      },
+      {
+       "id": "ef17db5",
+       "kind": "html"
+      },
+      {
+       "id": "3150263",
+       "kind": "heading"
+      },
+      {
+       "id": "260a58b",
+       "kind": "html"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

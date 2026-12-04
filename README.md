@@ -53,6 +53,16 @@ How it is put together:
 
 Limits: styling (colours, spacing, fonts) is not edited in Keystatic. It comes from the original stylesheets. Adding brand-new section types or new pages still needs a developer to create a component. All other routes are still served from snapshots, and their old `/wire/` entry under "Corporate and Wire pages" is no longer used. In production, content is bundled at build time, so rebuild after editing.
 
+## 3a-2. Component-built Wire pages (all other /wire/ pages)
+
+Every other Wire page (pricing and the three coverage reports, other distribution, about us, editorial guidelines, events, newsroom, success stories, privacy policy, terms of service) is also built from components, edited in Keystatic under **Wire pages**:
+
+- Each page has SEO fields and a list of **sections**. Sections can be renamed, hidden and dragged to reorder.
+- Inside a section, every heading, text block, image, button and bullet list is an editable block. Text that has special styling is kept as HTML so nothing changes visually.
+- Spacers, dividers, logo carousels, post loops and cart buttons keep their original markup and are not edited in Keystatic.
+
+How it works: `npm run extract:wire-pages` reads each page's snapshot and writes its structure to `src/components/wire/pages/<slug>.layout.json`, its own CSS/scripts to `src/layouts/wire/pages/`, and its content to `content/wire/pages/<slug>.json` (only overwritten with `--force`). `src/pages/wire/[...slug].astro` renders the page with `WireNode.astro`, which rebuilds each Elementor element with the shared primitives. `npm run diff:wire-pages` (needs the dev server on port 4399) pixel-compares every page with its original snapshot; all pages are within 0.04%.
+
 ## 3b. Writing newsroom articles
 
 Keystatic → **Newsroom → Newsroom articles**: headline, URL slug, date, location, byline, featured image, SEO description, a draft switch and the article body (headings, bold, links, lists, images). Saved to `content/articles/<slug>.mdoc`.

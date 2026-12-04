@@ -1,0 +1,161 @@
+{
+ "route": "/wire/success-stories/",
+ "pageId": "13933",
+ "bodyClass": "wp-singular page-template-default page page-id-13933 page-child parent-pageid-7601 wp-theme-astra theme-astra woocommerce-no-js ast-desktop ast-page-builder-template ast-no-sidebar astra-4.11.5 group-blog ast-single-post ast-inherit-site-logo-transparent ast-hfb-header thjmf-theme-astra elementor-page-3299 elementor-default elementor-kit-7 elementor-page elementor-page-13933",
+ "shell": {
+  "open": "<div class=\"ast-container\"><div id=\"primary\" class=\"content-area primary\"><main id=\"main\" class=\"site-main\"><article class=\"post-13933 page type-page status-publish ast-article-single\" id=\"post-13933\" itemtype=\"https://schema.org/CreativeWork\" itemscope=\"itemscope\"><div class=\"entry-content clear\" itemprop=\"text\"><div data-elementor-type=\"wp-page\" data-elementor-id=\"13933\" class=\"elementor elementor-13933\" data-elementor-post-type=\"page\">",
+  "close": "</div></div></article></main></div></div>"
+ },
+ "sections": [
+  {
+   "id": "853e71b",
+   "c": [
+    {
+     "id": "7e2d991",
+     "c": [
+      {
+       "id": "ab706ea",
+       "c": [
+        {
+         "id": "2d4b33f",
+         "kind": "heading"
+        },
+        {
+         "id": "528c21f",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5a892b1",
+   "c": [
+    {
+     "id": "1045b4f",
+     "kind": "raw",
+     "raw": "<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"elementor-loop-container elementor-grid\" role=\"list\">\n\t\t<style id=\"loop-13967\">.elementor-13967 .elementor-element.elementor-element-61eac8f{--display:flex;--min-height:300px;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:16px 16px;--row-gap:16px;--column-gap:16px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-13967 .elementor-element.elementor-element-fea922e{--display:flex;--min-height:300px;--justify-content:space-between;--align-items:flex-start;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--gap:0px 0px;--row-gap:0px;--column-gap:0px;--border-radius:32px 32px 32px 32px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:24px;--padding-bottom:24px;--padding-left:24px;--padding-right:24px;}.elementor-13967 .elementor-element.elementor-element-fea922e:not(.elementor-motion-effects-element-type-background), .elementor-13967 .elementor-element.elementor-element-fea922e > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#1A1B1C;}.elementor-13967 .elementor-element.elementor-element-4201bbb{--display:flex;--justify-content:space-between;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--padding-top:2px;--padding-bottom:2px;--padding-left:2px;--padding-right:2px;}.elementor-widget-heading .elementor-heading-title{font-family:var( --e-global-typography-primary-font-family ), Sans-serif;font-weight:var( --e-global-typography-primary-font-weight );color:var( --e-global-color-primary );}.elementor-13967 .elementor-element.elementor-element-54521bd{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 10px) 0px;}.elementor-13967 .elementor-element.elementor-element-54521bd .elementor-heading-title{font-family:\"Work Sans\", Sans-serif;font-size:24px;font-weight:600;text-transform:uppercase;line-height:28px;color:#FFFFFF;}.elementor-13967 .elementor-element.elementor-element-56c1bd1 .elementor-heading-title{font-family:\"Univers\", Sans-serif;font-size:16px;font-weight:300;line-height:24px;color:#E8E8E8;}.elementor-widget-button .elementor-button{background-color:var( --e-global-color-accent );font-family:var( --e-global-typography-accent-font-family ), Sans-serif;font-weight:var( --e-global-typography-accent-font-weight );}.elementor-13967 .elementor-element.elementor-element-1dcc1b6 .elementor-button{background-color:#1A1B1C;font-family:\"Univers\", Sans-serif;font-size:20px;font-weight:700;line-height:24px;fill:#FFFFFF;color:#FFFFFF;border-style:solid;border-width:1px 1px 1px 1px;border-color:var( --e-global-color-a0996b1 );border-radius:999px 999px 999px 999px;padding:15px 32px 15px 32px;}.elementor-13967 .elementor-element.elementor-element-1dcc1b6 .elementor-button:hover, .elementor-13967 .elementor-element.elementor-element-1dcc1b6 .elementor-button:focus{background-color:var( --e-global-color-a0996b1 );color:var( --e-global-color-astglobalcolor8 );border-color:var( --e-global-color-a0996b1 );}.elementor-13967 .elementor-element.elementor-element-1dcc1b6 .elementor-button:hover svg, .elementor-13967 .elementor-element.elementor-element-1dcc1b6 .elementor-button:focus svg{fill:var( --e-global-color-astglobalcolor8 );}.elementor-13967 .elementor-element.elementor-element-8849814{--display:flex;--min-height:300px;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-widget-image .widget-image-caption{color:var( --e-global-color-text );font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );}.elementor-13967 .elementor-element.elementor-element-04b2695 img{width:100%;border-radius:36px 36px 36px 36px;}@media(max-width:1366px){.elementor-13967 .elementor-element.elementor-element-1dcc1b6{margin:20px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-13967 .elementor-element.elementor-element-8849814{--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:flex-start;}}@media(max-width:1024px){.elementor-13967 .elementor-element.elementor-element-61eac8f{--gap:16px 16px;--row-gap:16px;--column-gap:16px;--flex-wrap:wrap;}.elementor-13967 .elementor-element.elementor-element-8849814{--min-height:118px;}}@media(max-width:767px){.elementor-13967 .elementor-element.elementor-element-54521bd .elementor-heading-title{font-size:20px;line-height:28px;}}@media(min-width:768px){.elementor-13967 .elementor-element.elementor-element-fea922e{--width:821px;}.elementor-13967 .elementor-element.elementor-element-8849814{--width:400px;}}@media(max-width:1366px) and (min-width:768px){.elementor-13967 .elementor-element.elementor-element-fea922e{--width:600px;}.elementor-13967 .elementor-element.elementor-element-8849814{--width:390px;}}@media(max-width:1024px) and (min-width:768px){.elementor-13967 .elementor-element.elementor-element-61eac8f{--width:720px;}.elementor-13967 .elementor-element.elementor-element-fea922e{--width:450px;}.elementor-13967 .elementor-element.elementor-element-8849814{--width:250px;}}</style>\t\t<div data-elementor-type=\"loop-item\" data-elementor-id=\"13967\" class=\"elementor elementor-13967 e-loop-item e-loop-item-17625 post-17625 case-studies type-case-studies status-publish hentry ast-article-single\" data-elementor-post-type=\"elementor_library\" data-custom-edit-handle=\"1\">\n\t\t\t<div class=\"elementor-element elementor-element-61eac8f e-con-full e-flex e-con e-child\" data-id=\"61eac8f\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-fea922e e-con-full e-flex e-con e-child\" data-id=\"fea922e\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t<div class=\"elementor-element elementor-element-4201bbb e-con-full e-flex e-con e-child\" data-id=\"4201bbb\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-54521bd elementor-widget elementor-widget-heading\" data-id=\"54521bd\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default\">From Partnership to Stablecoin Launch</h4>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-56c1bd1 elementor-widget elementor-widget-heading\" data-id=\"56c1bd1\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<p class=\"elementor-heading-title elementor-size-default\">KEY Difference Wire amplified RYO Digital and GrainX’s stablecoin launch with a cross-industry communications strategy. By bridging crypto, finance, and agriculture media, we generated 150M+ global impressions, investor attention from Japan, and tangible business leads—elevating RYO from a blockchain project to an industry innovator.</p>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-1dcc1b6 button-dec elementor-widget elementor-widget-button\" data-id=\"1dcc1b6\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/case-studies/from-partnership-to-stablecoin-launch/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">LEARN MORE</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-8849814 e-con-full e-flex e-con e-child\" data-id=\"8849814\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-04b2695 elementor-widget elementor-widget-image\" data-id=\"04b2695\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source srcset=\"/_kd-assets/3bec1f3282d371363a4a60839bb46703.webp 400w, /_kd-assets/f7b9305af82997c1b01aa69ed57a163d.webp 300w\" sizes=\"(max-width: 400px) 100vw, 400px\" type=\"image/webp\"><img loading=\"lazy\" decoding=\"async\" width=\"400\" height=\"300\" src=\"/_kd-assets/d8f5d0272d5f5630f0251a9a0ea19402.jpg\" class=\"attachment-large size-large wp-image-17636\" alt=\"RYO Digital and GRNX Global cg\" srcset=\"/_kd-assets/d8f5d0272d5f5630f0251a9a0ea19402.jpg 400w, /_kd-assets/9a4be957889bac7e83c1d5d6b08916e5.jpg 300w\" sizes=\"(max-width: 400px) 100vw, 400px\" title=\"Success Stories 1\" data-eio=\"p\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div data-elementor-type=\"loop-item\" data-elementor-id=\"13967\" class=\"elementor elementor-13967 e-loop-item e-loop-item-17602 post-17602 case-studies type-case-studies status-publish hentry ast-article-single\" data-elementor-post-type=\"elementor_library\" data-custom-edit-handle=\"1\">\n\t\t\t<div class=\"elementor-element elementor-element-61eac8f e-con-full e-flex e-con e-child\" data-id=\"61eac8f\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-fea922e e-con-full e-flex e-con e-child\" data-id=\"fea922e\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t<div class=\"elementor-element elementor-element-4201bbb e-con-full e-flex e-con e-child\" data-id=\"4201bbb\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-54521bd elementor-widget elementor-widget-heading\" data-id=\"54521bd\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default\">Bitcoin.com Casino: Redefining Crypto Gaming with Exclusivity</h4>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-56c1bd1 elementor-widget elementor-widget-heading\" data-id=\"56c1bd1\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<p class=\"elementor-heading-title elementor-size-default\">Bitcoin.com Casino sets itself apart as a crypto-native platform backed by Bitcoin.com, offering instant deposits, an exclusive VIP club, and a trusted gaming arena. Through strategic promotion, we drove player signups and positioned it as more than a casino—it's a destination for serious crypto users seeking innovation and transparency.</p>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-1dcc1b6 button-dec elementor-widget elementor-widget-button\" data-id=\"1dcc1b6\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/case-studies/bitcoin-com-casino-redefining-crypto-gaming-with-exclusivity/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">LEARN MORE</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-8849814 e-con-full e-flex e-con e-child\" data-id=\"8849814\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-04b2695 elementor-widget elementor-widget-image\" data-id=\"04b2695\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"400\" height=\"300\" src=\"/_kd-assets/f37e7bcd1b17b0d4d90766fcb9283f3c.webp\" class=\"attachment-large size-large wp-image-17603\" alt=\"Bitcoin.com Casino cg\" srcset=\"/_kd-assets/f37e7bcd1b17b0d4d90766fcb9283f3c.webp 400w, /_kd-assets/a85e821fdaa7f51a98d1f58a57fe689b.webp 300w\" sizes=\"(max-width: 400px) 100vw, 400px\" title=\"Success Stories 2\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div data-elementor-type=\"loop-item\" data-elementor-id=\"13967\" class=\"elementor elementor-13967 e-loop-item e-loop-item-14152 post-14152 case-studies type-case-studies status-publish hentry ast-article-single\" data-elementor-post-type=\"elementor_library\" data-custom-edit-handle=\"1\">\n\t\t\t<div class=\"elementor-element elementor-element-61eac8f e-con-full e-flex e-con e-child\" data-id=\"61eac8f\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-fea922e e-con-full e-flex e-con e-child\" data-id=\"fea922e\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t<div class=\"elementor-element elementor-element-4201bbb e-con-full e-flex e-con e-child\" data-id=\"4201bbb\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-54521bd elementor-widget elementor-widget-heading\" data-id=\"54521bd\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default\">Unleash the Fun with WuffiTap: A Gamified Social Mining Experience on Telegram</h4>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-56c1bd1 elementor-widget elementor-widget-heading\" data-id=\"56c1bd1\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<p class=\"elementor-heading-title elementor-size-default\">WuffiTap, a gamified social mining game on Telegram’s Open Network (TON), lets players earn PAWs by tapping their screens. Part of the WUFFI ecosystem, it improves Tap-to-Earn gameplay with sustainable tokenomics—$TON spent on boosts buys and burns $WUF. Our network of 250+ crypto publications boosted launch, drawing 50,000 players on day one and establishing WuffiTap as a niche leader.</p>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-1dcc1b6 button-dec elementor-widget elementor-widget-button\" data-id=\"1dcc1b6\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/case-studies/unleash-the-fun-with-wuffitap-a-gamified-social-mining-experience-on-telegram/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">LEARN MORE</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-8849814 e-con-full e-flex e-con e-child\" data-id=\"8849814\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-04b2695 elementor-widget elementor-widget-image\" data-id=\"04b2695\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"400\" height=\"300\" src=\"/_kd-assets/30aac2587d3c3426f1721e80165446b2.webp\" class=\"attachment-large size-large wp-image-14153\" alt=\"wuffi tap cs\" srcset=\"/_kd-assets/30aac2587d3c3426f1721e80165446b2.webp 400w, /_kd-assets/24bb11673bd928cd47a12ed0bc751e6a.webp 300w\" sizes=\"(max-width: 400px) 100vw, 400px\" title=\"Success Stories 3\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div data-elementor-type=\"loop-item\" data-elementor-id=\"13967\" class=\"elementor elementor-13967 e-loop-item e-loop-item-13981 post-13981 case-studies type-case-studies status-publish hentry ast-article-single\" data-elementor-post-type=\"elementor_library\" data-custom-edit-handle=\"1\">\n\t\t\t<div class=\"elementor-element elementor-element-61eac8f e-con-full e-flex e-con e-child\" data-id=\"61eac8f\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-fea922e e-con-full e-flex e-con e-child\" data-id=\"fea922e\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t<div class=\"elementor-element elementor-element-4201bbb e-con-full e-flex e-con e-child\" data-id=\"4201bbb\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-54521bd elementor-widget elementor-widget-heading\" data-id=\"54521bd\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default\">NODO Prediction Market Scales 300,000 in TVL, Launches Social Mining Vertical</h4>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-56c1bd1 elementor-widget elementor-widget-heading\" data-id=\"56c1bd1\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<p class=\"elementor-heading-title elementor-size-default\">NODO's Social Mining feature aimed to stand out in a crowded crypto market. They created a guide explaining how users could earn XP Shares, but needed visibility. Our PR strategy amplified the guide across blockchain ecosystems like Polygon and Avalanche. The result? Immediate sign-ups and long-term user retention, cementing NODO's reputation as an innovative player.</p>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-1dcc1b6 button-dec elementor-widget elementor-widget-button\" data-id=\"1dcc1b6\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/case-studies/nodo-prediction-market-scales-300000-in-tvl-launches-social-mining-vertical/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">LEARN MORE</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-8849814 e-con-full e-flex e-con e-child\" data-id=\"8849814\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-04b2695 elementor-widget elementor-widget-image\" data-id=\"04b2695\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"400\" height=\"300\" src=\"/_kd-assets/bd132181c134649320ca1fb576acab7a.webp\" class=\"attachment-large size-large wp-image-13982\" alt=\"nodo\" srcset=\"/_kd-assets/bd132181c134649320ca1fb576acab7a.webp 400w, /_kd-assets/79950f15e15739a01ae2da2a93fa10b5.webp 300w\" sizes=\"(max-width: 400px) 100vw, 400px\" title=\"Success Stories 4\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div data-elementor-type=\"loop-item\" data-elementor-id=\"13967\" class=\"elementor elementor-13967 e-loop-item e-loop-item-13979 post-13979 case-studies type-case-studies status-publish hentry ast-article-single\" data-elementor-post-type=\"elementor_library\" data-custom-edit-handle=\"1\">\n\t\t\t<div class=\"elementor-element elementor-element-61eac8f e-con-full e-flex e-con e-child\" data-id=\"61eac8f\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-fea922e e-con-full e-flex e-con e-child\" data-id=\"fea922e\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t<div class=\"elementor-element elementor-element-4201bbb e-con-full e-flex e-con e-child\" data-id=\"4201bbb\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-54521bd elementor-widget elementor-widget-heading\" data-id=\"54521bd\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default\">Introducing SwapSpace Huddle: New Web3 and Crypto Podcast Launching September 3</h4>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-56c1bd1 elementor-widget elementor-widget-heading\" data-id=\"56c1bd1\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<p class=\"elementor-heading-title elementor-size-default\">SwapSpace launched its new podcast, SwapSpace Huddle, in a crowded market by simplifying complex Web3 topics through expert conversations, AMAs, and market analysis. With a strategic announcement across crypto media, they gained immediate buzz and listeners. Over time, the podcast became a key source for crypto insights, boosting SwapSpace’s brand recognition.</p>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-1dcc1b6 button-dec elementor-widget elementor-widget-button\" data-id=\"1dcc1b6\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/case-studies/introducing-swapspace-huddle-new-web3-and-crypto-podcast-launching-september-3/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">LEARN MORE</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-8849814 e-con-full e-flex e-con e-child\" data-id=\"8849814\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-04b2695 elementor-widget elementor-widget-image\" data-id=\"04b2695\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"400\" height=\"300\" src=\"/_kd-assets/8336f54dffdbf1f3440c971b9c62112f.webp\" class=\"attachment-large size-large wp-image-13980\" alt=\"swapspace\" srcset=\"/_kd-assets/8336f54dffdbf1f3440c971b9c62112f.webp 400w, /_kd-assets/842b49135c47895ed930d3a80adc228e.webp 300w\" sizes=\"(max-width: 400px) 100vw, 400px\" title=\"Success Stories 5\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div data-elementor-type=\"loop-item\" data-elementor-id=\"13967\" class=\"elementor elementor-13967 e-loop-item e-loop-item-13957 post-13957 case-studies type-case-studies status-publish hentry ast-article-single\" data-elementor-post-type=\"elementor_library\" data-custom-edit-handle=\"1\">\n\t\t\t<div class=\"elementor-element elementor-element-61eac8f e-con-full e-flex e-con e-child\" data-id=\"61eac8f\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-fea922e e-con-full e-flex e-con e-child\" data-id=\"fea922e\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t<div class=\"elementor-element elementor-element-4201bbb e-con-full e-flex e-con e-child\" data-id=\"4201bbb\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-54521bd elementor-widget elementor-widget-heading\" data-id=\"54521bd\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default\">BoundlessPay’s $BPay Token LBP Launch on Fjord Foundry</h4>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-56c1bd1 elementor-widget elementor-widget-heading\" data-id=\"56c1bd1\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<p class=\"elementor-heading-title elementor-size-default\">BoundlessPay faced the challenge of launching their $BPay token in a competitive market. To stand out, they created a guide on their approach to digital finance and fair token distribution. With the help of a PR network, their story spread across 250+ crypto publications. This led to a surge in website traffic, token interest, and over 100,000 new users, establishing them as a major player.</p>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-1dcc1b6 button-dec elementor-widget elementor-widget-button\" data-id=\"1dcc1b6\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/case-studies/boundlesspays-bpay-token-lbp-launch-on-fjord-foundry/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">LEARN MORE</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-8849814 e-con-full e-flex e-con e-child\" data-id=\"8849814\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-04b2695 elementor-widget elementor-widget-image\" data-id=\"04b2695\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img loading=\"lazy\" decoding=\"async\" width=\"400\" height=\"300\" src=\"/_kd-assets/47e67dc6f630a816c28c2dd72d6bbc80.webp\" class=\"attachment-large size-large wp-image-13960\" alt=\"BPay\" srcset=\"/_kd-assets/47e67dc6f630a816c28c2dd72d6bbc80.webp 400w, /_kd-assets/69e07ebf112f66d9c30d69893f0e5832.webp 300w\" sizes=\"(max-width: 400px) 100vw, 400px\" title=\"Success Stories 6\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\n\t\t\t\t\t\t</div>"
+    }
+   ]
+  },
+  {
+   "id": "05d8697",
+   "c": [
+    {
+     "id": "dd2ea1c",
+     "c": [
+      {
+       "id": "81618ab",
+       "kind": "heading"
+      },
+      {
+       "id": "342f88d",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "903ff84",
+       "kind": "heading"
+      },
+      {
+       "id": "2f2c1d1",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "412fd1f",
+       "c": [
+        {
+         "id": "bb93aba",
+         "c": [
+          {
+           "id": "9d0180c",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14750",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "b3b61d2",
+         "c": [
+          {
+           "id": "922a4f7",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14752",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "d455c5e",
+         "c": [
+          {
+           "id": "8560b58",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14753",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "0f5a20b",
+         "c": [
+          {
+           "id": "227a395",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14751",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "15a5c47",
+         "c": [
+          {
+           "id": "4fc44ef",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14755",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "b8d825c",
+         "c": [
+          {
+           "id": "6091db2",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14754",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+  "seo": {
+    "title": "KEY Difference Wire - About Us",
+    "description": "Our expert media team ensures your news reaches premier platforms, boosting visibility and impact in the blockchain landscape."
+  },
+  "sections": [
+    {
+      "id": "461747b",
+      "label": "We empower your projects",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "b4d524d",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "We empower your projects",
+              "tag": "h1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "cc2c19c",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "We publish important news across premier media platforms with just a click, elevating your visibility and impacting the crypto and blockchain landscape.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "05e2110",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "At KEY Difference Wire, we boast an experienced media team with extensive connections to media outlets, ensuring your PR is delivered to the right target audience effectively.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "f39cb30",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/822f7392933e6b13c2e0d68276e27191.webp",
+              "alt": "About 1",
+              "href": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "dc626b8",
+      "label": "Why choose",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "d5ef061",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Why choose",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "1a64f4e",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/f610ccf6cfa13c7371b1933c1e0a86c9.webp",
+              "alt": "key wire difference",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "30775e2",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "While you focus on building your project, we handle all the attention it deserves. Our user-friendly platform simplifies the process of submitting your press release and our automated distribution ensures your stories are featured in top-notch media outlets on time.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "3d2a51b",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "1",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "e2b4458",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "2",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "925ad38",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "3",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "310de6c",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Share your press release",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "2f7620f",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Easily upload your press release using our intuitive user interface.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "5c65037",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Pay",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "469931c",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "We have 3 packages. Key is recognized as the best in the market. Pay for it.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "9f1d460",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Get Results",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7787835",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Watch your press release get featured in top-tier media outlets.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "56a0197",
+      "label": "Why choose",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "ded37a1",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Why choose",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6bfc39f",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/f610ccf6cfa13c7371b1933c1e0a86c9.webp",
+              "alt": "key wire difference",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "4e772ec",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "While you focus on building your project, we handle all the attention it deserves. Our user-friendly platform simplifies the process of submitting your press release and our automated distribution ensures your stories are featured in top-notch media outlets on time.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "12d0293",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "1",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "a9ea4f6",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Share your press release",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "78590c6",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Easily upload your press release using our intuitive user interface.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "d2a3e7e",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "2",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "dd3b4a5",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Pay",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "881386c",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "We have 3 packages. Key is recognized as the best in the market. Pay for it.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "8e19f0a",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "3",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "0779a8a",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Get Results",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "f80a02c",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Watch your press release get featured in top-tier media outlets.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fb33247",
+      "label": "Embark on a journey with KEY Difference Wire today",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "ea2d9f7",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Embark on a journey with KEY Difference Wire today",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "0ea7b4a",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Submit your inaugural press release or schedule a consultation with our team!",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "76c919f",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "GET STARTED",
+              "href": "/wire/pricing/"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

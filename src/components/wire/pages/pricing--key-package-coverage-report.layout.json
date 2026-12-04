@@ -1,0 +1,427 @@
+{
+ "route": "/wire/pricing/key-package-coverage-report/",
+ "pageId": "14772",
+ "bodyClass": "wp-singular page-template-default page page-id-14772 page-child parent-pageid-7828 wp-theme-astra theme-astra woocommerce-no-js ast-desktop ast-page-builder-template ast-no-sidebar astra-4.11.5 group-blog ast-single-post ast-inherit-site-logo-transparent ast-hfb-header thjmf-theme-astra elementor-page-3299 elementor-default elementor-kit-7 elementor-page elementor-page-14772",
+ "shell": {
+  "open": "<div class=\"ast-container\"><div id=\"primary\" class=\"content-area primary\"><main id=\"main\" class=\"site-main\"><article class=\"post-14772 page type-page status-publish ast-article-single\" id=\"post-14772\" itemtype=\"https://schema.org/CreativeWork\" itemscope=\"itemscope\"><div class=\"entry-content clear\" itemprop=\"text\"><div data-elementor-type=\"wp-page\" data-elementor-id=\"14772\" class=\"elementor elementor-14772\" data-elementor-post-type=\"page\">",
+  "close": "</div></div></article></main></div></div>"
+ },
+ "sections": [
+  {
+   "id": "782ffd7",
+   "c": [
+    {
+     "id": "981214f",
+     "c": [
+      {
+       "id": "f2e2942",
+       "c": [
+        {
+         "id": "377376b",
+         "kind": "heading"
+        },
+        {
+         "id": "09baf92",
+         "kind": "heading"
+        },
+        {
+         "id": "73d7c99",
+         "kind": "raw",
+         "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+        },
+        {
+         "id": "190de33",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8433939",
+   "c": [
+    {
+     "id": "66d1213",
+     "c": [
+      {
+       "id": "b31bbe7",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-full size-full"
+       }
+      },
+      {
+       "id": "41b1832",
+       "c": [
+        {
+         "id": "faadbe1",
+         "kind": "heading"
+        },
+        {
+         "id": "44f839f",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4127f4",
+     "c": [
+      {
+       "id": "cda3a5f",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-full size-full"
+       }
+      },
+      {
+       "id": "9d017fe",
+       "c": [
+        {
+         "id": "118c1a8",
+         "kind": "heading"
+        },
+        {
+         "id": "252c535",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2c2f6a3",
+     "c": [
+      {
+       "id": "9916452",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-full size-full"
+       }
+      },
+      {
+       "id": "5a2befd",
+       "c": [
+        {
+         "id": "4220490",
+         "kind": "heading"
+        },
+        {
+         "id": "c1cfc9b",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "65bd215",
+     "c": [
+      {
+       "id": "99c9de9",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-full size-full"
+       }
+      },
+      {
+       "id": "e164763",
+       "c": [
+        {
+         "id": "cec2496",
+         "kind": "heading"
+        },
+        {
+         "id": "0e38a64",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "86645b2",
+     "c": [
+      {
+       "id": "3041730",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-full size-full"
+       }
+      },
+      {
+       "id": "15bf994",
+       "c": [
+        {
+         "id": "1420e66",
+         "kind": "heading"
+        },
+        {
+         "id": "00042c0",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "caa8aa6",
+     "c": [
+      {
+       "id": "69221d5",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-full size-full"
+       }
+      },
+      {
+       "id": "f6de72a",
+       "c": [
+        {
+         "id": "acb7dc6",
+         "kind": "heading"
+        },
+        {
+         "id": "04f5a4b",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "6452e0e",
+     "c": [
+      {
+       "id": "d1b1436",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-full size-full"
+       }
+      },
+      {
+       "id": "313851e",
+       "c": [
+        {
+         "id": "1fc08fd",
+         "kind": "heading"
+        },
+        {
+         "id": "2b87604",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ac1a95b",
+     "c": [
+      {
+       "id": "6bffda0",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-full size-full"
+       }
+      },
+      {
+       "id": "cc76be1",
+       "c": [
+        {
+         "id": "b5870e2",
+         "kind": "heading"
+        },
+        {
+         "id": "fbacbf0",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "14d104d",
+     "c": [
+      {
+       "id": "5a38263",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-full size-full"
+       }
+      },
+      {
+       "id": "8f17638",
+       "c": [
+        {
+         "id": "4211212",
+         "kind": "heading"
+        },
+        {
+         "id": "160f27b",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c15619e",
+     "c": [
+      {
+       "id": "fd78689",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-full size-full"
+       }
+      },
+      {
+       "id": "4cfc6ee",
+       "c": [
+        {
+         "id": "1d70bf5",
+         "kind": "heading"
+        },
+        {
+         "id": "11a8508",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bc6139b",
+   "c": [
+    {
+     "id": "7b0c566",
+     "kind": "button",
+     "extra": {
+      "linkId": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "341aedf",
+   "c": [
+    {
+     "id": "a6bf2a2",
+     "c": [
+      {
+       "id": "03cb672",
+       "kind": "heading"
+      },
+      {
+       "id": "c11c82c",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "f82bcc7",
+       "kind": "heading"
+      },
+      {
+       "id": "39f7380",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "eca6b45",
+       "c": [
+        {
+         "id": "8aba88b",
+         "c": [
+          {
+           "id": "64be620",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14750",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "fd1b7a2",
+         "c": [
+          {
+           "id": "abf9026",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14752",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "40e5842",
+         "c": [
+          {
+           "id": "53eef77",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14753",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "5eca449",
+         "c": [
+          {
+           "id": "7a8f9ce",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14751",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "b0df496",
+         "c": [
+          {
+           "id": "8454b55",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14755",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        },
+        {
+         "id": "022b466",
+         "c": [
+          {
+           "id": "8a690e1",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-14754",
+            "width": "526",
+            "height": "159"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

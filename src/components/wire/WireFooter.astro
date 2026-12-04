@@ -18,8 +18,8 @@ const icons: Record<string, { cls: string; label: string; html: string }> = {
   <El id="275bbe6"><El id="5bd79e1">
     <El id="7263e9c">
       <El id="45b0511"><div class="elementor-social-icons-wrapper elementor-grid" role="list">
-        {c.socials.map(s => { const i = icons[s.icon] ?? icons.link; return (
-          <span class="elementor-grid-item" role="listitem"><a class={`elementor-icon elementor-social-icon elementor-social-icon-${i.cls}`} href={s.href} target="_blank" rel="noopener"><span class="elementor-screen-only">{i.label}</span><Fragment set:html={i.html} /></a></span>); })}
+        {c.socials.map(s => { const i = icons[s.icon] ?? icons.link; return (<>
+          <span class="elementor-grid-item" role="listitem"><a class={`elementor-icon elementor-social-icon elementor-social-icon-${i.cls}`} href={s.href} target="_blank" rel="noopener"><span class="elementor-screen-only">{i.label}</span><Fragment set:html={i.html} /></a></span><Fragment set:html=" " /></>); })}
       </div></El>
       <El id="e97fdbc"><Heading id="ddf51d6" text={c.address.text} href={c.address.href} target="_blank" /></El>
     </El>

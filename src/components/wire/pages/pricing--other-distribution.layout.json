@@ -1,0 +1,329 @@
+{
+ "route": "/wire/pricing/other-distribution/",
+ "pageId": "17393",
+ "bodyClass": "wp-singular page-template-default page page-id-17393 page-child parent-pageid-7828 wp-theme-astra theme-astra woocommerce-no-js ast-desktop ast-page-builder-template ast-no-sidebar astra-4.11.5 group-blog ast-single-post ast-inherit-site-logo-transparent ast-hfb-header thjmf-theme-astra elementor-page-3299 elementor-default elementor-kit-7 elementor-page elementor-page-17393",
+ "shell": {
+  "open": "<div class=\"ast-container\"><div id=\"primary\" class=\"content-area primary\"><main id=\"main\" class=\"site-main\"><article class=\"post-17393 page type-page status-publish ast-article-single\" id=\"post-17393\" itemtype=\"https://schema.org/CreativeWork\" itemscope=\"itemscope\"><div class=\"entry-content clear\" itemprop=\"text\"><div data-elementor-type=\"wp-page\" data-elementor-id=\"17393\" class=\"elementor elementor-17393\" data-elementor-post-type=\"page\">",
+  "close": "</div></div></article></main></div></div>"
+ },
+ "sections": [
+  {
+   "id": "121a516",
+   "c": [
+    {
+     "id": "3aa37f3",
+     "c": [
+      {
+       "id": "f9de37a",
+       "kind": "heading"
+      },
+      {
+       "id": "992e0ab",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "69ea301",
+       "c": [
+        {
+         "id": "3d976d9",
+         "c": [
+          {
+           "id": "77ca264",
+           "c": [
+            {
+             "id": "d5ebef3",
+             "c": [
+              {
+               "id": "de4222f",
+               "c": [
+                {
+                 "id": "17de7e3",
+                 "kind": "heading"
+                },
+                {
+                 "id": "0b22b98",
+                 "kind": "raw",
+                 "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+                },
+                {
+                 "id": "8ab7992",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "bce0927",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+              },
+              {
+               "id": "0a6cb47",
+               "kind": "heading"
+              }
+             ]
+            },
+            {
+             "id": "9de02c5",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+            },
+            {
+             "id": "dfd3509",
+             "c": [
+              {
+               "id": "9f669fb",
+               "c": [
+                {
+                 "id": "7118686",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "b577c07",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+              },
+              {
+               "id": "30e3a6f",
+               "kind": "raw",
+               "raw": "<ul class=\"elementor-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Distribution to 10 crypto news outlets, including: <img decoding=\"async\" src=\"/_kd-assets/660919f7b035ea7a6c7db4099a8e9233.webp\" alt=\"Times Tabloid Cryptopolitan Bticoin News Coinpaper\" style=\"display: inline;border-radius: 7px;width: 290px;height: auto;margin-top: 7px\" title=\"Other Distribution 1\"></span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Featured on the homepage of all news outlets</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Customer support</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">SEO adjustments</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Editorial Assistance</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Comprehensive Reports with Live Links</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Targeted Journalist Outreach</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Up to 5 images included</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Up to 1 embedded video</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "2d89ad5",
+           "c": [
+            {
+             "id": "7a9f4ac",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "dbc2a11",
+             "kind": "raw",
+             "raw": "<a rel=\"nofollow\" href=\"/wire/pricing/other-distribution/?add-to-cart=17504\" data-quantity=\"1\" data-product_id=\"17504\" class=\"product_type_simple add_to_cart_button ajax_add_to_cart elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Get Started</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>"
+            },
+            {
+             "id": "be1f5e3",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "8d3c17d",
+             "kind": "button",
+             "extra": {
+              "linkId": ""
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "7777fa8",
+         "c": [
+          {
+           "id": "ec05c06",
+           "c": [
+            {
+             "id": "acc9d8a",
+             "c": [
+              {
+               "id": "201166c",
+               "c": [
+                {
+                 "id": "58e6a5a",
+                 "kind": "heading"
+                },
+                {
+                 "id": "d462a95",
+                 "kind": "raw",
+                 "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+                },
+                {
+                 "id": "10f7ebb",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "e0e916b",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+              },
+              {
+               "id": "f97454e",
+               "kind": "heading"
+              }
+             ]
+            },
+            {
+             "id": "b763c95",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+            },
+            {
+             "id": "9bb0d1a",
+             "c": [
+              {
+               "id": "3265d63",
+               "c": [
+                {
+                 "id": "aa48860",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "4378ec4",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+              },
+              {
+               "id": "b4be5e7",
+               "kind": "raw",
+               "raw": "<ul class=\"elementor-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">For content focusing on new services/products, management changes, business expansions, events, partnerships, mergers, etc.</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Includes distribution to mainstream media outlets in New York and the surrounding metro area, such as <span style=\"color:#DEFF60;font-style: italic\">The New York Times, Yahoo Finance, Barchart, Business Insider, The Wallstreet Journal,</span> and more</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Includes real-time full-text delivery to websites and databases, and to print and broadcast media</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Featured on the homepage of all news outlets</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Customer support</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">SEO adjustments</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Editorial Assistance</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Comprehensive Reports with Live Links</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "ffea521",
+           "c": [
+            {
+             "id": "b97bf1e",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "bfa119f",
+             "kind": "raw",
+             "raw": "<a rel=\"nofollow\" href=\"/wire/pricing/other-distribution/?add-to-cart=17505\" data-quantity=\"1\" data-product_id=\"17505\" class=\"product_type_simple add_to_cart_button ajax_add_to_cart elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Get Started</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>"
+            },
+            {
+             "id": "1b7c9c3",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "934b826",
+             "kind": "button",
+             "extra": {
+              "linkId": ""
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "a855524",
+         "c": [
+          {
+           "id": "7bcd588",
+           "c": [
+            {
+             "id": "361d91c",
+             "c": [
+              {
+               "id": "848ad19",
+               "c": [
+                {
+                 "id": "22a3032",
+                 "kind": "heading"
+                },
+                {
+                 "id": "82b62e4",
+                 "kind": "raw",
+                 "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+                },
+                {
+                 "id": "bfa56a6",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "5e82ef5",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+              },
+              {
+               "id": "08d5ac4",
+               "kind": "heading"
+              }
+             ]
+            },
+            {
+             "id": "290dfef",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+            },
+            {
+             "id": "fbd437b",
+             "c": [
+              {
+               "id": "22d803e",
+               "c": [
+                {
+                 "id": "d1d4381",
+                 "kind": "heading"
+                }
+               ]
+              },
+              {
+               "id": "ee753d1",
+               "kind": "raw",
+               "raw": "<div class=\"elementor-divider\">\n\t\t\t<span class=\"elementor-divider-separator\">\n\t\t\t\t\t\t</span>\n\t\t</div>"
+              },
+              {
+               "id": "c2a5eb3",
+               "kind": "raw",
+               "raw": "<ul class=\"elementor-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Includes a comprehensive &amp; pinpoint delivery of your news to the nation’s daily newspapers, news bureaus, business journals, weekly publications, television and radio stations</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Includes comprehensive online media, the Associated Press, and professional investors and analysts via financial media such as <span style=\"color:#DEFF60;font-style: italic\">Dow Jones, Bloomberg, Thomson Reuters,</span> and many others</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Featured on the homepage of all news outlets</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Customer support</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">SEO adjustments</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Editorial Assistance</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fas fa-check\"></i>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Comprehensive Reports with Live Links</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "14486e7",
+           "c": [
+            {
+             "id": "958bac8",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "645897c",
+             "kind": "raw",
+             "raw": "<a rel=\"nofollow\" href=\"/wire/pricing/other-distribution/?add-to-cart=17506\" data-quantity=\"1\" data-product_id=\"17506\" class=\"product_type_simple add_to_cart_button ajax_add_to_cart elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Get Started</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>"
+            },
+            {
+             "id": "5e48695",
+             "kind": "raw",
+             "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+            },
+            {
+             "id": "9b6ff34",
+             "kind": "button",
+             "extra": {
+              "linkId": ""
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

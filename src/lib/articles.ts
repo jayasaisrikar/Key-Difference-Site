@@ -62,9 +62,9 @@ export async function renderArticle(slug: string): Promise<string | null> {
 }
 
 // Adds Keystatic articles as the first cards of the /wire/newsroom/ list, cloned from an existing card.
-export function injectIntoList(html: string, articles: Article[]) {
+export function injectIntoList(html: string, articles: Article[], fragment = false) {
   if (!articles.length) return html;
-  const $ = cheerio.load(html);
+  const $ = fragment ? cheerio.load(html, null, false) : cheerio.load(html);
   const first = $('.e-loop-item').first();
   if (!first.length) return html;
   for (const a of [...articles].reverse()) {

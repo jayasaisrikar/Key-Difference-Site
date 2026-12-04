@@ -1,0 +1,141 @@
+{
+ "route": "/wire/privacy-policy/",
+ "pageId": "9847",
+ "bodyClass": "wp-singular page-template-default page page-id-9847 page-child parent-pageid-7601 wp-theme-astra theme-astra woocommerce-no-js ast-desktop ast-page-builder-template ast-no-sidebar astra-4.11.5 group-blog ast-single-post ast-inherit-site-logo-transparent ast-hfb-header thjmf-theme-astra elementor-page-3299 elementor-default elementor-kit-7 elementor-page elementor-page-9847",
+ "shell": {
+  "open": "<div class=\"ast-container\"><div id=\"primary\" class=\"content-area primary\"><main id=\"main\" class=\"site-main\"><article class=\"post-9847 page type-page status-publish ast-article-single\" id=\"post-9847\" itemtype=\"https://schema.org/CreativeWork\" itemscope=\"itemscope\"><div class=\"entry-content clear\" itemprop=\"text\"><div data-elementor-type=\"wp-page\" data-elementor-id=\"9847\" class=\"elementor elementor-9847\" data-elementor-post-type=\"page\">",
+  "close": "</div></div></article></main></div></div>"
+ },
+ "sections": [
+  {
+   "id": "7925f728",
+   "c": [
+    {
+     "id": "498c10db",
+     "c": [
+      {
+       "id": "58a2193f",
+       "kind": "heading"
+      },
+      {
+       "id": "6a151cc",
+       "kind": "heading"
+      },
+      {
+       "id": "11f6d2db",
+       "kind": "html"
+      },
+      {
+       "id": "4e323364",
+       "kind": "heading"
+      },
+      {
+       "id": "f642514",
+       "kind": "heading"
+      },
+      {
+       "id": "18ed66db",
+       "kind": "html"
+      },
+      {
+       "id": "21f4d66f",
+       "kind": "heading"
+      },
+      {
+       "id": "182442c4",
+       "kind": "html"
+      },
+      {
+       "id": "ca21d46",
+       "kind": "heading"
+      },
+      {
+       "id": "69e8d4e",
+       "kind": "html"
+      },
+      {
+       "id": "2e0a28da",
+       "kind": "heading"
+      },
+      {
+       "id": "628f3830",
+       "kind": "html"
+      },
+      {
+       "id": "4322ecbb",
+       "kind": "heading"
+      },
+      {
+       "id": "4f2d0e34",
+       "kind": "html"
+      },
+      {
+       "id": "91c83d2",
+       "kind": "heading"
+      },
+      {
+       "id": "0c09561",
+       "kind": "html"
+      },
+      {
+       "id": "d2afced",
+       "kind": "heading"
+      },
+      {
+       "id": "63481e0",
+       "kind": "html"
+      },
+      {
+       "id": "24c6544",
+       "kind": "heading"
+      },
+      {
+       "id": "15c06cd",
+       "kind": "html"
+      },
+      {
+       "id": "4c25aa9",
+       "kind": "heading"
+      },
+      {
+       "id": "8bc340a",
+       "kind": "html"
+      },
+      {
+       "id": "9566750",
+       "kind": "heading"
+      },
+      {
+       "id": "3772d05",
+       "kind": "html"
+      },
+      {
+       "id": "ca24b5e",
+       "kind": "heading"
+      },
+      {
+       "id": "19ee41d",
+       "kind": "html"
+      },
+      {
+       "id": "93f9cc3",
+       "kind": "heading"
+      },
+      {
+       "id": "a5aed6e",
+       "kind": "html"
+      },
+      {
+       "id": "c11da29",
+       "kind": "heading"
+      },
+      {
+       "id": "aa5435f",
+       "kind": "html"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
