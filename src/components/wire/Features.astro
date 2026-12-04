@@ -1,0 +1,22 @@
+---
+// Feature cards with looping videos. Card N reuses the styling of original card N (cycling for extra cards).
+import El from '../el/El.astro'; import Heading from '../el/Heading.astro'; import Spacer from '../el/Spacer.astro'; import Video from '../el/Video.astro';
+interface Props { title: string; items: { title: string; body: string; video: string }[] }
+const slots = [
+  ['c37e3b5', 'b81a561', '55ee3a5', '738d2d3', 'c9ce2fd', '9249831', 'a4517fc'],
+  ['564bd12', '45359ac', 'e07473e', 'f1aee0a', '548cca8', '1cd1d1f', '6140a75'],
+  ['8af4705', '6316fdf', '25af179', '99f7b1b', '1daf134', '05d085c', 'c55160c'],
+  ['59002bf', '066e723', '320f6cd', 'd3a415c', '197bbdf', '4aea3f6', '6957d1e'],
+];
+const { title, items } = Astro.props;
+---
+<El id="03d13ee"><El id="f83c8fb">
+  <El id="dfdf9e2"><Heading id="f080403" tag="h2" text={title} /></El>
+  <Spacer id="66b80c8" />
+  <El id="729487b">{items.map((item, i) => { const [card, text, h, sp, b, vc, v] = slots[i % slots.length]; return (
+    <El id={card}>
+      <El id={text}><Heading id={h} text={item.title} /><Spacer id={sp} /><Heading id={b} text={item.body} /></El>
+      <El id={vc}>{item.video && <Video id={v} src={item.video} />}</El>
+    </El>); })}
+  </El>
+</El></El>

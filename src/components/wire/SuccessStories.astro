@@ -1,0 +1,21 @@
+---
+import El from '../el/El.astro'; import Heading from '../el/Heading.astro'; import Spacer from '../el/Spacer.astro'; import Button from '../el/Button.astro'; import Image from '../el/Image.astro';
+import loopCss from './loop-13967.css?raw';
+interface Story { title: string; body: string; buttonLabel: string; href: string; image: { src: string; alt?: string } }
+interface Props { title: string; items: Story[]; showMore: { label: string; href: string } }
+const { title, items, showMore } = Astro.props;
+---
+<El id="6bc4a30"><El id="f9395be">
+  <Heading id="9384d40" tag="h2" text={title} /><Spacer id="7783ac3" />
+  <El id="955beaf"><div class="elementor-widget-container"><div class="elementor-loop-container elementor-grid" role="list">
+    <style id="loop-13967" set:html={loopCss}></style>
+    {items.map(s => (
+      <div data-elementor-type="loop-item" data-elementor-id="13967" class="elementor elementor-13967 e-loop-item case-studies type-case-studies status-publish hentry ast-article-single" data-elementor-post-type="elementor_library">
+        <El id="61eac8f">
+          <El id="fea922e"><El id="4201bbb"><Heading id="54521bd" tag="h4" text={s.title} /><Heading id="56c1bd1" text={s.body} /></El><Button id="1dcc1b6" label={s.buttonLabel} href={s.href} /></El>
+          <El id="8849814"><Image id="04b2695" {...s.image} class="attachment-large size-large" /></El>
+        </El>
+      </div>))}
+  </div></div></El>
+  <Spacer id="8ac47e6" /><Button id="04b44d1" {...showMore} />
+</El></El>

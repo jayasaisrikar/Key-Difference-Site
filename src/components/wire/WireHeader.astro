@@ -1,0 +1,48 @@
+---
+import El from '../el/El.astro'; import Heading from '../el/Heading.astro'; import Spacer from '../el/Spacer.astro'; import Button from '../el/Button.astro'; import Image from '../el/Image.astro';
+import NavMenu from './NavMenu.astro';
+import chrome from '../../../content/wire/chrome.json';
+const c = chrome;
+---
+<header data-elementor-type="header" data-elementor-id="8170" class="elementor elementor-8170 elementor-location-header" data-elementor-post-type="elementor_library">
+  <!-- desktop -->
+  <El id="83b2ab9"><El id="b34d98d">
+    <El id="607b4ea">
+      <El id="ec58960"><Image id="f6b5b92" {...c.logo} href="/wire/" /></El>
+      <El id="9b10a3e"><Image id="b581a31" {...c.mainSiteLogo} href="/" /></El>
+    </El>
+    <El id="f2b3de6">
+      <NavMenu id="dd49f21" items={c.nav} toggle />
+      <El id="83581b5"><Button id="68ac6bb" {...c.cta} linkId="learn" /></El>
+    </El>
+  </El></El>
+  <!-- mobile bar -->
+  <El id="1977e91"><El id="c851afa">
+    <Image id="00d82da" {...c.logo} href="/wire/" />
+    <El id="b36bb0f"><Image id="1bf0aa9" {...c.menuIcon} alt="h-menu" title="h-menu" class="" /></El>
+  </El></El>
+  <!-- mobile menu -->
+  <El id="c2ebd9e"><El id="6c0e3c8">
+    <NavMenu id="f37cc66" items={c.nav} vertical />
+    <Spacer id="411ff3f" />
+    <Button id="f80844b" {...c.cta} linkId="learn" />
+    <Spacer id="0e2b3c6" />
+    <El id="63d6d3e"><Heading id="7739a1c" text={c.backToMainLabel} /><Image id="a6d7456" {...c.mobileMainSiteLogo} href="/" /></El>
+  </El></El>
+  <El id="a25af69"><El id="11821e7"><script is:inline>
+document.addEventListener('DOMContentLoaded', function () {
+  var burger = document.querySelector('.hb-icon'), menu = document.querySelector('.menu-mobile-n');
+  if (!burger || !menu) return;
+  var x = document.createElement('img');
+  x.src = '/_kd-assets/x-i.svg'; x.alt = 'Close menu'; x.style.display = 'none';
+  burger.parentNode.insertBefore(x, burger.nextSibling);
+  function close() { menu.classList.remove('open'); setTimeout(function () { menu.style.display = 'none'; burger.style.display = 'block'; x.style.display = 'none'; }, 1000); }
+  burger.addEventListener('click', function () {
+    if (menu.classList.contains('open')) return close();
+    menu.style.display = 'block';
+    setTimeout(function () { menu.classList.add('open'); burger.style.display = 'none'; x.style.display = 'block'; }, 10);
+  });
+  x.addEventListener('click', function () { if (menu.classList.contains('open')) close(); });
+});
+</script></El></El>
+</header>

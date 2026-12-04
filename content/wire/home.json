@@ -1,0 +1,944 @@
+{
+  "seo": {
+    "title": "KEY Difference Wire - PUBLICITY ON 250+ NEWS SITES",
+    "description": "Gain visibility on leading Web3 and traditional influential news sites inaccessible to your competitors, with millions of monthly readers."
+  },
+  "hero": {
+    "title": "Crypto Press Release Platform",
+    "subtitle": "That Builds Your Crypto Brand’s Reputation *Without* Breaking The Bank",
+    "body": "KEY Difference Wire is the fastest and easiest way to broadcast your crypto news on over 250 industry leading publications, so you can build your brand's authority – **at an unbeatable price.**",
+    "button": {
+      "label": "GET STARTED",
+      "href": "/wire/pricing/"
+    }
+  },
+  "topSites": {
+    "title": "Get Your Crypto News on These Top Sites\n100% Guaranteed",
+    "body": "We guarantee your news will appear on the leading crypto and blockchain publications. We have vetted every site in our network for quality and reach. This means your message doesn't just go out - it gets seen by the right people — investors, developers, and enthusiasts."
+  },
+  "publishers": {
+    "rows": [
+      {
+        "logos": [
+          {
+            "src": "/_kd-assets/464babc98c1b01eef2aec069dde4987a.webp",
+            "alt": "IM-1"
+          },
+          {
+            "src": "/_kd-assets/ce71487f478711cf32effbec317131e9.webp",
+            "alt": "logo-news-21"
+          },
+          {
+            "src": "/_kd-assets/46caf934f4aa707b47142e8ffc6f51ce.webp",
+            "alt": "logo-news-17"
+          },
+          {
+            "src": "/_kd-assets/f6b11b413270dd5076943ba3ab505642.webp",
+            "alt": "CT-1"
+          },
+          {
+            "src": "/_kd-assets/1804bb19d294b81a6abdf01f7f0cdd64.webp",
+            "alt": "CD-1"
+          },
+          {
+            "src": "/_kd-assets/25787a93b35bc682cc3ea4f5d86fa4ee.webp",
+            "alt": "logo-news-22"
+          },
+          {
+            "src": "/_kd-assets/e0abf5ef0859f49a458cfb84ba45bada.webp",
+            "alt": "Bitcoinist-1"
+          },
+          {
+            "src": "/_kd-assets/2f8214b6946650e981cb1230eb4ae84e.webp",
+            "alt": "logo-news-13"
+          },
+          {
+            "src": "/_kd-assets/3367020a3d2e1ffd14175107cb58e645.webp",
+            "alt": "logo-news-20"
+          },
+          {
+            "src": "/_kd-assets/89b6ba93b4e6b65ae8b192468f7b8c91.webp",
+            "alt": "logo-news-19"
+          },
+          {
+            "src": "/_kd-assets/72188c21aefee5dbfbac9e49e6e0f2cc.webp",
+            "alt": "logo-news-25"
+          },
+          {
+            "src": "/_kd-assets/66e8a1fcba17cc35479db56cd31e7181.webp",
+            "alt": "CMC-l"
+          },
+          {
+            "src": "/_kd-assets/9672b10421a403e25ebc0c16221ba68a.webp",
+            "alt": "cryptopolitan"
+          },
+          {
+            "src": "/_kd-assets/4113bf4c13566ab88d20958bd8d53f7f.webp",
+            "alt": "the-Cryptonomist"
+          },
+          {
+            "src": "/_kd-assets/fca9e00f0d1e5fc3f4c4bc45d496733c.webp",
+            "alt": "mpost"
+          },
+          {
+            "src": "/_kd-assets/9ccb425774849e2fda52f1417f16d2c9.webp",
+            "alt": "Coin-Journal"
+          },
+          {
+            "src": "/_kd-assets/86ff3a18cfc5d7b267c787edecc7fd15.webp",
+            "alt": "coin-gabbar-logo"
+          }
+        ]
+      },
+      {
+        "logos": [
+          {
+            "src": "/_kd-assets/1446c1541a0001ad207e9f2c04fd8a42.webp",
+            "alt": "logo-news-27"
+          },
+          {
+            "src": "/_kd-assets/cdb9d096ab0bcb972ebf669b3457100d.webp",
+            "alt": "logo-news-9"
+          },
+          {
+            "src": "/_kd-assets/f249699b1d00b986002a4916c4df2013.webp",
+            "alt": "logo-news-11"
+          },
+          {
+            "src": "/_kd-assets/7b1587f0c1d39b513c0f07f06e1a77f0.webp",
+            "alt": "logo-news-1"
+          },
+          {
+            "src": "/_kd-assets/c503767d28ea90777a35eacadd3cf7ec.webp",
+            "alt": "logo-news-2"
+          },
+          {
+            "src": "/_kd-assets/bc26034495efc0ed7fa8b754e130fdbf.webp",
+            "alt": "logo-news-7"
+          },
+          {
+            "src": "/_kd-assets/d4b2892174d6540e633d147aa2132301.webp",
+            "alt": "logo-news-8"
+          },
+          {
+            "src": "/_kd-assets/26e74db107879356dc92a23459dbcd5f.webp",
+            "alt": "logo-news-6"
+          },
+          {
+            "src": "/_kd-assets/a0e69c88ccf3b619132d78455fac1d58.webp",
+            "alt": "logo-news-5"
+          },
+          {
+            "src": "/_kd-assets/b3d6ac90ec4b0ef6e3aadaa2e37f60c6.webp",
+            "alt": "CR-1"
+          },
+          {
+            "src": "/_kd-assets/cd7e0d9cd7df9bde93ac48023ab1b6bc.webp",
+            "alt": "BS-l"
+          },
+          {
+            "src": "/_kd-assets/57a56d9ec5fe2ec8f6394b0441ef6876.webp",
+            "alt": "logo-news-24"
+          },
+          {
+            "src": "/_kd-assets/a4b4ccec5ad67548c66d405203ebeaa4.webp",
+            "alt": "logo-news-3"
+          },
+          {
+            "src": "/_kd-assets/8aae9f4faf3273c986d43b6a19305159.webp",
+            "alt": "Coin-Gape"
+          },
+          {
+            "src": "/_kd-assets/203fcc06702a805850964bf2c9f1c65e.webp",
+            "alt": "Bitcoin-Insider"
+          },
+          {
+            "src": "/_kd-assets/8c6e308901d13e4cef95a80cf6728ee5.webp",
+            "alt": "invezz"
+          },
+          {
+            "src": "/_kd-assets/86e780ecfe3ab163bff1ad144a08545e.webp",
+            "alt": "xt-logo"
+          }
+        ]
+      },
+      {
+        "logos": [
+          {
+            "src": "/_kd-assets/6655b2caa69d61f9b85c13735f5f7368.webp",
+            "alt": "logo-news-12"
+          },
+          {
+            "src": "/_kd-assets/2a17aa4fe69d87c419daf12b1591bb1c.webp",
+            "alt": "logo-news-10"
+          },
+          {
+            "src": "/_kd-assets/22e4f46cfb5937186bcc0157ab3ebd49.webp",
+            "alt": "logo-news-4"
+          },
+          {
+            "src": "/_kd-assets/eba5d15a49982f08cddd6f199a0c824a.webp",
+            "alt": "logo-news-26"
+          },
+          {
+            "src": "/_kd-assets/c2899ac315fc15e9d00695d2686ab580.webp",
+            "alt": "logo-news-15"
+          },
+          {
+            "src": "/_kd-assets/86d116a6745d8e8758a3643cb36e3be5.webp",
+            "alt": "logo-news-16"
+          },
+          {
+            "src": "/_kd-assets/b9503806e3085daddc6fb0adaca8a631.webp",
+            "alt": "logo-news-23"
+          },
+          {
+            "src": "/_kd-assets/78fdf70ca32a1c019f0e4465b770d94c.webp",
+            "alt": "TCR-1"
+          },
+          {
+            "src": "/_kd-assets/63806eea0e3606d459e47999a3693628.webp",
+            "alt": "logo-news-18"
+          },
+          {
+            "src": "/_kd-assets/f68d474649c4d927f1a4d47be7dd8174.webp",
+            "alt": "coincu-l1"
+          },
+          {
+            "src": "/_kd-assets/6623357484fb51fba3ecc4f7ba19de44.webp",
+            "alt": "logo-news-14"
+          },
+          {
+            "src": "/_kd-assets/c1ef392b46bafa27a4b217a22543443c.webp",
+            "alt": "crypto-news"
+          },
+          {
+            "src": "/_kd-assets/4283b991e013e4918bec7d52eff80ccd.webp",
+            "alt": "cryptopiannews"
+          },
+          {
+            "src": "/_kd-assets/7b06b6bf5683864c670c5e9ad1e9276e.webp",
+            "alt": "CryptoNewsZ"
+          },
+          {
+            "src": "/_kd-assets/e2f51a1eadcb235e977f4a5d6befed59.webp",
+            "alt": "Analytics-insight"
+          },
+          {
+            "src": "/_kd-assets/7c35cceeb1e96b8a6599d55ef25116f4.webp",
+            "alt": "Finance Magnates logo1"
+          }
+        ]
+      }
+    ],
+    "viewAllLabel": "View All"
+  },
+  "trustedBy": {
+    "title": "Trusted By 1000s\nOf Brands Worldwide",
+    "rows": [
+      {
+        "logos": [
+          {
+            "src": "/_kd-assets/4eb30d63221ca0d2732f9426ef956fd4.png",
+            "alt": "easy mm"
+          },
+          {
+            "src": "/_kd-assets/9a8c36c9e0cbb3a79ceb390eefb7b00b.webp",
+            "alt": "Crypto Banter-1"
+          },
+          {
+            "src": "/_kd-assets/3504210b8f2323c1d66648a72adfa989.webp",
+            "alt": "Crypto Executives"
+          },
+          {
+            "src": "/_kd-assets/d5c25b8aa52c04296875a603ce3b7371.webp",
+            "alt": "SwapSpace"
+          },
+          {
+            "src": "/_kd-assets/f1a1339d45838203d48c051ea44873ad.png",
+            "alt": "ninja"
+          },
+          {
+            "src": "/_kd-assets/36f7baa119c574f6d454d49b581365ff.webp",
+            "alt": "Floki"
+          },
+          {
+            "src": "/_kd-assets/526fb0537000cb68110df00ce666fff8.webp",
+            "alt": "wuffi-l"
+          },
+          {
+            "src": "/_kd-assets/fa1066762b76f5eceab144b0c3d171c7.webp",
+            "alt": "trade.io"
+          },
+          {
+            "src": "/_kd-assets/ae9c7553bb1b3e9bd6aaa3baf8a292c2.webp",
+            "alt": "PYRAXE"
+          },
+          {
+            "src": "/_kd-assets/8ec6728fae671c36bdea5852dd593677.webp",
+            "alt": "mutuum"
+          },
+          {
+            "src": "/_kd-assets/9cb1d1baea17a15d9aa06844fc04ffdf.webp",
+            "alt": "coinpresso"
+          }
+        ]
+      },
+      {
+        "logos": [
+          {
+            "src": "/_kd-assets/1e3b0140dfdf693a85bb9f657937ea83.webp",
+            "alt": "Blockchain at Berkeley"
+          },
+          {
+            "src": "/_kd-assets/5956cd91d0c12859f11d838eeab2a45d.webp",
+            "alt": "CESC 2017"
+          },
+          {
+            "src": "/_kd-assets/85575629bc0c0a31e46de49585623db8.webp",
+            "alt": "Argos"
+          },
+          {
+            "src": "/_kd-assets/566bcfd72c8a201e3135ea54b953d754.webp",
+            "alt": "Woke Unicorn"
+          },
+          {
+            "src": "/_kd-assets/bce16b1a8d9aac147d1ecb5f3049fbdc.webp",
+            "alt": "nem"
+          },
+          {
+            "src": "/_kd-assets/7305cf0181bb487ca6ee55cd77a6fe7a.png",
+            "alt": "tokenomia.pro"
+          },
+          {
+            "src": "/_kd-assets/b071afcdc5d4605c59c053b896c2db7d.png",
+            "alt": "nodo"
+          },
+          {
+            "src": "/_kd-assets/77e52639a732add89bda984f84f6a63c.webp",
+            "alt": "ADEX-logo"
+          },
+          {
+            "src": "/_kd-assets/106188aae08639b997c9dd2e7f89e83a.webp",
+            "alt": "atleta"
+          },
+          {
+            "src": "/_kd-assets/40fa0b062c17ab74f313c15560a5ac45.webp",
+            "alt": "btcc"
+          }
+        ]
+      },
+      {
+        "logos": [
+          {
+            "src": "/_kd-assets/6694710e63d37255ee7c28de819806d6.png",
+            "alt": "Moontaurus"
+          },
+          {
+            "src": "/_kd-assets/e17a78d52fa64cf792e567029bc15a4b.png",
+            "alt": "FOODRIVER"
+          },
+          {
+            "src": "/_kd-assets/e698c752f27953bf15707565d33a287e.png",
+            "alt": "BoundlessPay"
+          },
+          {
+            "src": "/_kd-assets/77a2c6ccc6fd1e2044deec1a9521c92b.png",
+            "alt": "Astmining"
+          },
+          {
+            "src": "/_kd-assets/b9b70cf65c4e411bcbdb0c301e8ea8c5.webp",
+            "alt": "WCEF"
+          },
+          {
+            "src": "/_kd-assets/ec090057eb941603a53169dbc31c1931.webp",
+            "alt": "CryptoBlockcon"
+          },
+          {
+            "src": "/_kd-assets/e974a9785f273fd1742e5fac9f6d3125.webp",
+            "alt": "tokenis3"
+          },
+          {
+            "src": "/_kd-assets/960bdb05c86021d7dd20bfa24bf121be.webp",
+            "alt": "Dave"
+          },
+          {
+            "src": "/_kd-assets/cc4c3575bc0ec45be5e49e38234d9092.webp",
+            "alt": "evaa"
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "image": {
+      "src": "/_kd-assets/dd1733c3d09cfd6d27c6012ed87e5cbd.webp",
+      "alt": "about"
+    },
+    "titleBefore": "What makes",
+    "logo": {
+      "src": "/_kd-assets/f610ccf6cfa13c7371b1933c1e0a86c9.webp",
+      "alt": "key wire difference"
+    },
+    "titleAfter": "worth exploring?",
+    "body": "KEY Difference Wire stands out as the PR newswire designed exclusively for the blockchain sector. Unlike traditional options such as CISION, we’re uniquely integrated with leading Web3 news platforms, offering unparalleled coverage for your blockchain-related releases."
+  },
+  "features": {
+    "title": "Our State-Of-The-Art Platform\nDelivers Your News\n==at Lightning Speed==\nAcross the Crypto World",
+    "items": [
+      {
+        "title": "100% Guaranteed Coverage",
+        "body": "Your story, front and center, on diverse crypto and blockchain websites. No maybes, just guaranteed visibility.",
+        "video": "/_kd-assets/877b71212c76c8b51143a66b3c59fb41.mp4"
+      },
+      {
+        "title": "50% Wider Distribution than Competitors'",
+        "body": "Maximize your reach without maxing out your budget. More eyes on your news, less strain on your wallet.",
+        "video": "/_kd-assets/256c591539b20f96177494fc281f1bad.mp4"
+      },
+      {
+        "title": "One-Click Results",
+        "body": "Press 'send' and watch your news go live. Our direct publisher integrations mean instant distribution with zero hassle.",
+        "video": "/_kd-assets/eeade9ba75b18211f69d5a08c38e5e1a.mp4"
+      },
+      {
+        "title": "Most Valued Partners",
+        "body": "We handpick every site for its influence and audience. Reach investors, developers, and enthusiasts who matter most in the crypto world.",
+        "video": "/_kd-assets/256c591539b20f96177494fc281f1bad.mp4"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "See How We Stack Up:\nKEY Difference Wire vs. The Competition",
+    "body": "We're confident in our service, and we want you to be too. Take a look at how KEY Difference Wire compares to other newswire platforms. More coverage, faster distribution, and unbeatable value - see for yourself why we're the only smart choice for your crypto brand.",
+    "highlight": {
+      "logo": {
+        "src": "/_kd-assets/2d1d70f10606b22e5f00cfa91e6b8c5e.png",
+        "alt": "logo"
+      },
+      "price": "$1,300"
+    },
+    "competitors": [
+      {
+        "name": "ChainWire",
+        "price": "$1,399"
+      },
+      {
+        "name": "Cision",
+        "price": "$1,600"
+      },
+      {
+        "name": "BusinessWire",
+        "price": "Upon Request"
+      },
+      {
+        "name": "AccessWire",
+        "price": "$1,095"
+      }
+    ],
+    "rows": [
+      {
+        "heading": false,
+        "label": "Distribution to web3 news outlets",
+        "highlight": "yes",
+        "values": [
+          "yes",
+          "no",
+          "no",
+          "no"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Homepage exposure",
+        "highlight": "yes",
+        "values": [
+          "yes",
+          "no",
+          "no",
+          "no"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Pay with crypto",
+        "highlight": "yes",
+        "values": [
+          "yes",
+          "no",
+          "no",
+          "no"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "News outlets guaranteed",
+        "highlight": "250+",
+        "values": [
+          "!0",
+          "1000+",
+          "100+",
+          "N/A"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Crypto news sites guaranteed",
+        "highlight": "10",
+        "values": [
+          "8",
+          "!0",
+          "NA",
+          "3+"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Number of free Embedded Images",
+        "highlight": "5",
+        "values": [
+          "1",
+          "!0",
+          "1",
+          "N/A"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Number of free Embedded Videos",
+        "highlight": "1",
+        "values": [
+          "1",
+          "!0",
+          "!0",
+          "N/A"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Word Limit",
+        "highlight": "2500",
+        "values": [
+          "1000",
+          "400+",
+          "400",
+          "N/A"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Internet Society",
+        "highlight": "yes",
+        "values": [
+          "no",
+          "no",
+          "no",
+          "no"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Google News",
+        "highlight": "yes",
+        "values": [
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Placement on AP News (Associated Press)",
+        "highlight": "yes",
+        "values": [
+          "no",
+          "yes",
+          "yes",
+          "yes"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "with a Potential Reach of 35 Million Unique Monthly Visitors",
+        "highlight": "yes",
+        "values": [
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Indexed on Google Search Engine",
+        "highlight": "yes",
+        "values": [
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Indexed on Yahoo Search Engine",
+        "highlight": "yes",
+        "values": [
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Indexed on Bing Search Engine",
+        "highlight": "yes",
+        "values": [
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Push to Bloomberg Terminals",
+        "highlight": "yes",
+        "values": [
+          "no",
+          "yes",
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Push to MuckRack",
+        "highlight": "yes",
+        "values": [
+          "no",
+          "no",
+          "no",
+          "no"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Push to Moody's NewsEdge",
+        "highlight": "yes",
+        "values": [
+          "no",
+          "no",
+          "no",
+          "no"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Push to Naviga",
+        "highlight": "yes",
+        "values": [
+          "no",
+          "no",
+          "no",
+          "no"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Push to MenaFN",
+        "highlight": "yes",
+        "values": [
+          "no",
+          "no",
+          "no",
+          "yes"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Exclusive Placement on 3,900+ Affinity Group Publications Based on Relevance",
+        "highlight": "yes",
+        "values": [
+          "no",
+          "no",
+          "no",
+          "no"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Distributed to U.S. TV/Radio (Based on Relevance)",
+        "highlight": "yes",
+        "values": [
+          "no",
+          "yes",
+          "yes",
+          "yes"
+        ]
+      },
+      {
+        "label": "Features & Services",
+        "heading": true,
+        "highlight": "",
+        "values": []
+      },
+      {
+        "heading": false,
+        "label": "Release Time Scheduling",
+        "highlight": "yes",
+        "values": [
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Featured on the homepage of all crypto news outlets",
+        "highlight": "yes",
+        "values": [
+          "yes",
+          "no",
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Same-day distribution (subject to editorial approval)",
+        "highlight": "yes",
+        "values": [
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ]
+      },
+      {
+        "heading": false,
+        "label": "Editorial/SEO adjustments",
+        "highlight": "yes",
+        "values": [
+          "yes",
+          "yes",
+          "yes",
+          "yes"
+        ]
+      }
+    ],
+    "viewMoreLabel": "VIEW MORE"
+  },
+  "steps": {
+    "title": "Boost Your Brands Exposure in\nTHREE EASY STEPS",
+    "image": {
+      "src": "/_kd-assets/295623c693741c628a0c177bf0de2895.webp",
+      "alt": "illustration2"
+    },
+    "button": {
+      "label": "GET STARTED",
+      "href": "/pricing/"
+    },
+    "items": [
+      {
+        "title": "SUBMIT YOUR NEWS",
+        "body": "Upload your press release through our user-friendly platform."
+      },
+      {
+        "title": "PICK YOUR PACKAGE",
+        "body": "Choose from our cost-effective options. Whether you're a startup or an industry leader, we have a distribution plan that fits your needs."
+      },
+      {
+        "title": "WATCH IT SPREAD",
+        "body": "Sit back as your news appears on top crypto sites. We'll provide performance metrics to track your press release's impact."
+      }
+    ]
+  },
+  "successStories": {
+    "title": "Success Stories",
+    "items": [
+      {
+        "title": "From Partnership to Stablecoin Launch",
+        "body": "KEY Difference Wire amplified RYO Digital and GrainX’s stablecoin launch with a cross-industry communications strategy. By bridging crypto, finance, and agriculture media, we generated 150M+ global impressions, investor attention from Japan, and tangible business leads—elevating RYO from a blockchain project to an industry innovator.",
+        "buttonLabel": "LEARN MORE",
+        "href": "/case-studies/from-partnership-to-stablecoin-launch/",
+        "image": {
+          "src": "/_kd-assets/d8f5d0272d5f5630f0251a9a0ea19402.jpg",
+          "alt": "RYO Digital and GRNX Global cg"
+        }
+      },
+      {
+        "title": "Bitcoin.com Casino: Redefining Crypto Gaming with Exclusivity",
+        "body": "Bitcoin.com Casino sets itself apart as a crypto-native platform backed by Bitcoin.com, offering instant deposits, an exclusive VIP club, and a trusted gaming arena. Through strategic promotion, we drove player signups and positioned it as more than a casino—it's a destination for serious crypto users seeking innovation and transparency.",
+        "buttonLabel": "LEARN MORE",
+        "href": "/case-studies/bitcoin-com-casino-redefining-crypto-gaming-with-exclusivity/",
+        "image": {
+          "src": "/_kd-assets/f37e7bcd1b17b0d4d90766fcb9283f3c.webp",
+          "alt": "Bitcoin.com Casino cg"
+        }
+      },
+      {
+        "title": "Unleash the Fun with WuffiTap: A Gamified Social Mining Experience on Telegram",
+        "body": "WuffiTap, a gamified social mining game on Telegram’s Open Network (TON), lets players earn PAWs by tapping their screens. Part of the WUFFI ecosystem, it improves Tap-to-Earn gameplay with sustainable tokenomics—$TON spent on boosts buys and burns $WUF. Our network of 250+ crypto publications boosted launch, drawing 50,000 players on day one and establishing WuffiTap as a niche leader.",
+        "buttonLabel": "LEARN MORE",
+        "href": "/case-studies/unleash-the-fun-with-wuffitap-a-gamified-social-mining-experience-on-telegram/",
+        "image": {
+          "src": "/_kd-assets/30aac2587d3c3426f1721e80165446b2.webp",
+          "alt": "wuffi tap cs"
+        }
+      }
+    ],
+    "showMore": {
+      "label": "SHOW MORE",
+      "href": "/wire/success-stories/"
+    }
+  },
+  "testimonials": {
+    "title": "What Our Clients Say About Us",
+    "items": [
+      {
+        "text": "You have been so impressive. We're so grateful for your expertise and effort. Really was great team work and I’m just so grateful for you sticking it through and having such solid etiquette. Excited to meet you in person and treat you! Can’t thank you enough for all of your hard work.",
+        "name": "Bybit, Jordan Crypt",
+        "role": "South African Ambassador and Global Strategic Partnerships",
+        "image": {
+          "src": "/_kd-assets/55930690b03cfe641803034a62183dcd.png",
+          "alt": "Bybit, Jordan Crypt"
+        }
+      },
+      {
+        "text": "Working with KEY Difference Wire on our BPay token (from BoundlessPay) marketing campaign has considerably improved our efficiency and effectiveness. Their experience and inventive strategies have helped us achieve marketing success and company growth. This partnership has led us to new heights, showing the power of teamwork and great execution in attaining our goals. We strongly recommend KEY Difference Wire because of their professionalism and efficient results.",
+        "name": "Franklin Peters",
+        "role": "CEO and Founder, BoundlessPay",
+        "image": {
+          "src": "/_kd-assets/9b4a33a72b2c0e16eff96094e0c9960a.jpeg",
+          "alt": "Franklin Peters"
+        }
+      },
+      {
+        "text": "KD is a reliable and quick newswire service that gets the job done, and has a few advantages over its closest competitors. I'd recommend trying it.",
+        "name": "George Proshin",
+        "role": "PR and Comms. Lead",
+        "image": {
+          "src": "/_kd-assets/e35e72a4af972c6da87324a38581adeb.webp",
+          "alt": "George Proshin"
+        }
+      },
+      {
+        "text": "I don't think there's another wire service within the crypto space that can match KEY Difference Wire's quality of service & cost-effectiveness - they're the only right choice, in my opinion.",
+        "name": "Sowmya Raghavan",
+        "role": "Co-Founder",
+        "image": {
+          "src": "/_kd-assets/4615010d3f4332c0acd23af65f4fccb1.webp",
+          "alt": "Sowmya Raghavan"
+        }
+      },
+      {
+        "text": "KEY Difference’s RYO × GrainX announcement delivered massive reach—about 150 million impressions—and sparked interest from Japan’s investment community.",
+        "name": "Jason Dearborn",
+        "role": "CEO of GrainX",
+        "image": {
+          "src": "/_kd-assets/de6b005022adebcd318bcbd04aea2af2.webp",
+          "alt": "Jason Dearborn"
+        }
+      },
+      {
+        "text": "Great service - solid and reliable; useful content tips and great results; we'll definitely work with them in the future.",
+        "name": "Miguel Duarte",
+        "role": "Bitcoin.com Casino",
+        "image": {
+          "src": "/_kd-assets/97baf3d44e209b75c151167eeda93545.png",
+          "alt": "Miguel Duarte"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "title": "FAQs",
+    "items": [
+      {
+        "question": "Q1. What is crypto press release distribution?",
+        "answer": "Crypto PR distribution involves sending company news to media outlets in the blockchain sector. Instead of generic distribution, KDwire ensures distribution to hyper-targeted news outlets that are 100% relevant to the web3 community."
+      },
+      {
+        "question": "Q2. Where can KD Wire distribute my press releases to?",
+        "answer": "Our publishing partners include mainstream publications like Associated Press and Benzinga, as well as top crypto news outlets such as CoinPedia, AMB Crypto, CoinDesk, Decrypt, Coincodex, Cointelegraph, CoinMarketCap, Binance Square, Insider Monkey, Cryptopolitan, Captain Altcoin, and over 80 other leading media outlets."
+      },
+      {
+        "question": "Q3. What type of press releases are accepted?",
+        "answer": "We accept a wide range of press releases, including product launches, company news, event announcements, funding announcements, partnerships and collaborations, new product launches, exchange listings, leadership changes, airdrops, token launches, milestones and achievements, technology integrations, regulatory approvals, community and ecosystem updates, event participation/sponsorship, and research and development, as long as they adhere to our editorial guidelines."
+      },
+      {
+        "question": "Q4. How do I write a press release?",
+        "answer": "We have created a complete guide on how to write a press release efficiently.\n([How to write a Press Release](https://docs.google.com/document/d/1QMrz6S62bYij-WXA3XMryCINtyIFF5MCDhAKX6Ub2xQ/edit#heading=h.10kwdxnl56h9))"
+      },
+      {
+        "question": "Q5. Are there any distribution restrictions and/or acceptability guidelines?",
+        "answer": "Yes, all content sent to general media outlets must meet the following requirements: Editorial Guidelines - EIN Presswire - Press Release Distribution Service; do note, crypto sites do not restrict publication in the same way, generally only limiting:"
+      },
+      {
+        "question": "Q6. What does homepage coverage mean?",
+        "answer": "Most traditional newswires don’t guarantee that your press releases will be featured on the homepages of their syndication partners. With KD Wire, your PRs will receive homepage coverage on the majority of our crypto news outlets, guaranteed."
+      },
+      {
+        "question": "Q7. Can PRs be hosted on crypto sites’ homepages for longer than 24 hrs?",
+        "answer": "Normally PRs will be on the PRESS release section on our partners’ home page. The PR category has a segment on the homepage, so the press release stays forever in the press release page, however, on the homepage, the article flow determines how long it’s hosted on there."
+      },
+      {
+        "question": "Q8. What are the average pickups customers can expect?",
+        "answer": "Average potential audience is counted in millions, with a direct feed to over 250 media outlets, driving up to 150 million views, excluding 10 destinations exclusively dedicated to Crypto news (18 for Premium distribution, reaching over 10M unique visitors)."
+      },
+      {
+        "question": "Q9. What do SEO enhancements involve?",
+        "answer": "Optimizing articles to ensure the effective use of relevant keywords, enhancing their visibility and discoverability via search engines. This process involves evaluation to integrate appropriate keywords without compromising the content's tone, message, quality, and integrity, thereby maximizing its SEO potential."
+      },
+      {
+        "question": "Q10. Are ‘Gaming’ publications included in KEY Wire packages?",
+        "answer": "Each PR is themed and tagged according to its content and all relevant industries, such as Technology/Gaming/Entertainment/Electronics are included, if mentioned in the release."
+      },
+      {
+        "question": "Q11. Which crypto sites allow do-follow links?",
+        "answer": "Most sites will try to avoid do-follow backlinks, but some might allow 1-3 per PR: *WalletInvestor, TheCryptoUpdates, Cryptopolitan, TheBit Times, ISOC-bsig, Confea, VoiceOfCrypto, TimesTabloid, and more.*"
+      },
+      {
+        "question": "Q12. What are the key customer benefits?",
+        "answer": "This innovative creation empowers our customers to precisely reach a global audience actively seeking crypto and blockchain news. It’s a uniquely strategic solution designed for crypto enthusiasts and industry leaders to consume the crypto-related news with greater focus, as well as communicate effectively within this rapidly evolving industry."
+      },
+      {
+        "question": "Q13. Can I request coverage on specific media sites?",
+        "answer": "Partially. The publication of KD Wire's press releases is at the discretion of each publisher. However, if you name a few publications, we'll do our best to include them."
+      },
+      {
+        "question": "Q14. How long does it take for my press release to be published?",
+        "answer": "KD Wire operates between 07:30 and 19:00 GMT. During these hours, press releases may be distributed immediately after editorial approval. If submitted outside these hours, they will be published the next day. Additionally, some publications may require more than one day to complete."
+      },
+      {
+        "question": "Q15. Can I edit my press release after submission?",
+        "answer": "Yes, you can edit your press release after submission as long as it hasn't been published yet. Contact our support team for assistance."
+      },
+      {
+        "question": "Q16. What payment methods do you support?",
+        "answer": "We accept PayPal, Bitcoin (BTC), Ether (ETH), and USDC payments."
+      },
+      {
+        "question": "Q17. Is there a word limit for a single press release?",
+        "answer": "No, but press releases should typically be between 400-800 words. This ensures they are concise and engaging while providing all necessary information."
+      },
+      {
+        "question": "Q18. Can I track how many views and clicks I got from my order?",
+        "answer": "KD Wire provides an estimated number of views obtained from each syndication. Like any other newswire, KD Wire distributes press releases to digital news outlets not owned by the newswire, so we cannot track the exact number of page views or clicks on these properties. However, you can track the number of clicks to your site using UTMs."
+      },
+      {
+        "question": "Q19. What does “guaranteed coverage” mean?",
+        "answer": "As long as a press release follows our editorial guidelines, KDwire will publish it on the media outlets specified in the chosen PR distribution package, guaranteed."
+      },
+      {
+        "question": "Q20. Why should I choose KD Wire for our crypto PR and Distribution?",
+        "answer": "KD Wire stands out as an ideal choice for crypto PR and distribution by offering a comprehensive solution that caters to projects of all sizes. Our tiered pricing structure ensures that every budget is accommodated, making professional PR accessible to both emerging startups and established players in the crypto space. With a global distribution network reaching over 20 million monthly visitors, we provide unparalleled visibility for your message. Our team's deep expertise in blockchain technology and crypto markets allows us to craft and target your PR campaigns for maximum impact. Beyond mere distribution, KD Wire offers end-to-end support, including press release writing, media outreach, and strategic campaign planning."
+      }
+    ],
+    "viewMoreLabel": "VIEW MORE"
+  }
+}

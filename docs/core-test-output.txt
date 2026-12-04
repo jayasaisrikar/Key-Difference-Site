@@ -1,0 +1,156 @@
+
+> keydifference-astro-migration@0.2.0 test:core
+> node --experimental-strip-types --test tests/site.test.ts tests/core.test.ts
+
+TAP version 13
+# (node:1881) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: importer skips dynamic URLs, query URLs, assets and external pages
+ok 1 - importer skips dynamic URLs, query URLs, assets and external pages
+  ---
+  duration_ms: 10.734546
+  type: 'test'
+  ...
+# Subtest: rejects raw traversal, invalid origins and invalid numeric limits
+ok 2 - rejects raw traversal, invalid origins and invalid numeric limits
+  ---
+  duration_ms: 0.611515
+  type: 'test'
+  ...
+# Subtest: recursive CSS and SVG assets are downloaded and rewritten
+ok 3 - recursive CSS and SVG assets are downloaded and rewritten
+  ---
+  duration_ms: 39.744649
+  type: 'test'
+  ...
+# Subtest: HTTP client rejects unapproved redirect targets and overlarge responses
+ok 4 - HTTP client rejects unapproved redirect targets and overlarge responses
+  ---
+  duration_ms: 6.70081
+  type: 'test'
+  ...
+# Subtest: asset limits and external references are reported
+ok 5 - asset limits and external references are reported
+  ---
+  duration_ms: 5.982954
+  type: 'test'
+  ...
+# Subtest: crawler orchestration, redirect, manifest and HTTP serving with injected parser fixture
+ok 6 - crawler orchestration, redirect, manifest and HTTP serving with injected parser fixture
+  ---
+  duration_ms: 39.420499
+  type: 'test'
+  ...
+# Subtest: visual pixel difference is measured exactly and errors fail the gate
+ok 7 - visual pixel difference is measured exactly and errors fail the gate
+  ---
+  duration_ms: 0.361206
+  type: 'test'
+  ...
+# (node:1882) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: normalization preserves case and trailing slash
+ok 8 - normalization preserves case and trailing slash
+  ---
+  duration_ms: 1.861925
+  type: 'test'
+  ...
+# Subtest: reject encoded slash, backslash, traversal and control bytes
+ok 9 - reject encoded slash, backslash, traversal and control bytes
+  ---
+  duration_ms: 0.533146
+  type: 'test'
+  ...
+# Subtest: HTML escapes text and attribute content
+ok 10 - HTML escapes text and attribute content
+  ---
+  duration_ms: 0.296979
+  type: 'test'
+  ...
+# Subtest: overlay renders editable blocks without executing markup or interpreting dollar tokens
+ok 11 - overlay renders editable blocks without executing markup or interpreting dollar tokens
+  ---
+  duration_ms: 1.265864
+  type: 'test'
+  ...
+# Subtest: unknown edit IDs and missing edit blocks leave original untouched
+ok 12 - unknown edit IDs and missing edit blocks leave original untouched
+  ---
+  duration_ms: 0.468854
+  type: 'test'
+  ...
+# Subtest: unknown routes return real 404
+ok 13 - unknown routes return real 404
+  ---
+  duration_ms: 51.55381
+  type: 'test'
+  ...
+# Subtest: homepage returns edited content and noindex plus script blocking by default
+ok 14 - homepage returns edited content and noindex plus script blocking by default
+  ---
+  duration_ms: 9.906585
+  type: 'test'
+  ...
+# Subtest: indexing requires explicit flag
+ok 15 - indexing requires explicit flag
+  ---
+  duration_ms: 3.901077
+  type: 'test'
+  ...
+# Subtest: old paths redirect without dropping query string
+ok 16 - old paths redirect without dropping query string
+  ---
+  duration_ms: 4.605541
+  type: 'test'
+  ...
+# Subtest: all commerce routes and purchase queries fail closed without legacy backend
+ok 17 - all commerce routes and purchase queries fail closed without legacy backend
+  ---
+  duration_ms: 1.75323
+  type: 'test'
+  ...
+# Subtest: commerce handoff preserves original path and purchase parameters
+ok 18 - commerce handoff preserves original path and purchase parameters
+  ---
+  duration_ms: 0.798427
+  type: 'test'
+  ...
+# Subtest: legacy config rejects insecure, credential-bearing and loop destinations
+ok 19 - legacy config rejects insecure, credential-bearing and loop destinations
+  ---
+  duration_ms: 0.208555
+  type: 'test'
+  ...
+# Subtest: private WordPress endpoints are not mirrored or proxied
+ok 20 - private WordPress endpoints are not mirrored or proxied
+  ---
+  duration_ms: 1.121195
+  type: 'test'
+  ...
+# Subtest: missing manifest returns honest unavailable status
+ok 21 - missing manifest returns honest unavailable status
+  ---
+  duration_ms: 5.29883
+  type: 'test'
+  ...
+# Subtest: missing CMS entry returns 503 rather than silently serving stale data
+ok 22 - missing CMS entry returns 503 rather than silently serving stale data
+  ---
+  duration_ms: 5.90059
+  type: 'test'
+  ...
+# Subtest: manifest cannot read files outside snapshot directory
+ok 23 - manifest cannot read files outside snapshot directory
+  ---
+  duration_ms: 4.734907
+  type: 'test'
+  ...
+1..23
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 385.903872

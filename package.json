@@ -1,0 +1,44 @@
+{
+  "name": "keydifference-astro-migration",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "node --experimental-strip-types scripts/preflight.ts && astro build",
+    "build:fixture": "astro build",
+    "start": "node dist/server/entry.mjs",
+    "check": "astro check",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "test:core": "node --experimental-strip-types --test tests/site.test.ts tests/core.test.ts",
+    "test:importer": "node --experimental-strip-types --test tests/importer.test.ts",
+    "test:browser": "node --experimental-strip-types scripts/visual-check.ts",
+    "test:browser:fixture": "node --experimental-strip-types tests/browser-fixture.ts",
+    "import:site": "node --experimental-strip-types scripts/import-site.ts",
+    "make:editable": "node --experimental-strip-types scripts/make-editable.ts",
+    "extract:wire": "node --experimental-strip-types scripts/extract-wire.ts"
+  },
+  "dependencies": {
+    "astro": "^5.0.0",
+    "@astrojs/node": "^9.0.0",
+    "@astrojs/react": "^4.0.0",
+    "@keystatic/astro": "5.2.0",
+    "@keystatic/core": "0.5.51",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "cheerio": "^1.1.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.0",
+    "typescript": "^5.8.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "playwright": "^1.56.0",
+    "pngjs": "^7.0.0",
+    "@types/pngjs": "^6.0.5",
+    "@types/node": "^22.0.0"
+  }
+}

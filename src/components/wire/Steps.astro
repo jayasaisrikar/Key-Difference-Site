@@ -1,0 +1,20 @@
+---
+// "Three easy steps". Rendered twice like the original: a mobile layout and a desktop layout share the same content.
+import El from '../el/El.astro'; import Heading from '../el/Heading.astro'; import Spacer from '../el/Spacer.astro'; import Button from '../el/Button.astro'; import Image from '../el/Image.astro';
+interface Props { title: string; image: { src: string; alt?: string }; button: { label: string; href: string }; items: { title: string; body: string }[] }
+const layouts = {
+  '2c31def': [['352c408', 'ac70a99', '30dd50a', 'dd0f64a', '77ff0d0', '6be0d1a', 'd5c49bc'], ['045f55b', 'b411f13', 'f377728', 'ec63db5', '0d7cf02', '48cb975', '46e9420'], ['dc47c35', '1cb5dde', '6dc5655', '99847dd', 'ef50a83', 'dc2f615', '992ac35']],
+  'd34c190': [['1f83e9f', '0607b39', 'c87b89a', '8108189', 'd629c53', '3cb93ad', 'e94b7a0'], ['39fefdd', '1d21359', 'f7e47ba', '6802970', 'eae22ee', '7538f5e', '797eb7c'], ['b6ec3b7', '65ffa75', 'eeddde7', '72dc81f', '9c8bb20', '0dcb13c', 'ecd8a6f']],
+};
+const { title, image, button, items } = Astro.props;
+---
+<El id="3a6c980"><El id="fc080b9">
+  <El id="3f16773"><Heading id="dd5f5d4" tag="h2" text={title} /><El id="daab263"><Image id="020162f" {...image} /></El></El>
+  <El id="47736e4">
+    <El id="ba7a16f"><Button id="3294225" {...button} /></El>
+    {Object.entries(layouts).map(([wrap, slots]) => (
+      <El id={wrap}>{items.map((item, i) => { const [box, numBox, num, textBox, h, sp, b] = slots[i % slots.length]; return (
+        <El id={box}><El id={numBox}><Heading id={num} text={String(i + 1)} /></El><El id={textBox}><Heading id={h} text={item.title} /><Spacer id={sp} /><Heading id={b} text={item.body} /></El></El>); })}
+      </El>))}
+  </El>
+</El></El>

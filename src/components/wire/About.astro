@@ -1,0 +1,15 @@
+---
+import El from '../el/El.astro'; import Heading from '../el/Heading.astro'; import Spacer from '../el/Spacer.astro'; import Image from '../el/Image.astro';
+type Img = { src: string; alt?: string };
+interface Props { image: Img; titleBefore: string; logo: Img; titleAfter: string; body: string }
+const p = Astro.props;
+---
+<El id="fc2037b"><El id="263666e">
+  <Image id="55cf7ce" {...p.image} /><Spacer id="5245b84" />
+  <El id="a25aef6">
+    <El id="15aa191"><Heading id="0765802" text={p.titleBefore} /></El>
+    <El id="26892cc"><Image id="0f14a72" {...p.logo} /></El>
+    <El id="9297804"><Heading id="f6ce1fa" text={p.titleAfter} /></El>
+  </El>
+  <Spacer id="0c1b74e" /><Heading id="3f740a5" text={p.body} />
+</El></El>

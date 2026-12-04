@@ -1,0 +1,12 @@
+---
+// Renders one Elementor element (container or widget) with its original classes and settings,
+// looked up by element id in meta.json. Styling stays identical to the original site; content comes from props/slots.
+import meta from './meta.json';
+interface Props { id: string; as?: string; [attr: string]: unknown }
+const { id, as, ...rest } = Astro.props;
+const m = (meta as Record<string, Record<string, string>>)[id];
+if (!m) throw new Error(`Unknown Elementor element id: ${id}`);
+const Tag = (as ?? m.tag ?? 'div') as any;
+const boxed = m.class.split(' ').includes('e-con-boxed');
+---
+<Tag class={m.class} data-id={id} data-element_type={m.type} data-e-type={m.type} data-settings={m.settings} data-widget_type={m.widget} id={m.htmlId} {...rest}>{boxed ? <div class="e-con-inner"><slot /></div> : <slot />}</Tag>

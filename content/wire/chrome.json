@@ -1,0 +1,403 @@
+{
+  "logo": {
+    "src": "/_kd-assets/f21afbe90413cf697a845b3b94ab6c5c.webp",
+    "alt": ""
+  },
+  "mainSiteLogo": {
+    "src": "/_kd-assets/045af9770df30d4b43ff6ce65ad74172.webp",
+    "alt": ""
+  },
+  "mobileMainSiteLogo": {
+    "src": "/_kd-assets/194a4f4b1dd4d485f9e4e56d1c8c9b02.webp",
+    "alt": ""
+  },
+  "menuIcon": {
+    "src": "/_kd-assets/69f9c2e05924c19d8280aa0c5eeffa74.svg",
+    "alt": "h-menu"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/wire/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/wire/pricing/"
+    },
+    {
+      "label": "About Us",
+      "href": "/wire/about-us/"
+    },
+    {
+      "label": "Editorial Guidelines",
+      "href": "/wire/editorial-guidelines/"
+    },
+    {
+      "label": "Events",
+      "href": "/wire/events/"
+    },
+    {
+      "label": "Newsroom",
+      "href": "/wire/newsroom/"
+    }
+  ],
+  "cta": {
+    "label": "Order now",
+    "href": "/wire/pricing/"
+  },
+  "backToMainLabel": "Back to Main",
+  "socials": [
+    {
+      "icon": "x",
+      "href": "https://x.com/KEYDifference"
+    },
+    {
+      "icon": "telegram",
+      "href": "https://t.me/+zf6xSbfH9903Yzdk"
+    },
+    {
+      "icon": "linkedin",
+      "href": "https://www.linkedin.com/company/key-difference/"
+    },
+    {
+      "icon": "instagram",
+      "href": "https://www.instagram.com/keydifference_official/"
+    },
+    {
+      "icon": "email",
+      "href": "mailto:wire@keydifference.com"
+    }
+  ],
+  "address": {
+    "text": "30 N Gould St\nSheridan, WY 82801, USA",
+    "href": "https://maps.google.com/?q=30+N+Gould+St,+Sheridan,+WY+82801"
+  },
+  "copyright": "© 2026 KEY Difference, All Rights Reserved",
+  "legal": [
+    {
+      "label": "Privacy Policy",
+      "href": "/wire/privacy-policy/"
+    },
+    {
+      "label": "Terms of Service",
+      "href": "/wire/terms-of-service/"
+    }
+  ],
+  "sitesPopup": {
+    "title": "Get featured on top crypto sites:",
+    "sites": [
+      {
+        "name": "AMB Crypto",
+        "url": "https://ambcrypto.com/"
+      },
+      {
+        "name": "Analytics Insight",
+        "url": "https://www.analyticsinsight.net/"
+      },
+      {
+        "name": "Associated Press",
+        "url": "https://www.apnews.com/"
+      },
+      {
+        "name": "BeInCrypto",
+        "url": "https://beincrypto.com/"
+      },
+      {
+        "name": "Benzinga",
+        "url": "https://www.benzinga.com/"
+      },
+      {
+        "name": "Binance Feed",
+        "url": "https://www.binance.com/en/feed"
+      },
+      {
+        "name": "Binance Square",
+        "url": "https://www.binance.com/en/square"
+      },
+      {
+        "name": "Bitcoin.com",
+        "url": "https://news.bitcoin.com/"
+      },
+      {
+        "name": "Bitcoin Insider",
+        "url": "https://www.bitcoininsider.org/"
+      },
+      {
+        "name": "Bitcoinist",
+        "url": "https://bitcoinist.com/"
+      },
+      {
+        "name": "BitcoinNews",
+        "url": "https://www.bitcoinnews.com/"
+      },
+      {
+        "name": "Blockchain Magazine",
+        "url": "https://www.blockchainmagazine.net/"
+      },
+      {
+        "name": "Blockchain News Online",
+        "url": "https://www.blockchainnewsonline.com/"
+      },
+      {
+        "name": "Blockchain Reporter",
+        "url": "https://blockchainreporter.net/"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/"
+      },
+      {
+        "name": "Brave New Coin",
+        "url": "https://bravenewcoin.com/"
+      },
+      {
+        "name": "BSC.News",
+        "url": "https://bsc.news/"
+      },
+      {
+        "name": "Business Insider",
+        "url": "https://www.businessinsider.com/"
+      },
+      {
+        "name": "Captain Altcoin",
+        "url": "https://captainaltcoin.com/"
+      },
+      {
+        "name": "Chain Play",
+        "url": "https://www.chainplay.gg/"
+      },
+      {
+        "name": "Coin Checkup",
+        "url": "https://coincheckup.com/"
+      },
+      {
+        "name": "CoinCodex",
+        "url": "https://coincodex.com/"
+      },
+      {
+        "name": "Coincu",
+        "url": "https://coincu.com/"
+      },
+      {
+        "name": "CoinDesk",
+        "url": "https://www.coindesk.com/"
+      },
+      {
+        "name": "CoinEdition",
+        "url": "https://coinedition.com/"
+      },
+      {
+        "name": "CoinFea",
+        "url": "https://coinfea.com/"
+      },
+      {
+        "name": "Coin Gabbar",
+        "url": "https://www.coingabbar.com/"
+      },
+      {
+        "name": "Coingape",
+        "url": "https://coingape.com/"
+      },
+      {
+        "name": "Coinjournal",
+        "url": "https://www.coinjournal.net/"
+      },
+      {
+        "name": "CoinMarket",
+        "url": "https://coinmarketcap.com/"
+      },
+      {
+        "name": "CoinPedia",
+        "url": "https://coinpedia.org/"
+      },
+      {
+        "name": "CoinRoop",
+        "url": "https://www.coinroop.com/"
+      },
+      {
+        "name": "Coinspeaker",
+        "url": "https://www.coinspeaker.com/"
+      },
+      {
+        "name": "Cointelegraph",
+        "url": "https://cointelegraph.com/"
+      },
+      {
+        "name": "Coinwire",
+        "url": "https://coinwire.com/"
+      },
+      {
+        "name": "Corporate Crypto Times",
+        "url": "https://corporatecryptotimes.com/"
+      },
+      {
+        "name": "Crypto Insider Review",
+        "url": "https://www.cryptoinsiderreview.com/"
+      },
+      {
+        "name": "Crypto News Broadcast",
+        "url": "https://cryptonewsbroadcast.com/"
+      },
+      {
+        "name": "Crypto.news",
+        "url": "https://crypto.news/"
+      },
+      {
+        "name": "CryptoDaily",
+        "url": "https://cryptodaily.co.uk/"
+      },
+      {
+        "name": "CryptoMode",
+        "url": "https://cryptomode.com/"
+      },
+      {
+        "name": "Cryptonews",
+        "url": "https://cryptonews.com/"
+      },
+      {
+        "name": "Crypto News Flash",
+        "url": "https://www.crypto-news-flash.com/"
+      },
+      {
+        "name": "CryptoNewsZ",
+        "url": "https://cryptonewsz.com/"
+      },
+      {
+        "name": "Cryptonomist",
+        "url": "https://cryptonomist.ch/"
+      },
+      {
+        "name": "Cryptopian News",
+        "url": "https://cryptopiannews.com/"
+      },
+      {
+        "name": "Cryptopolitan",
+        "url": "https://cryptopolitan.com/"
+      },
+      {
+        "name": "Cryptoslate",
+        "url": "https://cryptoslate.com/"
+      },
+      {
+        "name": "Cryptowisser",
+        "url": "https://cryptowisser.com/"
+      },
+      {
+        "name": "Daily Coin",
+        "url": "https://dailycoin.com/"
+      },
+      {
+        "name": "Decrypt",
+        "url": "https://decrypt.co/"
+      },
+      {
+        "name": "Digital Journal",
+        "url": "https://www.digitaljournal.com/"
+      },
+      {
+        "name": "Finance Magnates",
+        "url": "https://www.financemagnates.com/"
+      },
+      {
+        "name": "Fx Street",
+        "url": "https://www.fxstreet.com/"
+      },
+      {
+        "name": "Global Cryptocurrency Times",
+        "url": "https://www.globalcybercurrencytimes.com/press-releases/"
+      },
+      {
+        "name": "Hackernoon",
+        "url": "https://hackernoon.com/"
+      },
+      {
+        "name": "Insider Monkey",
+        "url": "https://www.insidermonkey.com/"
+      },
+      {
+        "name": "Invezz",
+        "url": "https://www.invezz.com/"
+      },
+      {
+        "name": "Morningstar",
+        "url": "https://www.morningstar.com/"
+      },
+      {
+        "name": "Mpost",
+        "url": "https://mpost.io/"
+      },
+      {
+        "name": "NewsBTC",
+        "url": "https://www.newsbtc.com/"
+      },
+      {
+        "name": "Publish Ox",
+        "url": "https://www.publish0x.com/"
+      },
+      {
+        "name": "StreetInsider",
+        "url": "https://www.streetinsider.com/"
+      },
+      {
+        "name": "TechBullion",
+        "url": "https://techbullion.com/"
+      },
+      {
+        "name": "The Bit Times",
+        "url": "https://thebittimes.com/"
+      },
+      {
+        "name": "The Block",
+        "url": "https://www.theblock.co/"
+      },
+      {
+        "name": "The Coin Republic",
+        "url": "https://www.thecoinrepublic.com/"
+      },
+      {
+        "name": "The Crypto Updates",
+        "url": "https://www.thecryptoupdates.com/"
+      },
+      {
+        "name": "The Defiant",
+        "url": "https://thedefiant.io/"
+      },
+      {
+        "name": "The News Crypto",
+        "url": "https://thenewscrypto.com/"
+      },
+      {
+        "name": "Times Tabloid",
+        "url": "https://timestabloid.com/"
+      },
+      {
+        "name": "U.Today",
+        "url": "https://u.today/"
+      },
+      {
+        "name": "Wallet Investor",
+        "url": "https://walletinvestor.com/"
+      },
+      {
+        "name": "Wootfi",
+        "url": "https://wootfi.com/"
+      },
+      {
+        "name": "World Cybercurrency News",
+        "url": "https://worldcybercurrencynews.com/"
+      },
+      {
+        "name": "XT",
+        "url": "https://www.xt.com/"
+      },
+      {
+        "name": "Zycrypto",
+        "url": "https://zycrypto.com/"
+      }
+    ]
+  },
+  "aboutPopup": {
+    "title": "About",
+    "body": "**Venturing into the Blockchain Frontier**\n\n2013 marked our audacious foray into the burgeoning realm of blockchain. Pioneering in this space, we became instrumental in propelling bitcoin-powered gaming companies to the forefront of digital revolution.\n\n**Elevating the ICO Era: A Story of Monumental Success**\n\nThe year 2017 stands as a testament to our strategic brilliance, having orchestrated over $550 million in fundraising for diverse ICO projects. Our expertise did not just stop at launching them; we were the nurturing cradle for numerous top-tier crypto news media, key opinion leaders, exchanges, and trailblazing crypto product brands.\n\n**Behind the Scenes: The Unseen Force**\n\nOur influence extended beyond the visible spectrum, as we empowered numerous top-tier blockchain marketing and PR agencies worldwide with our seasoned expertise, solidifying our status as an original game-changer in the blockchain arena.\n\n**Utopian Capital: Diversifying Horizons**\n\nThe establishment of Utopian Capital in 2017 marked our expansion into large-cap fund management. This venture evolved in 2021, embracing the dynamic world of startup investments.\n\n**Fueling Tomorrow’s Unicorns: KEY Difference Labs & Capital**\n\nToday, KEY Difference Media is more than a company; it’s a catalyst for potential unicorns and decacorns. Through KEY Difference Labs and KEY Difference Capital, we’re not just investing; we’re sculpting the future of innovative companies.\n\n**Our Essence: Diverse Perspectives, Unified Vision**\n\nWe are a tapestry woven from diverse strands – incubators, marketers, early-stage and secondary market investors, media pioneers, founders, and blockchain enthusiasts. This rich mosaic of perspectives and experiences forms the bedrock of our strength, driven by a team of ‘KEY Difference Makers’ committed to excellence.\n\n**Discover Our Legacy: Beyond the Page**\n\nWe invite you to delve deeper than this page. Engage with the community, converse with the OGs, and Google our verifiable legacy. At KEY Difference Media, we’ve not just been part of the journey; we’ve led the way. Now, let us guide you in crossing the threshold to unprecedented success."
+  }
+}

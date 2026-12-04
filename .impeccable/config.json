@@ -1,0 +1,23 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "src/lib/img.ts"
+        ],
+        "createdAt": "2026-12-01T17:17:50.540Z",
+        "reason": "Claude: img.ts is a TS helper returning '' for missing images, not markup; components now skip rendering <img> when it is empty"
+      },
+      {
+        "rule": "overused-font",
+        "value": "roboto",
+        "createdAt": "2026-12-04T18:53:06.382Z",
+        "reason": "Claude: mirrored stylesheet from keydifference.com; user asked for an exact clone, so original fonts must stay"
+      }
+    ]
+  }
+}

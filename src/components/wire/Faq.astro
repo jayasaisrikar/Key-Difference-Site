@@ -1,0 +1,43 @@
+---
+// FAQ accordion + matching FAQPage structured data for search engines.
+import El from '../el/El.astro'; import Heading from '../el/Heading.astro'; import Spacer from '../el/Spacer.astro'; import Button from '../el/Button.astro';
+import { md } from '../../lib/md.ts';
+interface Props { title: string; items: { question: string; answer: string }[]; viewMoreLabel: string }
+const slots = [['3636e48', 'cc43cc8'], ['f881420', 'd289a5c'], ['32b01e3', 'adfdae9'], ['0b17dc9', 'cf70b35'], ['501e7ad', '977dd82'], ['fb62ce4', '0c74a75'], ['b502681', '6d8aa0b'], ['efc3c89', 'eadc14c'], ['90d852a', 'c8462a4'], ['b34503f', '008a109'], ['cb07384', 'ca4c080'], ['074fbf5', '2988132'], ['6b39dee', '31bd6d8'], ['e5b39de', 'efa02f3'], ['b77ae49', 'd55f243'], ['286908a', 'f8cf857'], ['e03af85', '64bc2ca'], ['3f9b51b', '93419d4'], ['723312b', '9ce30c5'], ['565d291', '2cc44ee']];
+const { title, items, viewMoreLabel } = Astro.props;
+const plain = (s: string) => md(s).replace(/<br>\n?/g, ' ').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: items.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: plain(f.answer) } })) }).replace(/</g, '\\u003c');
+const OPEN = '<svg xmlns="http://www.w3.org/2000/svg" width="48" height="49" viewBox="0 0 48 49" fill="none"><rect y="0.268555" width="48" height="48" rx="24" fill="#DEFF60"></rect><path d="M32.031 26.7375L24.531 19.2375C24.4614 19.1678 24.3787 19.1125 24.2876 19.0747C24.1966 19.037 24.099 19.0175 24.0004 19.0175C23.9019 19.0175 23.8043 19.037 23.7132 19.0747C23.6222 19.1125 23.5394 19.1678 23.4698 19.2375L15.9698 26.7375C15.8291 26.8782 15.75 27.0691 15.75 27.2681C15.75 27.4672 15.8291 27.658 15.9698 27.7988C16.1105 27.9395 16.3014 28.0186 16.5004 28.0186C16.6994 28.0186 16.8903 27.9395 17.031 27.7988L24.0004 20.8285L30.9698 27.7988C31.0395 27.8684 31.1222 27.9237 31.2132 27.9614C31.3043 27.9991 31.4019 28.0186 31.5004 28.0186C31.599 28.0186 31.6965 27.9991 31.7876 27.9614C31.8786 27.9237 31.9614 27.8684 32.031 27.7988C32.1007 27.7291 32.156 27.6464 32.1937 27.5553C32.2314 27.4643 32.2508 27.3667 32.2508 27.2681C32.2508 27.1696 32.2314 27.072 32.1937 26.981C32.156 26.8899 32.1007 26.8072 32.031 26.7375Z" fill="black"></path></svg>';
+const CLOSED = '<svg xmlns="http://www.w3.org/2000/svg" width="48" height="49" viewBox="0 0 48 49" fill="none"><path d="M32.031 21.7996L24.531 29.2996C24.4614 29.3693 24.3787 29.4246 24.2876 29.4624C24.1966 29.5001 24.099 29.5196 24.0004 29.5196C23.9019 29.5196 23.8043 29.5001 23.7132 29.4624C23.6222 29.4246 23.5394 29.3693 23.4698 29.2996L15.9698 21.7996C15.8291 21.6589 15.75 21.468 15.75 21.269C15.75 21.0699 15.8291 20.8791 15.9698 20.7383C16.1105 20.5976 16.3014 20.5186 16.5004 20.5186C16.6994 20.5186 16.8903 20.5976 17.031 20.7383L24.0004 27.7087L30.9698 20.7383C31.0395 20.6687 31.1222 20.6134 31.2132 20.5757C31.3043 20.538 31.4019 20.5186 31.5004 20.5186C31.599 20.5186 31.6965 20.538 31.7876 20.5757C31.8786 20.6134 31.9614 20.6687 32.031 20.7383C32.1007 20.808 32.156 20.8908 32.1937 20.9818C32.2314 21.0728 32.2508 21.1704 32.2508 21.269C32.2508 21.3675 32.2314 21.4651 32.1937 21.5561C32.156 21.6472 32.1007 21.7299 32.031 21.7996Z" fill="white"></path></svg>';
+---
+<El id="3e96104"><El id="a05273f">
+  <Heading id="fd2e52c" tag="h2" text={title} /><Spacer id="a32ef5f" />
+  <El id="cfc5dd6">
+    <El id="b8d816d">
+      <div class="e-n-accordion" aria-label="Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys">
+        {items.map((f, i) => { const [region, answer] = slots[i % slots.length]; const itemId = `e-n-accordion-item-193${i}`; return (
+          <details id={itemId} class="e-n-accordion-item">
+            <summary class="e-n-accordion-item-title" data-accordion-index={i + 1} tabindex="0" aria-expanded="false" aria-controls={itemId}>
+              <span class="e-n-accordion-item-title-header"><div class="e-n-accordion-item-title-text">{f.question}</div></span>
+              <span class="e-n-accordion-item-title-icon"><span class="e-opened" set:html={OPEN} /><span class="e-closed" set:html={CLOSED} /></span>
+            </summary>
+            <El id={region} role="region" aria-labelledby={itemId}><Heading id={answer} text={f.answer} /></El>
+          </details>); })}
+      </div>
+      <script type="application/ld+json" set:html={jsonLd} />
+    </El>
+    <El id="34f6d55"><Button id="fefaf49" label={viewMoreLabel} linkId="faq-view-more-button" /></El>
+    <El id="5653ba8"><script is:inline>
+document.addEventListener('DOMContentLoaded', function () {
+  var box = document.getElementById('faq-container'), btn = document.getElementById('faq-view-more-button');
+  if (!box || !btn) return;
+  btn.addEventListener('click', function () {
+    var open = box.classList.contains('faq-collapsed');
+    box.classList.toggle('faq-collapsed', !open); box.classList.toggle('faq-expanded', open);
+    btn.innerText = open ? 'View Less' : 'View More';
+    if (!open) box.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+</script></El>
+  </El>
+</El></El>

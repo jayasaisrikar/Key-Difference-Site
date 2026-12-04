@@ -1,0 +1,18 @@
+---
+// Elementor nav-menu widget (desktop list + hidden dropdown copy, as the original).
+import El from '../el/El.astro';
+interface Props { id: string; items: { label: string; href: string }[]; vertical?: boolean; toggle?: boolean }
+const { id, items, vertical = false, toggle = false } = Astro.props;
+const here = Astro.url.pathname;
+const ulClass = `elementor-nav-menu${vertical ? ' sm-vertical' : ''}`;
+const li = (current: boolean) => `menu-item menu-item-type-post_type menu-item-object-page${current ? ' current-menu-item page_item current_page_item' : ''}`;
+---
+<El id={id}>
+  <nav aria-label="Menu" class={`elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-${vertical ? 'vertical' : 'horizontal'} e--pointer-none`}>
+    <ul id={`menu-1-${id}`} class={ulClass}>{items.map(n => <li class={li(n.href === here)}><a href={n.href} aria-current={n.href === here ? 'page' : undefined} class={`elementor-item${n.href === here ? ' elementor-item-active' : ''} menu-link`}>{n.label}</a></li>)}</ul>
+  </nav>
+  {toggle && <div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menu Toggle" aria-expanded="false"><i aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--open eicon-menu-bar"></i><i aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--close eicon-close"></i></div>}
+  <nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
+    <ul id={`menu-2-${id}`} class={ulClass}>{items.map(n => <li class={li(n.href === here)}><a href={n.href} aria-current={n.href === here ? 'page' : undefined} class={`elementor-item${n.href === here ? ' elementor-item-active' : ''} menu-link`} tabindex="-1">{n.label}</a></li>)}</ul>
+  </nav>
+</El>

@@ -1,0 +1,10 @@
+---
+import El from '../el/El.astro'; import Heading from '../el/Heading.astro'; import Spacer from '../el/Spacer.astro'; import ImageCarousel from '../el/ImageCarousel.astro';
+interface Props { title: string; rows: { logos: { src: string; alt?: string }[] }[] }
+const rowIds = [['dc934f5', 'rtl'], ['e7da3e4', 'ltr'], ['b90fbd0', 'rtl']] as const;
+const { title, rows } = Astro.props;
+---
+<El id="d57d5be"><El id="37c0537">
+  <Heading id="768ad32" tag="h2" text={title} /><Spacer id="5141ce2" />
+  <El id="1e331f5">{rows.slice(0, 3).map((row, i) => <ImageCarousel id={rowIds[i][0]} dir={rowIds[i][1]} images={row.logos} />)}</El>
+</El></El>

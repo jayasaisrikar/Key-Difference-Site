@@ -1,0 +1,116 @@
+
+> keydifference-astro-migration@0.2.0 test:importer
+> node --experimental-strip-types --test tests/importer.test.ts
+
+TAP version 13
+# (node:1799) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: real parser: sitemaps, discovered pages, nested styles, mirrored assets and skipped commerce
+not ok 1 - real parser: sitemaps, discovered pages, nested styles, mirrored assets and skipped commerce
+  ---
+  duration_ms: 16.525539
+  type: 'test'
+  location: '/mnt/data/keydifference-typescript/tests/importer.test.ts:9:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot find package 'cheerio' imported from /mnt/data/keydifference-typescript/scripts/transform-html.ts"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    packageResolve (node:internal/modules/esm/resolve:768:81)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: real parser: default sanitization and CMS metadata
+not ok 2 - real parser: default sanitization and CMS metadata
+  ---
+  duration_ms: 4.139247
+  type: 'test'
+  location: '/mnt/data/keydifference-typescript/tests/importer.test.ts:10:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot find package 'cheerio' imported from /mnt/data/keydifference-typescript/scripts/transform-html.ts"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    packageResolve (node:internal/modules/esm/resolve:768:81)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: real parser: explicit scripts opt-in
+not ok 3 - real parser: explicit scripts opt-in
+  ---
+  duration_ms: 2.941447
+  type: 'test'
+  location: '/mnt/data/keydifference-typescript/tests/importer.test.ts:11:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot find package 'cheerio' imported from /mnt/data/keydifference-typescript/scripts/transform-html.ts"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    packageResolve (node:internal/modules/esm/resolve:768:81)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: real parser: max page limit reports incomplete crawl
+not ok 4 - real parser: max page limit reports incomplete crawl
+  ---
+  duration_ms: 2.283793
+  type: 'test'
+  location: '/mnt/data/keydifference-typescript/tests/importer.test.ts:12:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot find package 'cheerio' imported from /mnt/data/keydifference-typescript/scripts/transform-html.ts"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    packageResolve (node:internal/modules/esm/resolve:768:81)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: real parser: HTTP integration, assets, redirects and live CMS edits
+not ok 5 - real parser: HTTP integration, assets, redirects and live CMS edits
+  ---
+  duration_ms: 1.662293
+  type: 'test'
+  location: '/mnt/data/keydifference-typescript/tests/importer.test.ts:13:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot find package 'cheerio' imported from /mnt/data/keydifference-typescript/scripts/transform-html.ts"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    packageResolve (node:internal/modules/esm/resolve:768:81)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 0
+# fail 5
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 218.091127

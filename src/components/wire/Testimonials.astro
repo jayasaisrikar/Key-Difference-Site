@@ -1,0 +1,21 @@
+---
+import El from '../el/El.astro'; import { imgSrc } from '../../lib/img.ts'; import Heading from '../el/Heading.astro'; import Spacer from '../el/Spacer.astro';
+interface Props { title: string; items: { text: string; name: string; role: string; image: { src: string; alt?: string; upload?: string | null } }[] }
+const { title, items } = Astro.props;
+---
+<El id="9baf9d6"><El id="5da5cba">
+  <Heading id="afe2907" tag="h2" text={title} /><Spacer id="8c2487a" />
+  <El id="7073236"><El id="0511525">
+    <div class="elementor-main-swiper swiper" role="region" aria-roledescription="carousel" aria-label="Slides">
+      <div class="swiper-wrapper">{items.map(t => (
+        <div class="swiper-slide" role="group" aria-roledescription="slide"><div class="elementor-testimonial">
+          <div class="elementor-testimonial__content"><div class="elementor-testimonial__text">{t.text}</div><cite class="elementor-testimonial__cite"><span class="elementor-testimonial__name">{t.name}</span><span class="elementor-testimonial__title">{t.role}</span></cite></div>
+          <div class="elementor-testimonial__footer"><div class="elementor-testimonial__image"><img src={imgSrc(t.image)} alt={t.image.alt || t.name} decoding="async" /></div></div>
+        </div></div>))}
+      </div>
+      <div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0" aria-label="Previous"><i aria-hidden="true" class="eicon-chevron-left"></i></div>
+      <div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0" aria-label="Next"><i aria-hidden="true" class="eicon-chevron-right"></i></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </El></El>
+</El></El>

@@ -1,0 +1,8 @@
+---
+import El from './El.astro';
+import { imgSrc } from '../../lib/img.ts';
+interface Props { id: string; src: string; alt?: string; upload?: string | null; href?: string; class?: string; title?: string }
+const { id, alt = '', href, class: cls = 'attachment-full size-full', title } = Astro.props;
+const src = imgSrc(Astro.props);
+---
+<El id={id}>{!src ? null : href ? <a href={href}><img src={src} alt={alt} class={cls} title={title} decoding="async" /></a> : <img src={src} alt={alt} class={cls} title={title} decoding="async" loading="lazy" />}</El>

@@ -1,0 +1,9 @@
+---
+import El from './El.astro';
+import { md } from '../../lib/md.ts';
+interface Props { id: string; text: string; tag?: string; href?: string; target?: string }
+const { id, text, tag = 'p', href, target } = Astro.props;
+const Tag = tag as any;
+const html = md(text);
+---
+<El id={id}><Tag class="elementor-heading-title elementor-size-default">{href ? <a href={href} target={target} set:html={html} /> : <Fragment set:html={html} />}</Tag></El>

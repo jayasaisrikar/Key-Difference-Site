@@ -1,0 +1,14 @@
+---
+import El from './El.astro';
+import { imgSrc } from '../../lib/img.ts';
+interface Props { id: string; images: { src: string; alt?: string; upload?: string | null }[]; dir?: 'ltr' | 'rtl' }
+const { id, dir = 'ltr' } = Astro.props;
+const images = Astro.props.images.filter(i => imgSrc(i));
+---
+<El id={id}>
+  <div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Image Carousel" dir={dir}>
+    <div class="elementor-image-carousel swiper-wrapper swiper-image-stretch" aria-live="off">
+      {images.map((img, i) => <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label={`${i + 1} of ${images.length}`}><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src={imgSrc(img)} alt={img.alt ?? ''} /></figure></div>)}
+    </div>
+  </div>
+</El>

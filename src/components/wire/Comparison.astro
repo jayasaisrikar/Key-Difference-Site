@@ -1,0 +1,48 @@
+---
+// "See how we stack up" comparison table. Cell values: "yes" = tick, "no" = cross, "!text" = red text, anything else = plain text.
+import El from '../el/El.astro'; import { imgSrc } from '../../lib/img.ts'; import Heading from '../el/Heading.astro'; import Spacer from '../el/Spacer.astro'; import Button from '../el/Button.astro';
+interface Row { label: string; heading?: boolean; highlight: string; values: string[] }
+interface Props { title: string; body: string; highlight: { logo: { src: string; alt?: string; upload?: string | null }; price: string }; competitors: { name: string; price: string }[]; rows: Row[]; viewMoreLabel: string }
+const { title, body, highlight, competitors, rows, viewMoreLabel } = Astro.props;
+const TICK = '/_kd-assets/eadc9b85c367e38f60cf69d2b3b315b5.png', CROSS = '/_kd-assets/6048692d2b296fdf2971a8d4f210e5cf.png';
+const cols = 2 + competitors.length * 2;
+---
+<El id="c9dc051"><El id="70262c9">
+  <El id="ba31eda"><Heading id="e22a7a8" tag="h2" text={title} /><Spacer id="c97ac32" /><Heading id="f47da87" text={body} /></El>
+  <Spacer id="afb1172" />
+  <El id="35bef17">
+    <El id="0583882"><div class="elementor-shortcode">
+      <table id="tablepress-1" class="tablepress tablepress-id-1 tbody-has-connected-cells">
+        <thead><tr class="row-1">
+          <td class="column-1"></td>
+          <th class="column-2"><div style="display: block;"><img loading="lazy" decoding="async" style="margin-bottom: 8px;" src={imgSrc(highlight.logo)} alt={highlight.logo.alt ?? ''} width="112" height="23" class="alignnone size-full" />{highlight.price}</div></th>
+          {competitors.map((c, i) => <><td class={`column-${3 + i * 2}`}></td><th class={`column-${4 + i * 2}`}>{c.name}<br />{c.price}</th></>)}
+        </tr></thead>
+        <tbody>{rows.map((row, r) => row.heading
+          ? <tr class={`row-${r + 2}`}><td colspan={cols} class="column-1"><strong>{row.label}</strong></td></tr>
+          : <tr class={`row-${r + 2}`}>
+              <td class="column-1">{row.label}</td>
+              {[row.highlight, ...row.values].map((v, i) => <>
+                {i > 0 && <td class={`column-${1 + i * 2}`}></td>}
+                <td class={`column-${2 + i * 2}`}>{v === 'yes' ? <img loading="lazy" decoding="async" src={TICK} alt="SVG" width="16" height="16" class="alignnone size-full" />
+                  : v === 'no' ? <img loading="lazy" decoding="async" src={CROSS} alt="SVG 1" width="16" height="16" class="alignnone size-full" />
+                  : v.startsWith('!') ? <span style="color:#FF0000; font-weight:600;">{v.slice(1)}</span> : v}</td></>)}
+            </tr>)}
+        </tbody>
+      </table>
+    </div></El>
+    <El id="c85e0d0"><Button id="6f72385" label={viewMoreLabel} linkId="view-more-button" /></El>
+    <El id="756b01e"><script is:inline>
+document.addEventListener('DOMContentLoaded', function () {
+  var box = document.getElementById('table-container'), btn = document.getElementById('view-more-button');
+  if (!box || !btn) return;
+  btn.addEventListener('click', function () {
+    var open = box.classList.contains('collapsed');
+    box.classList.toggle('collapsed', !open); box.classList.toggle('expanded', open);
+    btn.innerText = open ? 'View Less' : 'View More';
+    if (!open) box.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+</script></El>
+  </El>
+</El></El>

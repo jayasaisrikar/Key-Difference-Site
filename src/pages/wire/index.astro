@@ -1,0 +1,30 @@
+---
+// KEY Difference Wire home page, built from components. Content: content/wire/home.json (edit in Keystatic → "Wire home page").
+import WireLayout from '../../layouts/WireLayout.astro';
+import Hero from '../../components/wire/Hero.astro';
+import TopSites from '../../components/wire/TopSites.astro';
+import Publishers from '../../components/wire/Publishers.astro';
+import TrustedBy from '../../components/wire/TrustedBy.astro';
+import About from '../../components/wire/About.astro';
+import Features from '../../components/wire/Features.astro';
+import Comparison from '../../components/wire/Comparison.astro';
+import Steps from '../../components/wire/Steps.astro';
+import SuccessStories from '../../components/wire/SuccessStories.astro';
+import Testimonials from '../../components/wire/Testimonials.astro';
+import Faq from '../../components/wire/Faq.astro';
+import page from '../../../content/wire/home.json';
+export const prerender = false;
+---
+<WireLayout title={page.seo.title} description={page.seo.description}>
+  <Hero {...page.hero} />
+  <TopSites {...page.topSites} />
+  <Publishers {...page.publishers} />
+  <TrustedBy {...page.trustedBy} />
+  <About {...page.about} />
+  <Features {...page.features} />
+  <Comparison {...page.comparison} />
+  <Steps {...page.steps} />
+  <SuccessStories {...page.successStories} />
+  <Testimonials {...page.testimonials} />
+  <Faq {...page.faq} />
+</WireLayout>

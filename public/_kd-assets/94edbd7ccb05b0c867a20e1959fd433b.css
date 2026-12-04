@@ -1,0 +1,31 @@
+.elementor-14159 .elementor-element.elementor-element-b85a050{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--padding-top:40px;--padding-bottom:40px;--padding-left:40px;--padding-right:40px;}.elementor-widget-heading .elementor-heading-title{font-family:var( --e-global-typography-primary-font-family ), Sans-serif;font-weight:var( --e-global-typography-primary-font-weight );color:var( --e-global-color-primary );}.elementor-14159 .elementor-element.elementor-element-f5c1b87 .elementor-heading-title{font-family:"Univers", Sans-serif;font-size:32px;font-weight:600;line-height:42px;color:var( --e-global-color-astglobalcolor5 );}.elementor-widget-text-editor{font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );color:var( --e-global-color-text );}.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap{background-color:var( --e-global-color-primary );}.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap, .elementor-widget-text-editor.elementor-drop-cap-view-default .elementor-drop-cap{color:var( --e-global-color-primary );border-color:var( --e-global-color-primary );}.elementor-14159 .elementor-element.elementor-element-a4d9dbb{background-color:#3F4144;padding:30px 40px 30px 40px;border-radius:32px 32px 32px 32px;column-gap:0px;font-family:"Univers", Sans-serif;font-size:16px;font-weight:300;line-height:24px;color:#E8E8E8;}#elementor-popup-modal-14159 .dialog-widget-content{animation-duration:1s;background-color:var( --e-global-color-b527d54 );border-radius:32px 32px 32px 32px;box-shadow:2px 8px 23px 3px rgba(0,0,0,0.2);}#elementor-popup-modal-14159{background-color:rgba(0,0,0,.8);justify-content:center;align-items:center;pointer-events:all;}#elementor-popup-modal-14159 .dialog-message{width:640px;height:500px;align-items:flex-start;}#elementor-popup-modal-14159 .dialog-close-button{display:flex;}/* Start custom CSS for text-editor, class: .elementor-element-a4d9dbb */.q-content-list ul {
+    margin: 0 0 0 2em;
+}
+.q-content-list li {
+    margin-bottom: 8px;
+}
+.q-content-list li:last-child {
+    margin-bottom: 0;
+}/* End custom CSS */
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Univers';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url("/_kd-assets/c0f189e0add6c0213229492c97e662c6.ttf") format('truetype');
+}
+@font-face {
+	font-family: 'Univers';
+	font-style: normal;
+	font-weight: 300;
+	font-display: auto;
+	src: url("/_kd-assets/18f1792b6b30b561090c15a25cd1d69a.ttf") format('truetype');
+}
+@font-face {
+	font-family: 'Univers';
+	font-style: normal;
+	font-weight: 700;
+	font-display: auto;
+	src: url("/_kd-assets/0a710fbbc93a0a52926c13fccbac812b.ttf") format('truetype');
+}
+/* End Custom Fonts CSS */

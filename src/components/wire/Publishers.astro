@@ -1,0 +1,13 @@
+---
+// Three auto-scrolling rows of publisher logos + "View All" link that opens the publishers popup.
+import El from '../el/El.astro'; import Spacer from '../el/Spacer.astro'; import ImageCarousel from '../el/ImageCarousel.astro';
+interface Props { rows: { logos: { src: string; alt?: string }[] }[]; viewAllLabel: string }
+const rowIds = [['2c148c2', 'rtl'], ['455541a', 'ltr'], ['2f4fc30', 'rtl']] as const;
+const { rows, viewAllLabel } = Astro.props;
+const popup = '#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjE0MTU5IiwidG9nZ2xlIjpmYWxzZX0%3D';
+---
+<El id="f275e2c"><El id="3c5ba13">
+  {rows.slice(0, 3).map((row, i) => <ImageCarousel id={rowIds[i][0]} dir={rowIds[i][1]} images={row.logos} />)}
+  <Spacer id="5c1d0e6" />
+  <El id="fa7f1e5"><h2 class="elementor-heading-title elementor-size-default"><a href={popup}>{viewAllLabel} <span style="font-size:14px">➤</span></a></h2></El>
+</El></El>

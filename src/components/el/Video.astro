@@ -1,0 +1,5 @@
+---
+import El from './El.astro';
+interface Props { id: string; src: string }
+---
+<El id={Astro.props.id}><div class="e-hosted-video elementor-wrapper elementor-open-inline"><video class="elementor-video" src={Astro.props.src} autoplay loop muted playsinline controlslist="nodownload"></video></div></El>

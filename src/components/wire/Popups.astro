@@ -1,0 +1,23 @@
+---
+// Elementor popups: "Get featured on top crypto sites" (opened by "View All") and "About" (opened by #about links).
+import El from '../el/El.astro'; import Heading from '../el/Heading.astro';
+import { md } from '../../lib/md.ts';
+import chrome from '../../../content/wire/chrome.json';
+const { sitesPopup, aboutPopup } = chrome;
+---
+<div data-elementor-type="popup" data-elementor-id="14159" class="elementor elementor-14159 elementor-location-popup" data-elementor-settings='{"entrance_animation":"zoomIn","exit_animation":"zoomIn","entrance_animation_duration":{"unit":"px","size":1,"sizes":[]},"a11y_navigation":"yes","triggers":[],"timing":[]}' data-elementor-post-type="elementor_library">
+  <El id="b85a050">
+    <Heading id="f5c1b87" tag="h2" text={sitesPopup.title} />
+    <El id="a4d9dbb"><ul>{sitesPopup.sites.map(s => <li><strong><a style="color: #deff60;" href={s.url} target="_blank" rel="noopener">{s.name}</a></strong></li>)}</ul></El>
+  </El>
+</div>
+<div data-elementor-type="popup" data-elementor-id="414" class="elementor elementor-414 elementor-location-popup" data-elementor-settings='{"entrance_animation":"fadeInUp","exit_animation":"fadeInUp","entrance_animation_duration":{"unit":"px","size":0.5,"sizes":[]},"open_selector":"a[href=\"#about\"]","a11y_navigation":"yes","triggers":[],"timing":[]}' data-elementor-post-type="elementor_library">
+  <El id="4643796" as="section"><div class="elementor-container elementor-column-gap-default"><El id="bcad3f3"><div class="elementor-widget-wrap elementor-element-populated">
+    <El id="a661339" as="section"><div class="elementor-container elementor-column-gap-no">
+      <El id="266509f"><div class="elementor-widget-wrap elementor-element-populated"><Heading id="004aa2a" tag="h2" text={aboutPopup.title} /></div></El>
+      <El id="e4085f2"><div class="elementor-widget-wrap elementor-element-populated"><El id="e541c60"><img width="965" height="3" src="/_kd-assets/3a4874422b837fe88c67918d5bc6198f.svg" class="attachment-full size-full" alt="" /></El></div></El>
+      <El id="3572b71"><div class="elementor-widget-wrap"></div></El>
+    </div></El>
+    <El id="f9a2796"><Fragment set:html={md(aboutPopup.body, { paragraphs: true })} /></El>
+  </div></El></div></El>
+</div>

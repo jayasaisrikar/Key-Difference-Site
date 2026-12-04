@@ -1,0 +1,8 @@
+---
+import El from './El.astro';
+interface Props { id: string; label: string; href?: string; linkId?: string }
+const { id, label, href, linkId } = Astro.props;
+---
+<El id={id}>{href
+  ? <a class="elementor-button elementor-button-link elementor-size-sm" href={href} id={linkId}><span class="elementor-button-content-wrapper"><span class="elementor-button-text">{label}</span></span></a>
+  : <a class="elementor-button elementor-size-sm" role="button" id={linkId}><span class="elementor-button-content-wrapper"><span class="elementor-button-text">{label}</span></span></a>}</El>

@@ -1,0 +1,11 @@
+---
+import El from '../el/El.astro'; import Heading from '../el/Heading.astro'; import Spacer from '../el/Spacer.astro'; import Button from '../el/Button.astro';
+interface Props { title: string; subtitle: string; body: string; button: { label: string; href: string } }
+const { title, subtitle, body, button } = Astro.props;
+---
+<El id="2c4dc7a"><El id="ed701e6"><El id="d499a86">
+  <Heading id="de26c11" tag="h1" text={title} /><Spacer id="5ee7fdc" />
+  <Heading id="08c417e" text={subtitle} /><Spacer id="0242ef4" />
+  <Heading id="dcf1b2b" text={body} /><Spacer id="6d2cfd1" />
+  <El id="f2fd149"><Button id="45f71db" {...button} /></El>
+</El></El></El>
