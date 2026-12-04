@@ -13,7 +13,14 @@ import SuccessStories from '../../components/wire/SuccessStories.astro';
 import Testimonials from '../../components/wire/Testimonials.astro';
 import Faq from '../../components/wire/Faq.astro';
 import page from '../../../content/wire/home.json';
+import { listCaseStudies } from '../../lib/wp.ts';
 export const prerender = false;
+// Success stories: the 3 latest case studies from WordPress; the Keystatic items are used if WordPress is unreachable.
+const live = await listCaseStudies(1, 3);
+const label = page.successStories.items[0]?.buttonLabel ?? 'LEARN MORE';
+const successStories = live?.items.length
+  ? { ...page.successStories, items: live.items.map(c => ({ title: c.title, body: c.excerpt, buttonLabel: label, href: c.path, image: { src: c.image, alt: c.imageAlt || c.title } })) }
+  : page.successStories;
 ---
 <WireLayout title={page.seo.title} description={page.seo.description}>
   <Hero {...page.hero} />
@@ -24,7 +31,7 @@ export const prerender = false;
   <Features {...page.features} />
   <Comparison {...page.comparison} />
   <Steps {...page.steps} />
-  <SuccessStories {...page.successStories} />
+  <SuccessStories {...successStories} />
   <Testimonials {...page.testimonials} />
   <Faq {...page.faq} />
 </WireLayout>

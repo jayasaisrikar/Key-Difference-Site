@@ -84,10 +84,14 @@ Blog posts and newsroom press releases are not copied into this project. They ar
 | `/<slug>/` (not a page) | WordPress blog post |
 | list on `/wire/newsroom/` (+ "Show More" via `/wire/newsroom/<n>/`) | Keystatic articles, then WordPress `newsroom` |
 | list on `/blog/` | WordPress posts |
+| `/case-studies/<slug>/` | WordPress `case-studies` post (Crypto Publications from ACF `publications` if exposed) |
+| list on `/wire/success-stories/`, Success Stories on `/wire/` (3 latest) | WordPress case studies (the `/wire/` section falls back to its Keystatic items if WordPress is unreachable) |
+| `/jobs/<slug>/`, list on `/jobs/` | WordPress `thjm_jobs` (ThemeHigh Job Manager); location and job type from its taxonomies |
 
 - Code: `src/lib/wp.ts` (API client), `src/lib/render-wp.ts` (fills the theme templates in `src/templates/`), `src/lib/live-lists.ts` (lists inside component pages).
-- Settings: `WP_URL` (default `https://keydifference.com`), `WP_NEWSROOM_TYPE` (REST base of the newsroom post type, default `newsroom`), `WP_CACHE_SECONDS` (default 300).
-- The newsroom post type must be exposed in the REST API (`show_in_rest`). The dateline location is read from an ACF field `location` (`acf.location`) if WordPress exposes it; otherwise it is left out.
+- Settings: `WP_URL` (default `https://keydifference.com`), `WP_NEWSROOM_TYPE` / `WP_CASE_STUDIES_TYPE` / `WP_JOBS_TYPE` (REST bases, defaults `newsroom`, `case-studies`, `thjm_jobs`), `WP_CACHE_SECONDS` (default 300).
+- Job apply forms are the WordPress plugin's and do not work outside WordPress.
+- Each custom post type (newsroom, case studies, jobs) must be exposed in the REST API (`show_in_rest`). The dateline location is read from an ACF field `location` (`acf.location`) if WordPress exposes it; otherwise it is left out.
 - If WordPress is unreachable, archive pages return 503 and single posts 404; pages are unaffected.
 - Local testing without the real API: `npm run mock:wp` (serves `tests/fixtures/wp-*.json` on port 4500), then `WP_URL=http://127.0.0.1:4500 npm run dev`.
 
