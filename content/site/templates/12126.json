@@ -1,0 +1,33 @@
+{
+  "sections": [
+    {
+      "id": "33f3c67",
+      "label": "© 2024 KEY Difference, All Rights Reserved",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "5149ba2",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "© 2024 KEY Difference, All Rights Reserved",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "60529ab",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Privacy Policy",
+              "tag": "span",
+              "href": "/privacy-policy/"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

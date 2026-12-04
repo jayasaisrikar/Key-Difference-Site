@@ -1,0 +1,177 @@
+{
+ "type": "header",
+ "id": "10040",
+ "sections": [
+  {
+   "id": "e42b66a",
+   "c": [
+    {
+     "id": "bd09233",
+     "c": [
+      {
+       "id": "0b2b04f",
+       "c": [
+        {
+         "id": "5049af3",
+         "c": [
+          {
+           "id": "b669ea0",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-10045",
+            "width": "828",
+            "height": "168"
+           }
+          }
+         ]
+        },
+        {
+         "id": "b76765b",
+         "c": [
+          {
+           "id": "22cc415",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-10458",
+            "width": "472",
+            "height": "144"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "115b1c6",
+       "c": [
+        {
+         "id": "53ce65b",
+         "kind": "raw",
+         "raw": "<nav aria-label=\"Menu\" class=\"elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-none\">\n\t\t\t\t<ul id=\"menu-1-53ce65b\" class=\"elementor-nav-menu\"><li class=\"menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-10037 current_page_item menu-item-10050\"><a href=\"/media/\" aria-current=\"page\" class=\"elementor-item elementor-item-active menu-link\">Home</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-10051\"><a href=\"/media/#our-partners\" aria-current=\"page\" class=\"elementor-item elementor-item-anchor menu-link\">Our Partners</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-10052\"><a href=\"/media/#our-services\" aria-current=\"page\" class=\"elementor-item elementor-item-anchor menu-link\">Our Services</a></li>\n</ul>\t\t\t</nav>\n\t\t\t\t\t<div class=\"elementor-menu-toggle\" role=\"button\" tabindex=\"0\" aria-label=\"Menu Toggle\" aria-expanded=\"false\">\n\t\t\t<i aria-hidden=\"true\" role=\"presentation\" class=\"elementor-menu-toggle__icon--open eicon-menu-bar\"></i><i aria-hidden=\"true\" role=\"presentation\" class=\"elementor-menu-toggle__icon--close eicon-close\"></i>\t\t</div>\n\t\t\t\t\t<nav class=\"elementor-nav-menu--dropdown elementor-nav-menu__container\" aria-hidden=\"true\">\n\t\t\t\t<ul id=\"menu-2-53ce65b\" class=\"elementor-nav-menu\"><li class=\"menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-10037 current_page_item menu-item-10050\"><a href=\"/media/\" aria-current=\"page\" class=\"elementor-item elementor-item-active menu-link\" tabindex=\"-1\">Home</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-10051\"><a href=\"/media/#our-partners\" aria-current=\"page\" class=\"elementor-item elementor-item-anchor menu-link\" tabindex=\"-1\">Our Partners</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-10052\"><a href=\"/media/#our-services\" aria-current=\"page\" class=\"elementor-item elementor-item-anchor menu-link\" tabindex=\"-1\">Our Services</a></li>\n</ul>\t\t\t</nav>"
+        },
+        {
+         "id": "635c244",
+         "c": [
+          {
+           "id": "5458c2c",
+           "kind": "raw",
+           "raw": "<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/\" id=\"learn\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t<span class=\"elementor-button-icon\">\n\t\t\t\t<i aria-hidden=\"true\" class=\"fab fa-telegram-plane\"></i>\t\t\t</span>\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Chat</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>"
+          },
+          {
+           "id": "8b2cbf7",
+           "kind": "button",
+           "extra": {
+            "linkId": "learn"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c33516f",
+   "c": [
+    {
+     "id": "a028a51",
+     "c": [
+      {
+       "id": "e3b2e90",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-full size-full wp-image-10045",
+        "width": "828",
+        "height": "168"
+       }
+      },
+      {
+       "id": "2cc240d",
+       "c": [
+        {
+         "id": "583adb2",
+         "kind": "image",
+         "extra": {
+          "class": "attachment-full size-full"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "80f0354",
+   "c": [
+    {
+     "id": "4a16976",
+     "c": [
+      {
+       "id": "a0a6a4d",
+       "kind": "raw",
+       "raw": "<nav aria-label=\"Menu\" class=\"elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-vertical e--pointer-none\">\n\t\t\t\t<ul id=\"menu-1-a0a6a4d\" class=\"elementor-nav-menu sm-vertical\"><li class=\"menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-10037 current_page_item menu-item-10050\"><a href=\"/media/\" aria-current=\"page\" class=\"elementor-item elementor-item-active menu-link\">Home</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-10051\"><a href=\"/media/#our-partners\" aria-current=\"page\" class=\"elementor-item elementor-item-anchor menu-link\">Our Partners</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-10052\"><a href=\"/media/#our-services\" aria-current=\"page\" class=\"elementor-item elementor-item-anchor menu-link\">Our Services</a></li>\n</ul>\t\t\t</nav>\n\t\t\t\t\t\t<nav class=\"elementor-nav-menu--dropdown elementor-nav-menu__container\" aria-hidden=\"true\">\n\t\t\t\t<ul id=\"menu-2-a0a6a4d\" class=\"elementor-nav-menu sm-vertical\"><li class=\"menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-10037 current_page_item menu-item-10050\"><a href=\"/media/\" aria-current=\"page\" class=\"elementor-item elementor-item-active menu-link\" tabindex=\"-1\">Home</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-10051\"><a href=\"/media/#our-partners\" aria-current=\"page\" class=\"elementor-item elementor-item-anchor menu-link\" tabindex=\"-1\">Our Partners</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-10052\"><a href=\"/media/#our-services\" aria-current=\"page\" class=\"elementor-item elementor-item-anchor menu-link\" tabindex=\"-1\">Our Services</a></li>\n</ul>\t\t\t</nav>"
+      },
+      {
+       "id": "199f9e0",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "13b06ca",
+       "c": [
+        {
+         "id": "e18e2e3",
+         "kind": "raw",
+         "raw": "<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/\" id=\"learn\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t<span class=\"elementor-button-icon\">\n\t\t\t\t<i aria-hidden=\"true\" class=\"fab fa-telegram-plane\"></i>\t\t\t</span>\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Chat</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>"
+        },
+        {
+         "id": "4b53837",
+         "kind": "button",
+         "extra": {
+          "linkId": "learn"
+         }
+        }
+       ]
+      },
+      {
+       "id": "9421d39",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "21e31c0",
+       "c": [
+        {
+         "id": "4fcda9a",
+         "kind": "heading"
+        },
+        {
+         "id": "396fd8e",
+         "kind": "image",
+         "extra": {
+          "class": "attachment-full size-full wp-image-10461",
+          "width": "960",
+          "height": "224"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a703e97",
+   "c": [
+    {
+     "id": "f8f2087",
+     "kind": "raw",
+     "raw": "<script>\n    document.addEventListener('DOMContentLoaded', function () {\n    const burgerIcon = document.querySelector('.hb-icon');\n    const xIcon = document.createElement('img'); // Utwórz element obrazu dla ikony \"X\"\n    xIcon.src = 'https://keydifference.com/wp-content/uploads/2024/07/x-i.svg';\n    xIcon.classList.add('.x-icon'); \n    xIcon.style.display = 'none';\n    burgerIcon.parentNode.insertBefore(xIcon, burgerIcon.nextSibling); // Wstaw ikonę \"X\" obok ikony hamburgera\n\n    const menuContainer = document.querySelector('.menu-mobile-n');\n    \n    burgerIcon.addEventListener('click', function () {\n        if (menuContainer.classList.contains('open')) {\n            menuContainer.classList.remove('open');\n            setTimeout(() => {\n                menuContainer.style.display = 'none';\n                burgerIcon.style.display = 'block';\n                xIcon.style.display = 'none';\n            }, 1000);\n        } else {\n            menuContainer.style.display = 'block';\n            setTimeout(() => {\n                menuContainer.classList.add('open');\n                burgerIcon.style.display = 'none';\n                xIcon.style.display = 'block';\n            }, 10);\n        }\n    });\n\n    xIcon.addEventListener('click', function () {\n        if (menuContainer.classList.contains('open')) {\n            menuContainer.classList.remove('open');\n            setTimeout(() => {\n                menuContainer.style.display = 'none';\n                burgerIcon.style.display = 'block';\n                xIcon.style.display = 'none';\n            }, 1000);\n        }\n    });\n});\n\n</script>"
+    }
+   ]
+  }
+ ]
+}

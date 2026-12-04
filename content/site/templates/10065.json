@@ -1,0 +1,76 @@
+{
+  "sections": [
+    {
+      "id": "c333ece",
+      "label": "Founded in 2007 by Karnika E. Yashwant , KEY Difference Medi",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "07a506f",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/6698e9264a554aca8051625f4774c54e.webp",
+              "alt": "",
+              "href": "/media"
+            }
+          }
+        },
+        {
+          "id": "21448d0",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Founded in 2007 by Karnika E. Yashwant (KEY), KEY Difference Media has established itself as a leading marketing agency, with a rich history spanning Fortune 100s like CISCO and AJC. The company ventured into the blockchain space in 2013, marking its presence by marketing for bitcoin-powered gaming companies. During the ICO boom in 2017, KEY Difference played a pivotal role in raising over $550m for various projects and has since been instrumental in incubating and marketing top crypto news media, KOLs, exchanges, and crypto product brands.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "bca62ef",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Book a call",
+              "href": "/media/#book-a-call"
+            }
+          }
+        },
+        {
+          "id": "9bfa933",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Office 707, JBC 2 Building, JLT\nCluster V, Dubai, UAE",
+              "tag": "p",
+              "href": "https://maps.app.goo.gl/zuYHA3DPixunGXVS9"
+            }
+          }
+        },
+        {
+          "id": "4432d7b",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "© 2024 KEY Difference, All Rights Reserved",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "8b3c3cb",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Privacy Policy",
+              "tag": "span",
+              "href": "/privacy-policy/"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

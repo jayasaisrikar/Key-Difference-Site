@@ -21,7 +21,9 @@
     "make:editable": "node --experimental-strip-types scripts/make-editable.ts",
     "extract:wire": "node --experimental-strip-types scripts/extract-wire.ts",
     "extract:wire-pages": "node --experimental-strip-types scripts/extract-wire-pages.ts",
-    "diff:wire-pages": "node scripts/diff-wire-pages.mjs"
+    "diff:wire-pages": "node scripts/diff-wire-pages.mjs",
+    "extract:site-pages": "node --experimental-strip-types scripts/extract-site-pages.ts",
+    "diff:site-pages": "node scripts/diff-wire-pages.mjs \"\" \"\" --site"
   },
   "dependencies": {
     "astro": "^5.0.0",

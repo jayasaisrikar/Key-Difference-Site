@@ -1,0 +1,119 @@
+{
+  "sections": [
+    {
+      "id": "a9442ed",
+      "label": "Section 1",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "1d00b00",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/8b56ec5a5608a984fb5249dcdb609d41.svg",
+              "alt": "",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "400bf42",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/045af9770df30d4b43ff6ce65ad74172.webp",
+              "alt": "",
+              "href": "/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "55abfcd",
+      "label": "Section 2",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "fe98f9d",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/8b56ec5a5608a984fb5249dcdb609d41.svg",
+              "alt": "",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "0240e0a",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/69f9c2e05924c19d8280aa0c5eeffa74.svg",
+              "alt": "h-menu",
+              "href": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "b269378",
+      "label": "Applications currently open for:",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "2569f0c",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Applications currently open for:",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "41d124a",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Lisk",
+              "href": "/lisk"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ada0565",
+      "label": "Back to Main",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "0585c5b",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Back to Main",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "5531907",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/194a4f4b1dd4d485f9e4e56d1c8c9b02.webp",
+              "alt": "",
+              "href": "/"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

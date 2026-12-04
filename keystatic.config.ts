@@ -1,5 +1,6 @@
 import { config, collection, singleton, fields } from '@keystatic/core';
 import wirePages from './src/components/wire/pages/index.json';
+import sitePages from './src/components/site/index.json';
 
 // ---- helpers for the component-built Wire pages ------------------------------------------
 const FORMAT = 'Formatting: **bold**, *italic*, ==highlight==, [link text](https://url). Enter = line break.';
@@ -71,21 +72,25 @@ const blockLabel = (p: any) => {
   const t = d === 'heading' ? v.text.value : d === 'button' ? v.label.value : d === 'image' ? v.alt.value || v.src.value.split('/').pop() : d === 'list' ? `${v.items.elements.length} items` : v.html.value.replace(/<[^>]+>/g, ' ');
   return `${d}: ${String(t).replace(/\s+/g, ' ').trim().slice(0, 70)}`;
 };
-const wirePageSingletons = Object.fromEntries((wirePages as { route: string; slug: string; title: string }[]).map(p => [
-  'wire_' + p.slug.replace(/-/g, '_'),
+const sectionsField = fields.array(fields.object({
+  id: fields.text({ label: 'Section ID (do not change)' }),
+  label: line('Name (for this list only)'),
+  hidden: fields.checkbox({ label: 'Hide this section' }),
+  blocks: fields.array(wireBlock, { label: 'Content', itemLabel: blockLabel }),
+}), { label: 'Sections (drag to reorder)', itemLabel: p => (p.fields.hidden.value ? '[hidden] ' : '') + p.fields.label.value });
+const seoField = fields.object({ title: line('Browser title'), description: fields.text({ label: 'Meta description', multiline: true }) }, { label: 'SEO' });
+const pageSingletons = (prefix: string, dir: string, list: { route: string; slug: string; title: string }[]) => Object.fromEntries(list.map(p => [
+  prefix + p.slug.replace(/-/g, '_'),
+  singleton({ label: `${p.title} (${p.route})`, path: `${dir}/${p.slug}`, format: { data: 'json' }, schema: { seo: seoField, sections: sectionsField } }),
+]));
+const wirePageSingletons = pageSingletons('wire_', 'content/wire/pages', wirePages);
+// Main keydifference.com pages and their shared header/footer templates (scripts/extract-site-pages.ts).
+const sitePageSingletons = pageSingletons('site_', 'content/site/pages', sitePages.pages);
+const siteTemplateSingletons = Object.fromEntries(Object.entries(sitePages.templates as Record<string, { type: string; pages: string[] }>).map(([id, t]) => [
+  `site_${t.type}_${id}`,
   singleton({
-    label: `${p.title} (${p.route})`,
-    path: `content/wire/pages/${p.slug}`,
-    format: { data: 'json' },
-    schema: {
-      seo: fields.object({ title: line('Browser title'), description: fields.text({ label: 'Meta description', multiline: true }) }, { label: 'SEO' }),
-      sections: fields.array(fields.object({
-        id: fields.text({ label: 'Section ID (do not change)' }),
-        label: line('Name (for this list only)'),
-        hidden: fields.checkbox({ label: 'Hide this section' }),
-        blocks: fields.array(wireBlock, { label: 'Content', itemLabel: blockLabel }),
-      }), { label: 'Sections (drag to reorder)', itemLabel: p => (p.fields.hidden.value ? '[hidden] ' : '') + p.fields.label.value }),
-    },
+    label: `${t.type === 'header' ? 'Header' : 'Footer'} ${id} (used on ${t.pages.length > 3 ? t.pages.length + ' pages' : t.pages.join(', ')})`,
+    path: `content/site/templates/${id}`, format: { data: 'json' }, schema: { sections: sectionsField },
   }),
 ]));
 
@@ -93,10 +98,12 @@ export default config({
   storage: { kind: 'local' },
   ui: {
     brand: { name: 'KEY Difference' },
-    navigation: { 'Newsroom': ['articles'], 'Wire (components)': ['wireHome', 'wireChrome'], 'Wire pages': Object.keys(wirePageSingletons) as any, 'Imported pages': ['pages', 'releases', 'events'] },
+    navigation: { 'Newsroom': ['articles'], 'Wire (components)': ['wireHome', 'wireChrome'], 'Wire pages': Object.keys(wirePageSingletons) as any, 'Main site pages': Object.keys(sitePageSingletons) as any, 'Main site headers & footers': Object.keys(siteTemplateSingletons) as any, 'Imported pages': ['pages', 'releases', 'events'] },
   },
   singletons: {
     ...wirePageSingletons,
+    ...sitePageSingletons,
+    ...siteTemplateSingletons,
     wireHome: singleton({
       label: 'Wire home page (/wire/)',
       path: 'content/wire/home',

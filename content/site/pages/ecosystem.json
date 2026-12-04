@@ -1,0 +1,862 @@
+{
+  "seo": {
+    "title": "Ecosystem - KEY Difference",
+    "description": "venture funds KOLs Launchpad and Exchange Partners Technology Partners And Others..."
+  },
+  "sections": [
+    {
+      "id": "a15254a",
+      "label": "venture funds",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "f73fc8b",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "venture funds",
+              "tag": "h1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "046d376",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/71706ccf2a56d0dd77dbc9c198ff7da4.png",
+              "alt": "",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6ba5587",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/9930a88d4bdf3dbf03fe6bf12e1b5d9d.png",
+              "alt": "62051e643514d2480eca1d99 Polygon VC",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "a35686f",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/a0cbdbe4efab1e18f5f14d5a9eabe646.png",
+              "alt": "logo basic capital",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "47538bb",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/dcaea805ee820b7562cfa1ad8917146c.png",
+              "alt": "Crt capital",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "4a54208",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/b3a1743ed774da6816917eefc79536e4.png",
+              "alt": "zbs capital",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "46134f8",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/5a80093f469b1cdafbae12dbe192fc97.png",
+              "alt": "61fbf4eb92ec6245f8775a99 Master Ventures Horizontal",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "f818630",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/8e4308f5e911be957fff42aa7a30f3e2.svg",
+              "alt": "design",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "a29082e",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/49c458ef0b1e7ffe2c14d5b321bcf56c.png",
+              "alt": "au21 1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "a0b854b",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/ce6d326e8b95c192cb1520b0074d0a06.svg",
+              "alt": "Frame 8",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "d4fa90a",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/381efb716147d8459f17abb9adac3675.png",
+              "alt": "BDC Logo black",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "728f8e4",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/f4c1d7c2c052018231552b0e10247805.png",
+              "alt": "GDA Capital Color",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "f124b0c",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/983c226909f8278fdc3abec129bf2c9b.png",
+              "alt": "magnus",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "282a54c",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/6da625587de1a2a70744992404967bf7.png",
+              "alt": "lotus",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "2a29d97",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/1d0269244b5c4b87c1f5e0557c37487b.png",
+              "alt": "Logo",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "8d8be20",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/a565cde543eeb12cdbd51b203c9804e0.png",
+              "alt": "Frame",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7e810aa",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/8c3814bb045993bca6ee7d207511e306.png",
+              "alt": "Group 79",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "1ae3e0e",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/c7847b199f698256af09e7ed89de3a88.png",
+              "alt": "tokenova 2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "94329cb",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/670ddee9dda11134d5178131819685e6.png",
+              "alt": "logo 1 1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "2219ae9",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/ef842c4bb7683b1497694e510928c403.png",
+              "alt": "oig",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "2378a3f",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/dbea1d67d080bf29443e2eab2cc7f8dc.png",
+              "alt": "b73375 4541b49027384b62930da1feb099bc54 mv2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "d28f0fa",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/71706ccf2a56d0dd77dbc9c198ff7da4.png",
+              "alt": "",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "a84b44e",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/9930a88d4bdf3dbf03fe6bf12e1b5d9d.png",
+              "alt": "62051e643514d2480eca1d99 Polygon VC",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6b0c789",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/a0cbdbe4efab1e18f5f14d5a9eabe646.png",
+              "alt": "logo basic capital",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "b90cb15",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/dcaea805ee820b7562cfa1ad8917146c.png",
+              "alt": "Crt capital",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "287a985",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/b3a1743ed774da6816917eefc79536e4.png",
+              "alt": "zbs capital",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "01c885c",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/5a80093f469b1cdafbae12dbe192fc97.png",
+              "alt": "61fbf4eb92ec6245f8775a99 Master Ventures Horizontal",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "e946284",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/8e4308f5e911be957fff42aa7a30f3e2.svg",
+              "alt": "design",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "d2ab95a",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/49c458ef0b1e7ffe2c14d5b321bcf56c.png",
+              "alt": "au21 1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "b7864f8",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/ce6d326e8b95c192cb1520b0074d0a06.svg",
+              "alt": "Frame 8",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "23f25fa",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/381efb716147d8459f17abb9adac3675.png",
+              "alt": "BDC Logo black",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "9b98c06",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/f4c1d7c2c052018231552b0e10247805.png",
+              "alt": "GDA Capital Color",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "da44743",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/983c226909f8278fdc3abec129bf2c9b.png",
+              "alt": "magnus",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "c38bef4",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/6da625587de1a2a70744992404967bf7.png",
+              "alt": "lotus",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "76a57f1",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/1d0269244b5c4b87c1f5e0557c37487b.png",
+              "alt": "Logo",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "11d8419",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/a565cde543eeb12cdbd51b203c9804e0.png",
+              "alt": "Frame",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7eb0327",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/8c3814bb045993bca6ee7d207511e306.png",
+              "alt": "Group 79",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "c6b6579",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/c7847b199f698256af09e7ed89de3a88.png",
+              "alt": "tokenova 2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "ce856cd",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/670ddee9dda11134d5178131819685e6.png",
+              "alt": "logo 1 1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "723d2bd",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/ef842c4bb7683b1497694e510928c403.png",
+              "alt": "oig",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "32f2b9c",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/dbea1d67d080bf29443e2eab2cc7f8dc.png",
+              "alt": "b73375 4541b49027384b62930da1feb099bc54 mv2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "c531a2a",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KOLs",
+              "tag": "h1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "d06281a",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/ceadc8227354a9ac7c6c1e8422d3993f.svg",
+              "alt": "Group 81",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "e698625",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/375f94e9b3b86bb6f5ddc21306b70d5f.svg",
+              "alt": "Group 299",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "c038c13",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/e2e78328a4a63956bce41096b502d494.svg",
+              "alt": "Group 80",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "facd9e9",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/d317096b51fafd8f5b41815a56325dc2.svg",
+              "alt": "Group 82",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "4c7f24d",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/1e4fd6e2ec371e739e549fe63330e4fe.svg",
+              "alt": "Group 83",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "154a086",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/4a096e2970de634c84386b57bdfe738f.svg",
+              "alt": "Group 84",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "d2fc972",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/777465ba27511531dabbb2c5cc0b6f73.svg",
+              "alt": "Group 85",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "f0746b8",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Launchpad and Exchange Partners",
+              "tag": "h1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "07ae856",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/a67a23440fcbad24a7e3fa9f7ecf2587.png",
+              "alt": "1 nwGvArmZNGlE0bfKHoUWIQ",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "0137552",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/364ff7e18074c5b96b8ed0543d9afeb4.png",
+              "alt": "MAHAStarterlg",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "f961323",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/c4dd1a8902f2b319fef00ba4d3df80a5.svg",
+              "alt": "Frame 1 1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "b024c80",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/7fd0a2c3e9805cd26ce16334cdd04030.svg",
+              "alt": "Group 350",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "4564e2a",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/daea0f8b408c96dbe0aeca5fc99fd955.png",
+              "alt": "moonstarter",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "b12bcf9",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/2235ca3f2f947320e24d9a73aeb9e5bb.png",
+              "alt": "ignition logo",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7f21793",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/7fd0a2c3e9805cd26ce16334cdd04030.svg",
+              "alt": "Group 350",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7fbfed4",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/c4dd1a8902f2b319fef00ba4d3df80a5.svg",
+              "alt": "Frame 1 1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "78d0f96",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/92ad6718c207f5cd9c5cee995de58637.png",
+              "alt": "logo default",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "5421a43",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/322c795921a393ea3495f7bd5bacfe40.svg",
+              "alt": "Frame 2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "54939de",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/35a11d5c1d954ae4d3305e8a39324fac.png",
+              "alt": "footerLogo",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "ebccd58",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/e19ff123fd3a9626fd27fbf483a3c071.png",
+              "alt": "poolz 500",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "737f3fb",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/a0553aa1895ef0912cc804df21403c50.svg",
+              "alt": "Frame 3",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "d9c0c11",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/520def2d5161bd56831fd7cd090fce12.png",
+              "alt": "Uplift Logo White 02",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "cf6bdbe",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/dcd356cd57ef7e1def9d1e2cd0161cc3.png",
+              "alt": "logo 1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "08273cc",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/215539da1fd5e7b6001f061dd009218e.png",
+              "alt": "KUCOIN",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "8593667",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/cad874dec8af5683a09992a8cfd0a6fa.svg",
+              "alt": "Frame 4",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "db9d960",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/dc00ac2502d876451bf5e9d69434e53a.png",
+              "alt": "Group 88",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "5cfb466",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/ad17fc902a57ad1940a1e629cd0b83ad.svg",
+              "alt": "Frame 5",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "316b792",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/c7f54b17286f385c6d6984fe0d8e6573.svg",
+              "alt": "Frame 6",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "cce8d57",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/564d2f980c6e78a1d76b27e5985ff0a6.png",
+              "alt": "Huobi logo",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "29ace42",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Technology Partners",
+              "tag": "h1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "fcd42bc",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/aad094dffcf8688ad583451efb44d817.png",
+              "alt": "near protocol logo freelogovectors",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "d5f96dc",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/ee7ce96abbe9eb048aeaa817c7c8ca22.png",
+              "alt": "Polygon logo",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "d5ce81b",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/e2149b1bb4d6dd1bc1bd012b1e11908f.svg",
+              "alt": "Vector 4",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "86f8732",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/aacaff972d2d38be392f4f6c833e55f3.svg",
+              "alt": "Frame 7",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "821cadf",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "And Others...",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

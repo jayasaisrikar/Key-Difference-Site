@@ -1,0 +1,139 @@
+{
+  "sections": [
+    {
+      "id": "c83c2db",
+      "label": "Section 1",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "fb37cb6",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/8b56ec5a5608a984fb5249dcdb609d41.svg",
+              "alt": "",
+              "href": "/labs"
+            }
+          }
+        },
+        {
+          "id": "d32d05f",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/ccb959df87128d60c4cf19b019b074be.svg",
+              "alt": "",
+              "href": "https://lisk.com/"
+            }
+          }
+        },
+        {
+          "id": "0351b36",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/045af9770df30d4b43ff6ce65ad74172.webp",
+              "alt": "",
+              "href": "/"
+            }
+          }
+        },
+        {
+          "id": "5d10dc2",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Join now",
+              "href": "/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "1750e17",
+      "label": "Section 2",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "c2e1265",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/8b56ec5a5608a984fb5249dcdb609d41.svg",
+              "alt": "",
+              "href": "/labs"
+            }
+          }
+        },
+        {
+          "id": "7c461d3",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/ccb959df87128d60c4cf19b019b074be.svg",
+              "alt": "",
+              "href": "https://lisk.com/"
+            }
+          }
+        },
+        {
+          "id": "2c48e30",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/69f9c2e05924c19d8280aa0c5eeffa74.svg",
+              "alt": "h-menu",
+              "href": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ecaa419",
+      "label": "Back to Main",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "6bd071b",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Join now",
+              "href": "/"
+            }
+          }
+        },
+        {
+          "id": "d606b1b",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Back to Main",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "9d0cca2",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/194a4f4b1dd4d485f9e4e56d1c8c9b02.webp",
+              "alt": "",
+              "href": "/labs/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "93465da",
+      "label": "Section 4",
+      "hidden": false,
+      "blocks": []
+    }
+  ]
+}

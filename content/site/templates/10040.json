@@ -1,0 +1,117 @@
+{
+  "sections": [
+    {
+      "id": "e42b66a",
+      "label": "Section 1",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "b669ea0",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/6698e9264a554aca8051625f4774c54e.webp",
+              "alt": "",
+              "href": "/media/"
+            }
+          }
+        },
+        {
+          "id": "22cc415",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/045af9770df30d4b43ff6ce65ad74172.webp",
+              "alt": "",
+              "href": "/"
+            }
+          }
+        },
+        {
+          "id": "8b2cbf7",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Book a call",
+              "href": "/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "c33516f",
+      "label": "Section 2",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "e3b2e90",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/6698e9264a554aca8051625f4774c54e.webp",
+              "alt": "",
+              "href": "/media/"
+            }
+          }
+        },
+        {
+          "id": "583adb2",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/69f9c2e05924c19d8280aa0c5eeffa74.svg",
+              "alt": "h-menu",
+              "href": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "80f0354",
+      "label": "Back to Main",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "4b53837",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Book a call",
+              "href": "/"
+            }
+          }
+        },
+        {
+          "id": "4fcda9a",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Back to Main",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "396fd8e",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/194a4f4b1dd4d485f9e4e56d1c8c9b02.webp",
+              "alt": "",
+              "href": "/"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "a703e97",
+      "label": "Section 4",
+      "hidden": false,
+      "blocks": []
+    }
+  ]
+}

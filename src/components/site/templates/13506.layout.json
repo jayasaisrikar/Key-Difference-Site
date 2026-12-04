@@ -1,0 +1,77 @@
+{
+ "type": "header",
+ "id": "13506",
+ "sections": [
+  {
+   "id": "4aae2cd",
+   "c": [
+    {
+     "id": "1f96850",
+     "c": [
+      {
+       "id": "e242596",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-large size-large wp-image-10535",
+        "width": "1",
+        "height": "1"
+       }
+      },
+      {
+       "id": "e9288a2",
+       "kind": "list",
+       "extra": {
+        "ul": "elementor-icon-list-items elementor-inline-items",
+        "li": "elementor-icon-list-item elementor-inline-item",
+        "icon": ""
+       }
+      },
+      {
+       "id": "9325473",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-icon-wrapper\">\n\t\t\t<div class=\"elementor-icon\">\n\t\t\t<i aria-hidden=\"true\" class=\"fas fa-bars\"></i>\t\t\t</div>\n\t\t</div>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fd793b5",
+   "c": [
+    {
+     "id": "5d3aac7",
+     "c": [
+      {
+       "id": "afdccc1",
+       "kind": "image",
+       "extra": {
+        "class": "attachment-large size-large wp-image-10535",
+        "width": "1",
+        "height": "1"
+       }
+      },
+      {
+       "id": "d2c8a44",
+       "kind": "list",
+       "extra": {
+        "ul": "elementor-icon-list-items elementor-inline-items",
+        "li": "elementor-icon-list-item elementor-inline-item",
+        "icon": ""
+       }
+      },
+      {
+       "id": "4dae8c6",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-icon-wrapper\">\n\t\t\t<div class=\"elementor-icon\">\n\t\t\t<i aria-hidden=\"true\" class=\"fas fa-bars\"></i>\t\t\t</div>\n\t\t</div>"
+      },
+      {
+       "id": "494f31a",
+       "kind": "raw",
+       "raw": "<div class=\"hamburger-menu-mob\" id=\"hamburger-menu-mob\">\n        <div class=\"bar1\"></div>\n        <div class=\"bar2\"></div>\n        <div class=\"bar3\"></div>\n    </div>\n    \n    <div class=\"sidebar\" id=\"sidebar\">\n\n        <video autoplay=\"\" muted=\"\" playsinline=\"\" loop=\"\" id=\"background-video\">\n            <source src=\"/_kd-assets/d6fee945970718472de3d0cd75e6e09b.mp4\" type=\"video/mp4\">\n         </video>\n\n        \n        <nav class=\"sidebar-nav\">\n            <ul class=\"mob_nav-menu\">\n               \n                 <li class=\"mob_nav-li\"><a href=\"/labs/\">Labs</a></li>\n                 <li class=\"mob_nav-li\"><a href=\"/media/\">Media</a></li>\n                 <li class=\"mob_nav-li\"><a href=\"#\">Capital</a></li>\n                 <li class=\"mob_nav-li\"><a href=\"/wire/\">NewsWire</a></li>\n            </ul>\n        </nav>\n    </div>\n<script defer=\"\">\n  document.addEventListener(\"DOMContentLoaded\", () => {\n    const hamburgerMenu = document.getElementById('hamburger-menu');\n    const hamburgerMenuMob = document.getElementById('hamburger-menu-mob');\n    const embCode = document.getElementById('emb-code');\n    const sidebar = document.getElementById('sidebar');\n    const closeBtn = document.getElementById('close-btn');\n    const links = document.querySelectorAll('.mob_nav-menu li');\n\n    hamburgerMenuMob.addEventListener('click', () => {\n        hamburgerMenuMob.classList.toggle('change');\n        if (sidebar.style.width === '100vw') {\n            sidebar.style.width = '0';\n            sidebar.style.opacity = '0';\n            document.body.style.overflow = 'visible';\n        } else {\n            sidebar.style.width = '100vw';\n            sidebar.style.opacity = '1';\n            document.body.style.overflow = 'hidden';\n        }\n    });\n    \n    \n    \nlinks.forEach(el => {\n    el.addEventListener('click', (event) => {\n        sidebar.style.width = '0';\n        sidebar.style.opacity = '0';\n        document.body.style.overflow = 'visible';\n        hamburgerMenuMob.classList.remove('change');\n        setTimeout(() => {\n            switch (event.target.textContent.trim()) {\n                case 'Marketing':\n                    document.getElementById('card2').click();\n                    break;\n                case 'Investment':\n                    document.getElementById('card3').click();\n                    break;\n            }\n        }, 600);\n    });\n});\n\n});\n    </script>"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

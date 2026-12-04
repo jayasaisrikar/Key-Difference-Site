@@ -1,0 +1,493 @@
+{
+  "seo": {
+    "title": "Home - KEY Difference",
+    "description": "Craft the Future, Disrupt the Present — Play on a Global Stage"
+  },
+  "sections": [
+    {
+      "id": "16ae16cc",
+      "label": "We take ambitious companies from idea to market — with strat",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "610c6ed",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/893cc3607116f4987014a846d2d37082.svg",
+              "alt": "Medium p",
+              "href": "/"
+            }
+          }
+        },
+        {
+          "id": "2b710523",
+          "content": {
+            "discriminant": "list",
+            "value": {
+              "items": [
+                {
+                  "text": "Labs",
+                  "href": "/labs/"
+                },
+                {
+                  "text": "Media",
+                  "href": "/media/"
+                },
+                {
+                  "text": "Capital",
+                  "href": "#"
+                },
+                {
+                  "text": "NewsWire",
+                  "href": "/wire/"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "509c6264",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/893cc3607116f4987014a846d2d37082.svg",
+              "alt": "Medium p",
+              "href": "/"
+            }
+          }
+        },
+        {
+          "id": "180b34ea",
+          "content": {
+            "discriminant": "list",
+            "value": {
+              "items": [
+                {
+                  "text": "Labs",
+                  "href": "/labs/"
+                },
+                {
+                  "text": "Mediia",
+                  "href": "/media/"
+                },
+                {
+                  "text": "Capital",
+                  "href": "#"
+                },
+                {
+                  "text": "NewsWire",
+                  "href": "/wire/"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "53371931",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<h1 class=\"elementor-heading-title elementor-size-default\"><strong style=\"color: #7456d9\">Build.</strong> <br>Launch. <br>Scale.</h1>"
+            }
+          }
+        },
+        {
+          "id": "6956b06",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "We take ambitious\ncompanies from idea\nto market —\nwith strategy, media\nand capital.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "3401a699",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Work with us",
+              "href": "/cdn-cgi/l/email-protection#4b202e320b202e322f222d2d2e392e25282e6528242674383e29212e283f760e333b392e38382224256e797b242d6e797b22253f2e392e383f"
+            }
+          }
+        },
+        {
+          "id": "79f8e1d1",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Get featured",
+              "href": "/wire/"
+            }
+          }
+        },
+        {
+          "id": "20c056d5",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<h1 class=\"elementor-heading-title elementor-size-default\"><strong style=\"color: #7456d9\">Build.</strong> <br>Launch. <br>Scale.</h1>"
+            }
+          }
+        },
+        {
+          "id": "6756d517",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "We take ambitious\ncompanies from idea\nto market —\nwith strategy, media\nand capital.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6d615dec",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Work with us",
+              "href": "/cdn-cgi/l/email-protection#e289879ba289879b868b84848790878c8187cc818d8fdd91978088878196dfa79a92908791918b8d8cc7d0d28d84c7d0d28b8c968790879196"
+            }
+          }
+        },
+        {
+          "id": "24ead832",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Get featured",
+              "href": "/wire/"
+            }
+          }
+        },
+        {
+          "id": "49e31cbb",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Labs",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "71285805",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Go-to-market strategy, from positioning to launch.",
+              "tag": "span",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "664a9909",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Media & Wire",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "382cbf02",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Press releases, top-tier coverage, and getting your brand cited by AI search tools.",
+              "tag": "span",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "5275f690",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Capital",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6452501f",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "We invest in early-stage founders building what comes next.",
+              "tag": "span",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "52650a8d",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Everything you  need, unified perfectly into one solution",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "21a3f25b",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/2db4dd33014b6e983081de4270a6e3a2.png",
+              "alt": "element1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7a4b251e",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Everything you  need, unified perfectly into one solution",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "7ad71208",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/2db4dd33014b6e983081de4270a6e3a2.png",
+              "alt": "element1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "39f48b41",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Strategy, media and capital under one roof, so you spend less time coordinating vendors and more time building.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "602a0c78",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Raised by companies we've backed",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "1ee143e7",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<p class=\"elementor-heading-title elementor-size-default\"><span class=\"tag\">$550</span><span class=\"sub\">m</span></p>"
+            }
+          }
+        },
+        {
+          "id": "5ec7b392",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Companies launched",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "4a57ea75",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<p class=\"elementor-heading-title elementor-size-default\"><span class=\"tag\">114</span><span class=\"sub plus\">+</span></p>"
+            }
+          }
+        },
+        {
+          "id": "4925eb72",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Years in emerging tech",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "798f04ad",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Years in emerging tech",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6d2d94ed",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<p class=\"elementor-heading-title elementor-size-default\"><span class=\"tag\">13</span><span class=\"sub plus\">+</span></p>"
+            }
+          }
+        },
+        {
+          "id": "7c7ddb7a",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Who we are",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "57cd602e",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/4f3885513baf03bb1360caf6e474d20b.png",
+              "alt": "3@3x 1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "1367660a",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Operators, not observers",
+              "tag": "h3",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "40eb55b5",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Across every cycle, in every frontier",
+              "tag": "h4",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "6f3fb9a6",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "20 years in marketing, 13 in emerging tech. We have launched, funded and grown companies across every cycle.\n\nNow we bring that playbook to the frontier sectors: AI, robotics, space, quantum, longevity, fintech and digital assets.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "351323e5",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "We work as an extension of your team, not a vendor.\n\nOne partner for go-to-market strategy, media and investment, so your launch, your story and your capital all pull in the same direction.",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "41dab38a",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Contact",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "17554b1f",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Contact",
+              "tag": "h2",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "3d23a322",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "30 N Gould St\nSheridan, WY 82801, USA",
+              "tag": "h2",
+              "href": "https://maps.google.com/?q=30+N+Gould+St,+Sheridan,+WY+82801"
+            }
+          }
+        },
+        {
+          "id": "8d1b01f",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "© 2026 KEY Difference, All Rights Reserved",
+              "tag": "span",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "027dbf7",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Privacy Policy",
+              "tag": "span",
+              "href": "/privacy-policy/"
+            }
+          }
+        },
+        {
+          "id": "37d51baf",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "30 N Gould St\nSheridan, WY 82801, USA",
+              "tag": "h2",
+              "href": "https://maps.google.com/?q=30+N+Gould+St,+Sheridan,+WY+82801"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

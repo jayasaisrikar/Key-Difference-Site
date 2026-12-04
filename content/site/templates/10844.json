@@ -1,0 +1,76 @@
+{
+  "sections": [
+    {
+      "id": "0383055",
+      "label": "Subscribe to Newsletter",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "13b7645",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/8b56ec5a5608a984fb5249dcdb609d41.svg",
+              "alt": "",
+              "href": "/labs"
+            }
+          }
+        },
+        {
+          "id": "432fd64",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/ccb959df87128d60c4cf19b019b074be.svg",
+              "alt": "",
+              "href": "https://lisk.com/"
+            }
+          }
+        },
+        {
+          "id": "f9a1737",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Subscribe to Newsletter",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "e3ba93d",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Subscribe",
+              "href": "https://keydifference.beehiiv.com/subscribe"
+            }
+          }
+        },
+        {
+          "id": "dd7c498",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "© 2024 KEY Difference, All Rights Reserved",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "e129851",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Privacy Policy",
+              "tag": "span",
+              "href": "/privacy-policy/"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

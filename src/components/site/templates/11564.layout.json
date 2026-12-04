@@ -1,0 +1,178 @@
+{
+ "type": "header",
+ "id": "11564",
+ "sections": [
+  {
+   "id": "a9442ed",
+   "c": [
+    {
+     "id": "71508ff",
+     "c": [
+      {
+       "id": "fcee520",
+       "c": [
+        {
+         "id": "194756e",
+         "c": [
+          {
+           "id": "1d00b00",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-10784"
+           }
+          }
+         ]
+        },
+        {
+         "id": "4ad09c9",
+         "c": [
+          {
+           "id": "400bf42",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-10458",
+            "width": "472",
+            "height": "144"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "87a54b7",
+       "c": [
+        {
+         "id": "4eb364c",
+         "kind": "raw",
+         "raw": "<nav aria-label=\"Menu\" class=\"elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-none\">\n\t\t\t\t<ul id=\"menu-1-4eb364c\" class=\"elementor-nav-menu\"><li class=\"menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-11547 current_page_item menu-item-13436\"><a href=\"/labs/\" aria-current=\"page\" class=\"elementor-item elementor-item-active menu-link\">Labs</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-13437\"><a href=\"/media/\" class=\"elementor-item menu-link\">Media</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-11574\"><a href=\"/wire/\" class=\"elementor-item menu-link\">NewsWire</a></li>\n</ul>\t\t\t</nav>\n\t\t\t\t\t<div class=\"elementor-menu-toggle\" role=\"button\" tabindex=\"0\" aria-label=\"Menu Toggle\" aria-expanded=\"false\">\n\t\t\t<i aria-hidden=\"true\" role=\"presentation\" class=\"elementor-menu-toggle__icon--open eicon-menu-bar\"></i><i aria-hidden=\"true\" role=\"presentation\" class=\"elementor-menu-toggle__icon--close eicon-close\"></i>\t\t</div>\n\t\t\t\t\t<nav class=\"elementor-nav-menu--dropdown elementor-nav-menu__container\" aria-hidden=\"true\">\n\t\t\t\t<ul id=\"menu-2-4eb364c\" class=\"elementor-nav-menu\"><li class=\"menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-11547 current_page_item menu-item-13436\"><a href=\"/labs/\" aria-current=\"page\" class=\"elementor-item elementor-item-active menu-link\" tabindex=\"-1\">Labs</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-13437\"><a href=\"/media/\" class=\"elementor-item menu-link\" tabindex=\"-1\">Media</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-11574\"><a href=\"/wire/\" class=\"elementor-item menu-link\" tabindex=\"-1\">NewsWire</a></li>\n</ul>\t\t\t</nav>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "55abfcd",
+   "c": [
+    {
+     "id": "99f5ebc",
+     "c": [
+      {
+       "id": "8d8e168",
+       "c": [
+        {
+         "id": "fe98f9d",
+         "kind": "image",
+         "extra": {
+          "class": "attachment-full size-full wp-image-10784"
+         }
+        }
+       ],
+       "extra": {
+        "href": "/labs-new/"
+       }
+      },
+      {
+       "id": "1174555",
+       "c": [
+        {
+         "id": "0240e0a",
+         "kind": "image",
+         "extra": {
+          "class": "attachment-full size-full"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b269378",
+   "c": [
+    {
+     "id": "16f4e01",
+     "c": [
+      {
+       "id": "141be1d",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-icon-wrapper\">\n\t\t\t<div class=\"elementor-icon\">\n\t\t\t<i aria-hidden=\"true\" class=\"fas fa-circle\"></i>\t\t\t</div>\n\t\t</div>"
+      }
+     ]
+    },
+    {
+     "id": "cc7eea6",
+     "c": [
+      {
+       "id": "2569f0c",
+       "kind": "heading"
+      }
+     ]
+    },
+    {
+     "id": "ca69466",
+     "c": [
+      {
+       "id": "41d124a",
+       "kind": "button",
+       "extra": {
+        "linkId": "learn"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ada0565",
+   "c": [
+    {
+     "id": "5fea561",
+     "c": [
+      {
+       "id": "09d49ff",
+       "kind": "raw",
+       "raw": "<nav aria-label=\"Menu\" class=\"elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-vertical e--pointer-none\">\n\t\t\t\t<ul id=\"menu-1-09d49ff\" class=\"elementor-nav-menu sm-vertical\"><li class=\"menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-11547 current_page_item menu-item-13436\"><a href=\"/labs/\" aria-current=\"page\" class=\"elementor-item elementor-item-active menu-link\">Labs</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-13437\"><a href=\"/media/\" class=\"elementor-item menu-link\">Media</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-11574\"><a href=\"/wire/\" class=\"elementor-item menu-link\">NewsWire</a></li>\n</ul>\t\t\t</nav>\n\t\t\t\t\t\t<nav class=\"elementor-nav-menu--dropdown elementor-nav-menu__container\" aria-hidden=\"true\">\n\t\t\t\t<ul id=\"menu-2-09d49ff\" class=\"elementor-nav-menu sm-vertical\"><li class=\"menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-11547 current_page_item menu-item-13436\"><a href=\"/labs/\" aria-current=\"page\" class=\"elementor-item elementor-item-active menu-link\" tabindex=\"-1\">Labs</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-13437\"><a href=\"/media/\" class=\"elementor-item menu-link\" tabindex=\"-1\">Media</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-11574\"><a href=\"/wire/\" class=\"elementor-item menu-link\" tabindex=\"-1\">NewsWire</a></li>\n</ul>\t\t\t</nav>"
+      },
+      {
+       "id": "b7b6c10",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "6ff59cd",
+       "c": [
+        {
+         "id": "0585c5b",
+         "kind": "heading"
+        },
+        {
+         "id": "5531907",
+         "kind": "image",
+         "extra": {
+          "class": "attachment-full size-full wp-image-10461",
+          "width": "960",
+          "height": "224"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "661b19a",
+     "c": [
+      {
+       "id": "345e8f6",
+       "kind": "raw",
+       "raw": "<script>\n    document.addEventListener('DOMContentLoaded', function () {\n    const burgerIcon = document.querySelector('.hb-icon');\n    const xIcon = document.createElement('img'); // Utwórz element obrazu dla ikony \"X\"\n    xIcon.src = 'https://keydifference.com/wp-content/uploads/2024/07/x-i.svg';\n    xIcon.classList.add('.x-icon'); \n    xIcon.style.display = 'none';\n    burgerIcon.parentNode.insertBefore(xIcon, burgerIcon.nextSibling); // Wstaw ikonę \"X\" obok ikony hamburgera\n\n    const menuContainer = document.querySelector('.menu-mobile-n');\n    \n    burgerIcon.addEventListener('click', function () {\n        if (menuContainer.classList.contains('open')) {\n            menuContainer.classList.remove('open');\n            setTimeout(() => {\n                menuContainer.style.display = 'none';\n                burgerIcon.style.display = 'block';\n                xIcon.style.display = 'none';\n            }, 1000);\n        } else {\n            menuContainer.style.display = 'block';\n            setTimeout(() => {\n                menuContainer.classList.add('open');\n                burgerIcon.style.display = 'none';\n                xIcon.style.display = 'block';\n            }, 10);\n        }\n    });\n\n    xIcon.addEventListener('click', function () {\n        if (menuContainer.classList.contains('open')) {\n            menuContainer.classList.remove('open');\n            setTimeout(() => {\n                menuContainer.style.display = 'none';\n                burgerIcon.style.display = 'block';\n                xIcon.style.display = 'none';\n            }, 1000);\n        }\n    });\n});\n\n</script>"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

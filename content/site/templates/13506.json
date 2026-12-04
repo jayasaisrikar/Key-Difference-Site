@@ -1,0 +1,84 @@
+{
+  "sections": [
+    {
+      "id": "4aae2cd",
+      "label": "Section 1",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "e242596",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/893cc3607116f4987014a846d2d37082.svg",
+              "alt": "",
+              "href": "/"
+            }
+          }
+        },
+        {
+          "id": "e9288a2",
+          "content": {
+            "discriminant": "list",
+            "value": {
+              "items": [
+                {
+                  "text": "Labs",
+                  "href": "/labs/"
+                },
+                {
+                  "text": "Media",
+                  "href": "/media/"
+                },
+                {
+                  "text": "NewsWire",
+                  "href": "/wire/"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fd793b5",
+      "label": "Section 2",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "afdccc1",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/893cc3607116f4987014a846d2d37082.svg",
+              "alt": "",
+              "href": "/"
+            }
+          }
+        },
+        {
+          "id": "d2c8a44",
+          "content": {
+            "discriminant": "list",
+            "value": {
+              "items": [
+                {
+                  "text": "Labs",
+                  "href": "/labs/"
+                },
+                {
+                  "text": "Mediia",
+                  "href": "/media/"
+                },
+                {
+                  "text": "NewsWire",
+                  "href": "/wire/"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

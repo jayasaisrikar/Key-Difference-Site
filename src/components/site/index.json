@@ -1,0 +1,147 @@
+{
+ "pages": [
+  {
+   "route": "/",
+   "slug": "home",
+   "title": "Home"
+  },
+  {
+   "route": "/labs/",
+   "slug": "labs",
+   "title": "Labs"
+  },
+  {
+   "route": "/media/",
+   "slug": "media",
+   "title": "Media"
+  },
+  {
+   "route": "/lisk/",
+   "slug": "lisk",
+   "title": "Lisk"
+  },
+  {
+   "route": "/ecosystem/",
+   "slug": "ecosystem",
+   "title": "Ecosystem"
+  },
+  {
+   "route": "/contact-us/",
+   "slug": "contact-us",
+   "title": "Contact Us"
+  },
+  {
+   "route": "/apply-now/",
+   "slug": "apply-now",
+   "title": "Apply Now At KEY Difference Media"
+  },
+  {
+   "route": "/apply-for-acceleration/",
+   "slug": "apply-for-acceleration",
+   "title": "Apply for Acceleration"
+  },
+  {
+   "route": "/apply-for-investment/",
+   "slug": "apply-for-investment",
+   "title": "Apply for Investment"
+  },
+  {
+   "route": "/inquire-for-marketing/",
+   "slug": "inquire-for-marketing",
+   "title": "Inquire For Marketing"
+  },
+  {
+   "route": "/jobs/",
+   "slug": "jobs",
+   "title": "Open Positions"
+  },
+  {
+   "route": "/join-the-team/",
+   "slug": "join-the-team",
+   "title": "Join the team"
+  },
+  {
+   "route": "/blog/",
+   "slug": "blog",
+   "title": "Blog"
+  },
+  {
+   "route": "/privacy-policy/",
+   "slug": "privacy-policy",
+   "title": "Privacy Policy"
+  },
+  {
+   "route": "/start/",
+   "slug": "start",
+   "title": "Start"
+  }
+ ],
+ "templates": {
+  "10040": {
+   "type": "header",
+   "pages": [
+    "/media/"
+   ]
+  },
+  "10065": {
+   "type": "footer",
+   "pages": [
+    "/media/"
+   ]
+  },
+  "10782": {
+   "type": "header",
+   "pages": [
+    "/lisk/"
+   ]
+  },
+  "10844": {
+   "type": "footer",
+   "pages": [
+    "/lisk/"
+   ]
+  },
+  "11564": {
+   "type": "header",
+   "pages": [
+    "/labs/"
+   ]
+  },
+  "12126": {
+   "type": "footer",
+   "pages": [
+    "/labs/"
+   ]
+  },
+  "13506": {
+   "type": "header",
+   "pages": [
+    "/ecosystem/",
+    "/contact-us/",
+    "/apply-now/",
+    "/apply-for-acceleration/",
+    "/apply-for-investment/",
+    "/inquire-for-marketing/",
+    "/jobs/",
+    "/join-the-team/",
+    "/blog/",
+    "/privacy-policy/"
+   ]
+  },
+  "13545": {
+   "type": "footer",
+   "pages": [
+    "/ecosystem/",
+    "/contact-us/",
+    "/apply-now/",
+    "/apply-for-acceleration/",
+    "/apply-for-investment/",
+    "/inquire-for-marketing/",
+    "/jobs/",
+    "/join-the-team/",
+    "/blog/",
+    "/privacy-policy/"
+   ]
+  }
+ }
+}

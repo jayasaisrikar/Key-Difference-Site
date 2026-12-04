@@ -1,0 +1,167 @@
+{
+ "type": "header",
+ "id": "10782",
+ "sections": [
+  {
+   "id": "c83c2db",
+   "c": [
+    {
+     "id": "2fc4b62",
+     "c": [
+      {
+       "id": "b9790df",
+       "c": [
+        {
+         "id": "d5383fa",
+         "c": [
+          {
+           "id": "fb37cb6",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-10784"
+           }
+          },
+          {
+           "id": "d32d05f",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-10789"
+           }
+          }
+         ]
+        },
+        {
+         "id": "30c3735",
+         "c": [
+          {
+           "id": "0351b36",
+           "kind": "image",
+           "extra": {
+            "class": "attachment-full size-full wp-image-10458",
+            "width": "472",
+            "height": "144"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "14e41fd",
+       "c": [
+        {
+         "id": "ddde08b",
+         "c": [
+          {
+           "id": "5d10dc2",
+           "kind": "button",
+           "extra": {
+            "linkId": "learn"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1750e17",
+   "c": [
+    {
+     "id": "8cb9dcd",
+     "c": [
+      {
+       "id": "2740bbc",
+       "c": [
+        {
+         "id": "c2e1265",
+         "kind": "image",
+         "extra": {
+          "class": "attachment-full size-full wp-image-10784"
+         }
+        },
+        {
+         "id": "7c461d3",
+         "kind": "image",
+         "extra": {
+          "class": "attachment-full size-full wp-image-10789"
+         }
+        }
+       ]
+      },
+      {
+       "id": "abf0a44",
+       "c": [
+        {
+         "id": "2c48e30",
+         "kind": "image",
+         "extra": {
+          "class": "attachment-full size-full"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecaa419",
+   "c": [
+    {
+     "id": "a180a48",
+     "c": [
+      {
+       "id": "e6f9734",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "6bd071b",
+       "kind": "button",
+       "extra": {
+        "linkId": "learn"
+       }
+      },
+      {
+       "id": "5429634",
+       "kind": "raw",
+       "raw": "<div class=\"elementor-spacer\">\n\t\t\t<div class=\"elementor-spacer-inner\"></div>\n\t\t</div>"
+      },
+      {
+       "id": "594c443",
+       "c": [
+        {
+         "id": "d606b1b",
+         "kind": "heading"
+        },
+        {
+         "id": "9d0cca2",
+         "kind": "image",
+         "extra": {
+          "class": "attachment-full size-full wp-image-10461",
+          "width": "960",
+          "height": "224"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "93465da",
+   "c": [
+    {
+     "id": "d4be533",
+     "kind": "raw",
+     "raw": "<script>\n    document.addEventListener('DOMContentLoaded', function () {\n    const burgerIcon = document.querySelector('.hb-icon');\n    const xIcon = document.createElement('img'); // Utwórz element obrazu dla ikony \"X\"\n    xIcon.src = 'https://keydifference.com/wp-content/uploads/2024/07/x-i.svg';\n    xIcon.classList.add('.x-icon'); \n    xIcon.style.display = 'none';\n    burgerIcon.parentNode.insertBefore(xIcon, burgerIcon.nextSibling); // Wstaw ikonę \"X\" obok ikony hamburgera\n\n    const menuContainer = document.querySelector('.menu-mobile-n');\n    \n    burgerIcon.addEventListener('click', function () {\n        if (menuContainer.classList.contains('open')) {\n            menuContainer.classList.remove('open');\n            setTimeout(() => {\n                menuContainer.style.display = 'none';\n                burgerIcon.style.display = 'block';\n                xIcon.style.display = 'none';\n            }, 1000);\n        } else {\n            menuContainer.style.display = 'block';\n            setTimeout(() => {\n                menuContainer.classList.add('open');\n                burgerIcon.style.display = 'none';\n                xIcon.style.display = 'block';\n            }, 10);\n        }\n    });\n\n    xIcon.addEventListener('click', function () {\n        if (menuContainer.classList.contains('open')) {\n            menuContainer.classList.remove('open');\n            setTimeout(() => {\n                menuContainer.style.display = 'none';\n                burgerIcon.style.display = 'block';\n                xIcon.style.display = 'none';\n            }, 1000);\n        }\n    });\n});\n\n</script>"
+    }
+   ]
+  }
+ ]
+}

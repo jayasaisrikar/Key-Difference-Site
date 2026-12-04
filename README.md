@@ -63,6 +63,16 @@ Every other Wire page (pricing and the three coverage reports, other distributio
 
 How it works: `npm run extract:wire-pages` reads each page's snapshot and writes its structure to `src/components/wire/pages/<slug>.layout.json`, its own CSS/scripts to `src/layouts/wire/pages/`, and its content to `content/wire/pages/<slug>.json` (only overwritten with `--force`). `src/pages/wire/[...slug].astro` renders the page with `WireNode.astro`, which rebuilds each Elementor element with the shared primitives. `npm run diff:wire-pages` (needs the dev server on port 4399) pixel-compares every page with its original snapshot; all pages are within 0.04%.
 
+## 3a-3. Component-built main pages (keydifference.com)
+
+The main pages are built from components too: `/`, `/labs/`, `/media/`, `/lisk/`, `/ecosystem/`, `/contact-us/`, `/apply-now/`, `/apply-for-acceleration/`, `/apply-for-investment/`, `/inquire-for-marketing/`, `/jobs/`, `/join-the-team/`, `/blog/`, `/privacy-policy/`, `/start/`. Edit them in Keystatic under **Main site pages**, and their shared headers and footers under **Main site headers & footers** (one entry per header/footer template, so a change applies to every page that uses it).
+
+- `npm run extract:site-pages` (script: `scripts/extract-site-pages.ts`) splits each page into its header template, page body and footer template, using the same converter as the Wire pages (`scripts/lib/elementor.ts`). The rest of the original `<body>` is kept as a frame, so wrappers, popups and scripts stay identical.
+- `src/pages/[...path].astro` renders these pages from components and serves every other route (blog posts, products, press releases, old pages) from its snapshot as before.
+- `npm run diff:site-pages` pixel-compares them with their snapshots (dev server on port 4399). 13 of 15 are identical; Labs and Lisk differ only by scroll-animated carousels.
+
+Not converted: blog posts and product pages (WordPress post/product templates) and the old draft pages `/home3/`–`/home5/`, `/test/`, `/community/`. The contact/apply forms are QuillForms (a WordPress plugin) and do not work outside WordPress; they need a replacement form.
+
 ## 3b. Writing newsroom articles
 
 Keystatic → **Newsroom → Newsroom articles**: headline, URL slug, date, location, byline, featured image, SEO description, a draft switch and the article body (headings, bold, links, lists, images). Saved to `content/articles/<slug>.mdoc`.

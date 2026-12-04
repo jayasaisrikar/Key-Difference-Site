@@ -1,0 +1,116 @@
+{
+ "type": "footer",
+ "id": "13545",
+ "sections": [
+  {
+   "id": "b5b0a0f",
+   "c": [
+    {
+     "id": "da3815f",
+     "c": [
+      {
+       "id": "cc912f0",
+       "c": [
+        {
+         "id": "0333a89",
+         "c": [
+          {
+           "id": "f7a9a40",
+           "c": [
+            {
+             "id": "b249eec",
+             "kind": "image",
+             "extra": {
+              "class": "elementor-animation-grow attachment-large size-large wp-image-13841",
+              "width": "168",
+              "height": "169"
+             }
+            },
+            {
+             "id": "dd47a93",
+             "kind": "image",
+             "extra": {
+              "class": "elementor-animation-grow attachment-large size-large wp-image-13840",
+              "width": "168",
+              "height": "169"
+             }
+            }
+           ]
+          },
+          {
+           "id": "c90a855",
+           "c": [
+            {
+             "id": "d82b88e",
+             "c": [
+              {
+               "id": "a02d356",
+               "kind": "heading"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "c1fa397",
+           "kind": "list",
+           "extra": {
+            "ul": "elementor-icon-list-items elementor-inline-items",
+            "li": "elementor-icon-list-item elementor-inline-item",
+            "icon": ""
+           }
+          },
+          {
+           "id": "81f941c",
+           "c": [
+            {
+             "id": "b59f91e",
+             "kind": "button",
+             "extra": {
+              "linkId": ""
+             }
+            },
+            {
+             "id": "a51dc12",
+             "kind": "button",
+             "extra": {
+              "linkId": ""
+             }
+            },
+            {
+             "id": "51840a8",
+             "kind": "button",
+             "extra": {
+              "linkId": ""
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "4ad4bb9",
+       "c": [
+        {
+         "id": "eec6b14",
+         "c": [
+          {
+           "id": "be67de9",
+           "kind": "heading"
+          },
+          {
+           "id": "b1d9e55",
+           "kind": "heading"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

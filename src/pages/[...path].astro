@@ -1,0 +1,42 @@
+---
+// Main keydifference.com pages rebuilt from components (see scripts/extract-site-pages.ts and Keystatic → "Main site").
+// Every other route is still served from its imported snapshot by serveSite().
+import SiteRegion from '../components/site/SiteRegion.astro';
+import { serveSite } from '../lib/site.ts';
+
+export const prerender = false;
+
+type Region = { type: string; id: string };
+type PageLayout = { route: string; bodyClass: string; regions: Region[]; frame: string; sections: any[] };
+const pages = import.meta.glob<PageLayout>('../components/site/pages/*.layout.json', { eager: true, import: 'default' });
+const templates = import.meta.glob<{ sections: any[] }>('../components/site/templates/*.layout.json', { eager: true, import: 'default' });
+const pageContent = import.meta.glob<any>('../../content/site/pages/*.json', { eager: true, import: 'default' });
+const templateContent = import.meta.glob<any>('../../content/site/templates/*.json', { eager: true, import: 'default' });
+const heads = import.meta.glob<string>('../layouts/site/*.head.html', { eager: true, query: '?raw', import: 'default' });
+const pick = <T,>(all: Record<string, T>, file: string) => Object.entries(all).find(([k]) => k.endsWith('/' + file))?.[1];
+
+const path = '/' + (Astro.params.path ?? '').replace(/^\/|\/$/g, '') + (Astro.params.path ? '/' : '');
+const slug = path === '/' ? 'home' : path.replace(/^\/|\/$/g, '').replace(/\//g, '--');
+const layout = pick(pages, `${slug}.layout.json`);
+const content = pick(pageContent, `${slug}.json`);
+if (!layout || !content || layout.route !== path) return serveSite(Astro.request);
+
+// The original <body> is kept as a frame; each marker is replaced by its rebuilt region.
+const parts = layout.frame.split(/<!--kd-region:\d+-->/);
+const regions = layout.regions.map(r => r.type === 'wp-page'
+  ? { layout: layout.sections, content }
+  : { layout: pick(templates, `${r.id}.layout.json`)!.sections, content: pick(templateContent, `${r.id}.json`)! });
+const indexing = process.env.KD_ENABLE_INDEXING === '1';
+---
+<!doctype html>
+<html lang="en-US" prefix="og: https://ogp.me/ns#">
+<head>
+  <title>{content.seo.title}</title>
+  {content.seo.description && <meta name="description" content={content.seo.description} />}
+  {!indexing && <meta name="robots" content="noindex, nofollow" />}
+  <Fragment set:html={pick(heads, `${slug}.head.html`)} />
+</head>
+<body class={layout.bodyClass}>
+  {parts.map((html, i) => <><Fragment set:html={html} />{regions[i] && <SiteRegion {...regions[i]} />}</>)}
+</body>
+</html>

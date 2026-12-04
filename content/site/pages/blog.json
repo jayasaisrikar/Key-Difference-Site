@@ -1,0 +1,26 @@
+{
+  "seo": {
+    "title": "Blog - KEY Difference",
+    "description": ""
+  },
+  "sections": [
+    {
+      "id": "05c6b8b",
+      "label": "Section 1",
+      "hidden": false,
+      "blocks": []
+    },
+    {
+      "id": "8a0b77a",
+      "label": "Section 2",
+      "hidden": false,
+      "blocks": []
+    },
+    {
+      "id": "fdc4d6c",
+      "label": "Section 3",
+      "hidden": false,
+      "blocks": []
+    }
+  ]
+}

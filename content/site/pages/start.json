@@ -1,0 +1,74 @@
+{
+  "seo": {
+    "title": "Start - KEY Difference",
+    "description": "KEY Difference Wire is the fastest and easiest way to broadcast your crypto news on over 250 industry leading publications, so you can build your brand's"
+  },
+  "sections": [
+    {
+      "id": "2daec98",
+      "label": "Get Your Crypto News Featured on 250+ Top Blockchain Sites –",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "37504c8",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/308420650626393c04cab2b5dc6a4c22.webp",
+              "alt": "kdw logo",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "ffbd298",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Get Your Crypto News Featured on 250+ Top Blockchain Sites – Guaranteed",
+              "tag": "h1",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "d927262",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "KEY Difference Wire is the fastest and easiest way to broadcast your crypto news on over 250 industry leading publications, so you can build your brand's authority – **at an unbeatable price.**",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "4dca1b5",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Get Access",
+              "href": "#"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "255413f",
+      "label": "Section 2",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "8efd040",
+          "content": {
+            "discriminant": "html",
+            "value": {
+              "html": "<p><a href=\"/wire/privacy-policy/\">Privacy Policy</a> – <a href=\"/wire/terms-of-service/\">Terms of Service</a></p>"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

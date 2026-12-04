@@ -1,0 +1,118 @@
+{
+  "sections": [
+    {
+      "id": "b5b0a0f",
+      "label": "DMCC, Office 706-707, JBC 2 Building, JLT Cluster V, Dubai, ",
+      "hidden": false,
+      "blocks": [
+        {
+          "id": "b249eec",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/8a99e643477db70ec3ae20494fea81ed.webp",
+              "alt": "",
+              "href": "https://www.linkedin.com/company/key-difference/"
+            }
+          }
+        },
+        {
+          "id": "dd47a93",
+          "content": {
+            "discriminant": "image",
+            "value": {
+              "src": "/_kd-assets/2c092631eca088cd0639516d4cd86319.webp",
+              "alt": "",
+              "href": "https://www.instagram.com/keydifference_official/"
+            }
+          }
+        },
+        {
+          "id": "a02d356",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "DMCC, Office 706-707, JBC 2 Building, JLT Cluster V, Dubai, UAE",
+              "tag": "h2",
+              "href": "https://maps.app.goo.gl/Soc7CeFRkaGEdAeLA?g_st=com.google.maps.preview.copy"
+            }
+          }
+        },
+        {
+          "id": "c1fa397",
+          "content": {
+            "discriminant": "list",
+            "value": {
+              "items": [
+                {
+                  "text": "Labs",
+                  "href": "/labs/"
+                },
+                {
+                  "text": "Media",
+                  "href": "/media/"
+                },
+                {
+                  "text": "NewsWire",
+                  "href": "/wire/"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "b59f91e",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Labs",
+              "href": "/labs/"
+            }
+          }
+        },
+        {
+          "id": "a51dc12",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "Media",
+              "href": "/media/"
+            }
+          }
+        },
+        {
+          "id": "51840a8",
+          "content": {
+            "discriminant": "button",
+            "value": {
+              "label": "NewsWire",
+              "href": "/wire/"
+            }
+          }
+        },
+        {
+          "id": "be67de9",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "© 2024 KEY Difference, All Rights Reserved",
+              "tag": "p",
+              "href": ""
+            }
+          }
+        },
+        {
+          "id": "b1d9e55",
+          "content": {
+            "discriminant": "heading",
+            "value": {
+              "text": "Privacy Policy",
+              "tag": "span",
+              "href": "/privacy-policy/"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

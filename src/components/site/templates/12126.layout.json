@@ -1,0 +1,49 @@
+{
+ "type": "footer",
+ "id": "12126",
+ "sections": [
+  {
+   "id": "33f3c67",
+   "c": [
+    {
+     "id": "eb503cb",
+     "c": [
+      {
+       "id": "c465b83",
+       "c": [
+        {
+         "id": "f44e32f",
+         "kind": "raw",
+         "raw": "<div class=\"elementor-social-icons-wrapper elementor-grid\" role=\"list\">\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\" role=\"listitem\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon- elementor-repeater-item-683eed0\" href=\"https://www.linkedin.com/company/key-difference/\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\"></span>\n\t\t\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M8.51011 4.57578V6.27279C8.86549 5.73146 9.35533 5.29168 9.93168 4.99649C10.508 4.7013 11.1512 4.56082 11.7981 4.58879C15.2531 4.58879 16.0001 6.74879 16.0001 9.55879V15.2798H12.8001V10.2078C12.8001 8.99779 12.5561 7.44178 10.6721 7.44178C8.84511 7.44178 8.53311 8.75879 8.53311 10.1178V15.2798H5.34311V4.57578H8.51011ZM3.20011 1.88579C3.19972 2.20279 3.10575 2.51262 2.92999 2.77644C2.75424 3.04026 2.5045 3.24632 2.21211 3.36879C1.91984 3.49027 1.59804 3.52204 1.28765 3.46007C0.977261 3.3981 0.692329 3.24519 0.469115 3.02079C0.24548 2.79624 0.0932291 2.51059 0.0315068 2.19975C-0.0302155 1.88891 0.00134712 1.56676 0.122225 1.27381C0.243103 0.980862 0.4479 0.730192 0.710861 0.553324C0.973823 0.376456 1.28321 0.281288 1.60011 0.279785C1.81074 0.279784 2.01928 0.321367 2.2138 0.402149C2.40831 0.482932 2.58496 0.601324 2.73361 0.750534C2.88226 0.899743 2.99999 1.07683 3.08005 1.27165C3.1601 1.46646 3.2009 1.67517 3.20011 1.88579Z\" fill=\"#909090\"></path><path d=\"M3.19951 4.58887H-0.000488281V15.2799H3.19951V4.58887Z\" fill=\"#909090\"></path></svg>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\" role=\"listitem\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-x-twitter elementor-repeater-item-b89684b\" href=\"https://x.com/KEYDifference\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">X-twitter</span>\n\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fab fa-x-twitter\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\" role=\"listitem\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-telegram-plane elementor-repeater-item-0054351\" href=\"https://t.me/+zf6xSbfH9903Yzdk\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Telegram-plane</span>\n\t\t\t\t\t\t<i aria-hidden=\"true\" class=\"fab fa-telegram-plane\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t</div>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "707b76b",
+     "c": [
+      {
+       "id": "b2e2169",
+       "kind": "raw",
+       "raw": "<nav aria-label=\"Menu\" class=\"elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-none\">\n\t\t\t\t<ul id=\"menu-1-b2e2169\" class=\"elementor-nav-menu\"><li class=\"menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-11547 current_page_item menu-item-13436\"><a href=\"/labs/\" aria-current=\"page\" class=\"elementor-item elementor-item-active menu-link\">Labs</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-13437\"><a href=\"/media/\" class=\"elementor-item menu-link\">Media</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-11574\"><a href=\"/wire/\" class=\"elementor-item menu-link\">NewsWire</a></li>\n</ul>\t\t\t</nav>\n\t\t\t\t\t\t<nav class=\"elementor-nav-menu--dropdown elementor-nav-menu__container\" aria-hidden=\"true\">\n\t\t\t\t<ul id=\"menu-2-b2e2169\" class=\"elementor-nav-menu\"><li class=\"menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-11547 current_page_item menu-item-13436\"><a href=\"/labs/\" aria-current=\"page\" class=\"elementor-item elementor-item-active menu-link\" tabindex=\"-1\">Labs</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-13437\"><a href=\"/media/\" class=\"elementor-item menu-link\" tabindex=\"-1\">Media</a></li>\n<li class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-11574\"><a href=\"/wire/\" class=\"elementor-item menu-link\" tabindex=\"-1\">NewsWire</a></li>\n</ul>\t\t\t</nav>"
+      },
+      {
+       "id": "0b9d328",
+       "c": [
+        {
+         "id": "5149ba2",
+         "kind": "heading"
+        },
+        {
+         "id": "60529ab",
+         "kind": "heading"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
