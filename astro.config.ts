@@ -10,7 +10,7 @@ export default defineConfig({
   output: 'server',
   // On Vercel use its adapter; pages read snapshots/ and content/ from disk at runtime, so ship them with the function.
   adapter: process.env.VERCEL ? vercel({ includeFiles: ['snapshots', 'content'].flatMap(d => readdirSync(d, { recursive: true, withFileTypes: true }).filter(f => f.isFile()).map(f => `${f.parentPath}/${f.name}`)) }) : node({ mode: 'standalone' }),
-  integrations: [react(), ...(process.argv.includes('dev') ? [keystatic()] : [])],
+  integrations: [react(), keystatic()],
   trailingSlash: 'ignore',
   // Keystatic's admin UI breaks ("outside of KeystarProvider") if Vite loads two copies of these packages.
   vite: { resolve: { dedupe: ['react', 'react-dom', 'yjs', '@keystar/ui', '@keystatic/core'] }, optimizeDeps: { include: ['yjs'], exclude: ['@keystatic/astro'] } },

@@ -95,7 +95,8 @@ const siteTemplateSingletons = Object.fromEntries(Object.entries(sitePages.templ
 ]));
 
 export default config({
-  storage: { kind: 'local' },
+  // Dev edits files on disk; production (Vercel) commits to GitHub. Set PUBLIC_KEYSTATIC_STORAGE=github to use GitHub locally (needed once for app setup).
+  storage: import.meta.env.PROD || import.meta.env.PUBLIC_KEYSTATIC_STORAGE === 'github' ? { kind: 'github', repo: 'jayasaisrikar/Key-Difference-Site' } : { kind: 'local' },
   ui: {
     brand: { name: 'KEY Difference' },
     navigation: { 'Newsroom': ['articles'], 'Wire (components)': ['wireHome', 'wireChrome'], 'Wire pages': Object.keys(wirePageSingletons) as any, 'Main site pages': Object.keys(sitePageSingletons) as any, 'Main site headers & footers': Object.keys(siteTemplateSingletons) as any, 'Imported pages (not yet rebuilt)': ['pages', 'events'] },
