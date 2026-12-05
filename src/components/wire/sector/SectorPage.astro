@@ -1,0 +1,49 @@
+---
+// One KD Wire sector landing page (/wire/<slug>/). Uses the Wire header/footer; content from src/data/kdw-packages.json.
+import WireLayout from '../../../layouts/WireLayout.astro';
+import SectorPackages from './SectorPackages.astro';
+import { sector as find, sectors, money } from '../../../lib/checkout.ts';
+interface Props { slug: string }
+const s = find(Astro.props.slug);
+if (!s) throw new Error(`Unknown KD Wire sector: ${Astro.props.slug}`);
+const from = Math.min(...s.packages.map(p => p.price));
+const title = `${s.label} Press Release Distribution | KEY Difference Wire`;
+const description = `${s.intro} Packages from ${money(from)}.`;
+const others = sectors.filter(x => x.slug !== s.slug);
+const ld = { '@context': 'https://schema.org', '@type': 'Service', name: s.title, serviceType: 'Press release distribution', url: `https://keydifference.com/wire/${s.slug}/`,
+  provider: { '@type': 'Organization', name: 'KEY Difference Wire', url: 'https://keydifference.com/wire/' },
+  offers: s.packages.map(p => ({ '@type': 'Offer', name: p.name, price: p.price, priceCurrency: 'USD', url: p.checkoutUrl, availability: 'https://schema.org/InStock' })) };
+---
+<WireLayout title={title} description={description}>
+  <Fragment slot="head"><script type="application/ld+json" set:html={JSON.stringify(ld)} /></Fragment>
+  <div class="kdw-hero">
+    <p class="kdw-eyebrow">KEY Difference Wire · {s.label}</p>
+    <h1>{s.title}</h1>
+    <p>{s.intro}</p>
+    <p class="kdw-from">From <strong>{money(from)}</strong> per release · pay by card · placement report included</p>
+  </div>
+  <SectorPackages sector={s} heading={false} />
+  <div class="kdw-after">
+    <h2>How it works</h2>
+    <ol>
+      <li>Order a package. Payment is taken by Stripe.</li>
+      <li>Email your release, images and preferred date to <a href="mailto:wire@keydifference.com">wire@keydifference.com</a>.</li>
+      <li>We edit it to each outlet's rules, publish, and send a placement report with live links.</li>
+    </ol>
+    <p>Need a different mix of outlets, several releases, or an agency arrangement? Email <a href="mailto:wire@keydifference.com">wire@keydifference.com</a>.</p>
+    {others.length > 0 && <p class="kdw-others">Other sectors: {others.map((o, i) => <>{i ? ' · ' : ''}<a href={`/wire/${o.slug}/`}>{o.label}</a></>)} · <a href="/wire/pricing/">All packages</a></p>}
+  </div>
+</WireLayout>
+<style is:global>
+  .kdw-hero{max-width:880px;margin:0 auto;padding:72px 20px 8px;text-align:center;color:#fff}
+  .kdw-hero h1{font-family:"Work Sans",sans-serif;font-size:52px;line-height:1.1;margin:10px 0 18px;color:#fff}
+  .kdw-hero p{font-size:18px;line-height:1.6;margin:0 0 10px;color:#e4e4e7}
+  .kdw-hero .kdw-eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#DEFF60}
+  .kdw-hero .kdw-from{color:#a6a7ab}
+  .kdw-hero .kdw-from strong{color:#fff}
+  .kdw-after{max-width:880px;margin:0 auto;padding:8px 20px 72px;color:#e4e4e7;font-size:16px;line-height:1.7}
+  .kdw-after h2{font-family:"Work Sans",sans-serif;font-size:28px;margin:0 0 12px;color:#fff}
+  .kdw-after a{color:#DEFF60}
+  .kdw-others{margin-top:24px}
+  @media (max-width:640px){.kdw-hero{padding-top:44px}.kdw-hero h1{font-size:34px}.kdw-hero p{font-size:16px}}
+</style>

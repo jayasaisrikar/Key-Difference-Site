@@ -103,6 +103,13 @@ Keystatic → **Newsroom → Newsroom articles**: headline, URL slug, date, loca
 - Published articles appear first, newest first, on `/wire/newsroom/`.
 - Drafts are hidden. In production, rebuild after adding articles.
 
+## 3c. KD Wire sector packages and Stripe checkout
+
+- Sector pages `/wire/ai/`, `/wire/robotics/`, `/wire/longevity/`, `/wire/forex/` (`src/pages/wire/<slug>.astro` → `src/components/wire/sector/`). `/wire/pricing/` also lists them after its first section.
+- Data: `src/data/kdw-packages.json`, generated from the KD Wire packages Google Sheet (Packages / Outlets / Components tabs), **public fields only**: package name, price, outlets, Domain Rating, organic traffic, Stripe link. This repo is public: costs, margins and partner rates must never be added. `tests/checkout.test.ts` fails if such a key appears. A sector appears on the site only when its packages are added to this file (only "Ready to sell" packages are in it).
+- Payment: Stripe Payment Links (live account), one per package, including the seven existing /wire/pricing/ packages. Their old WooCommerce "Get Started" buttons are rewritten to the Stripe links at render (`rewriteCartButtons` in `src/lib/checkout.ts`). After payment Stripe shows a confirmation asking the client to email their release to wire@keydifference.com.
+- WooCommerce is retired: `/cart/`, `/checkout/`, `/my-account/`, `/shop/`, `/product/*` 301 to `/wire/pricing/`, and `?add-to-cart=<id>` 302s to that package's Stripe link (unless `LEGACY_ORIGIN` is set).
+
 ## 4. Commerce and accounts
 
 Cart, checkout, my-account and add-to-cart requests return HTTP 503 unless `LEGACY_ORIGIN` is configured with a separate, verified HTTPS backend origin. Configure it only after confirming WordPress/WooCommerce is working at that host, including cookies, checkout callbacks, products, tax, payment provider credentials, account login and password recovery. Example (illustrative hostname, not a discovered live service):
