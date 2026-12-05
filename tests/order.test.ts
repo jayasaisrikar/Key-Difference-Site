@@ -41,6 +41,18 @@ test('a paid session from someone else’s payment link is rejected', async () =
   const r = await lookupOrder(SID, { key: KEY, f: stripeMock(paid({ payment_link: 'plink_notours' })) });
   assert.equal(r.ok, false); if (!r.ok) assert.equal(r.reason, 'unknown');
 });
+test('a new Payment Link not in the data file works if it carries kdw_key metadata (as Stripe returns it expanded)', async () => {
+  const r = await lookupOrder(SID, { key: KEY, f: stripeMock(paid({ payment_link: { id: 'plink_new', metadata: { kdw_key: 'SPC-1' } }, line_items: { data: [{ description: 'Space Starter' }] } })) });
+  assert.ok(r.ok); if (r.ok) { assert.equal(r.order.packageId, 'SPC-1'); assert.equal(r.order.packageName, 'Space Starter'); }
+});
+test('an expanded Payment Link without kdw_key metadata and not in the data file is rejected', async () => {
+  const r = await lookupOrder(SID, { key: KEY, f: stripeMock(paid({ payment_link: { id: 'plink_other', metadata: {} } })) });
+  assert.equal(r.ok, false); if (!r.ok) assert.equal(r.reason, 'unknown');
+});
+test('a known link still resolves when Stripe returns it expanded', async () => {
+  const r = await lookupOrder(SID, { key: KEY, f: stripeMock(paid({ payment_link: { id: ours.paymentLinkId, metadata: {} } })) });
+  assert.ok(r.ok); if (r.ok) assert.equal(r.order.packageName, ours.name);
+});
 test('a paid order of ours is accepted; package and buyer come from Stripe', async () => {
   const r = await lookupOrder(SID, { key: KEY, f: stripeMock(paid()) });
   assert.ok(r.ok);

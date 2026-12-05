@@ -1,7 +1,7 @@
 // KD Wire order intake after Stripe payment. The form is only shown and only accepted for a real, paid
 // Stripe Checkout Session bought through one of our Payment Links, and only once per payment.
-// Env: STRIPE_SECRET_KEY (restricted key: Checkout Sessions read, Payment Intents write),
-//      KDW_ORDER_WEBHOOK_URL + KDW_ORDER_WEBHOOK_SECRET (n8n workflow that emails wire@, logs the order, opens a task).
+// Env: STRIPE_SECRET_KEY (restricted key: Checkout Sessions read, Payment Links read, Payment Intents write),
+//      KDW_ORDER_WEBHOOK_URL + KDW_ORDER_WEBHOOK_SECRET (n8n workflow that emails wire@ and logs the order).
 import { packagesByPaymentLink } from './checkout.ts';
 
 export type Order = {
@@ -23,11 +23,16 @@ export async function lookupOrder(sessionId: string | null, { key = process.env.
   if (!key) return { ok: false, status: 503, reason: 'config' };
   if (!sessionId || !SESSION_ID.test(sessionId)) return { ok: false, status: 404, reason: 'invalid' };
   if (sessionId.startsWith('cs_test_') !== key.includes('_test_')) return { ok: false, status: 404, reason: 'invalid' };
-  const { status, json: s } = await stripe(`checkout/sessions/${sessionId}?expand[]=payment_intent`, key, f);
+  const { status, json: s } = await stripe(`checkout/sessions/${sessionId}?expand[]=payment_intent&expand[]=payment_link&expand[]=line_items`, key, f);
   if (status === 404) return { ok: false, status: 404, reason: 'invalid' };
   if (status !== 200) return { ok: false, status: 502, reason: 'stripe' };
   if (s.status !== 'complete' || s.payment_status !== 'paid' || !s.payment_intent?.id) return { ok: false, status: 402, reason: 'unpaid' };
-  const pkg = packagesByPaymentLink.get(s.payment_link);
+  // A link is ours if it is in kdw-packages.json or carries the `kdw_key` metadata every KD Wire link is created with,
+  // so a new or replaced Payment Link works without a code change as long as it has that metadata.
+  const link = typeof s.payment_link === 'object' && s.payment_link ? s.payment_link : { id: s.payment_link };
+  const known = packagesByPaymentLink.get(link.id);
+  const kdwKey = link.metadata?.kdw_key;
+  const pkg = known ?? (kdwKey ? { id: String(kdwKey), name: s.line_items?.data?.[0]?.description || String(kdwKey) } : null);
   if (!pkg) return { ok: false, status: 404, reason: 'unknown' };
   const company = (s.custom_fields ?? []).find((c: any) => c.key === 'company')?.text?.value ?? '';
   return { ok: true, order: {
