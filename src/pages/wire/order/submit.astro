@@ -65,6 +65,7 @@ const fields = Object.entries(FIELDS) as [FieldName, (typeof FIELDS)[FieldName]]
         </form>
       </>
     )}
+    <p class="kdw-help">Trouble with this form? Email <a href="mailto:wire@keydifference.com?subject=Help%20with%20my%20press%20release%20order">wire@keydifference.com</a> from the address you paid with, and include your release if you have it. We'll take it from there.</p>
   </div>
 </WireLayout>
 <style is:global>
@@ -81,5 +82,6 @@ const fields = Object.entries(FIELDS) as [FieldName, (typeof FIELDS)[FieldName]]
   .kdw-form .kdw-check{flex-direction:row;align-items:center;grid-column:1/-1}
   .kdw-form .kdw-check input{width:auto}
   .kdw-form .kdw-btn{grid-column:1/-1;border:0;cursor:pointer;display:block;text-align:center;background:#DEFF60;color:#000;border-radius:40px;padding:14px 18px;font-weight:600;font-size:16px}
+  .kdw-help{margin-top:40px;padding-top:20px;border-top:1px solid #2a2b2d;color:#a1a1aa;font-size:14px}
   @media (max-width:640px){.kdw-form{grid-template-columns:1fr}.kdw-order h1{font-size:30px}.kdw-order{padding-top:40px}}
 </style>
