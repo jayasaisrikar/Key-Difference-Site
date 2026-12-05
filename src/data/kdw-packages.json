@@ -1,0 +1,280 @@
+{
+  "source": "KD Wire Sector Newswire Packages sheet (Packages / Outlets / Components tabs). Public fields only.",
+  "updated": "2026-12-06",
+  "sectors": [
+    {
+      "slug": "ai",
+      "label": "AI",
+      "title": "AI newswire",
+      "intro": "Press releases for AI companies, placed on AI and startup publications, with syndication to AP News and Google News.",
+      "packages": [
+        {
+          "id": "AI-1",
+          "name": "AI Launch",
+          "tier": "Launch",
+          "price": 849,
+          "checkoutUrl": "https://buy.stripe.com/00w5kEaM52w4dWU9b4bV609",
+          "outlets": [
+            {
+              "name": "EIN Presswire syndication",
+              "url": "https://www.einpresswire.com",
+              "note": "Syndication to AP News, Google News and around 100 US local TV news sites"
+            },
+            {
+              "name": "Analytics Insight",
+              "url": "https://analyticsinsight.net",
+              "dr": 80,
+              "traffic": 11447
+            },
+            {
+              "name": "Grit Daily",
+              "url": "https://gritdaily.com",
+              "dr": 77,
+              "traffic": 3378
+            },
+            {
+              "name": "The AI Journal",
+              "url": "https://aijourn.com",
+              "dr": 78,
+              "traffic": 1104
+            },
+            {
+              "name": "StartupHub.ai (AI Newswire)",
+              "url": "https://startuphub.ai",
+              "dr": 65,
+              "traffic": 3217
+            }
+          ],
+          "includes": [
+            "Release edited to each outlet's rules",
+            "AI-visibility check: what ChatGPT, Perplexity and Gemini say about you, before and after",
+            "Placement report with live links"
+          ]
+        },
+        {
+          "id": "AI-2",
+          "name": "AI Sector",
+          "tier": "Sector",
+          "price": 1749,
+          "checkoutUrl": "https://buy.stripe.com/9B68wQ1bv3A87yw0EybV60a",
+          "outlets": [
+            {
+              "name": "EIN Presswire syndication",
+              "url": "https://www.einpresswire.com",
+              "note": "Syndication to AP News, Google News and around 100 US local TV news sites"
+            },
+            {
+              "name": "AI News",
+              "url": "https://artificialintelligence-news.com",
+              "dr": 77,
+              "traffic": 318031
+            },
+            {
+              "name": "Analytics Insight",
+              "url": "https://analyticsinsight.net",
+              "dr": 80,
+              "traffic": 11447
+            },
+            {
+              "name": "TechBuzz.ai",
+              "url": "https://techbuzz.ai",
+              "dr": 70,
+              "traffic": 5167
+            },
+            {
+              "name": "StartupHub.ai (AI Newswire)",
+              "url": "https://startuphub.ai",
+              "dr": 65,
+              "traffic": 3217
+            }
+          ],
+          "includes": [
+            "Release edited to each outlet's rules",
+            "AI-visibility check (ChatGPT, Perplexity, Gemini), before and after",
+            "Placement report with live links"
+          ]
+        },
+        {
+          "id": "AI-3",
+          "name": "AI Premium",
+          "tier": "Premium",
+          "price": 5299,
+          "checkoutUrl": "https://buy.stripe.com/14A28scUd8UscSQdrkbV60b",
+          "outlets": [
+            {
+              "name": "EIN Presswire syndication",
+              "url": "https://www.einpresswire.com",
+              "note": "Syndication to AP News, Google News and around 100 US local TV news sites"
+            },
+            {
+              "name": "AI News",
+              "url": "https://artificialintelligence-news.com",
+              "dr": 77,
+              "traffic": 318031
+            },
+            {
+              "name": "Analytics Insight",
+              "url": "https://analyticsinsight.net",
+              "dr": 80,
+              "traffic": 11447
+            },
+            {
+              "name": "AiThority",
+              "url": "https://aithority.com",
+              "dr": 78,
+              "traffic": 4196
+            },
+            {
+              "name": "TechBuzz.ai",
+              "url": "https://techbuzz.ai",
+              "dr": 70,
+              "traffic": 5167
+            },
+            {
+              "name": "StartupHub.ai (AI Newswire)",
+              "url": "https://startuphub.ai",
+              "dr": 65,
+              "traffic": 3217
+            },
+            {
+              "name": "HackerNoon",
+              "url": "https://hackernoon.com",
+              "dr": 88,
+              "traffic": 56122
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com",
+              "dr": 79,
+              "traffic": 20614
+            }
+          ],
+          "includes": [
+            "Everything in AI Sector, plus HackerNoon and The Decoder",
+            "AI-visibility check (ChatGPT, Perplexity, Gemini), before and after",
+            "Placement report with live links"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "robotics",
+      "label": "Robotics",
+      "title": "Robotics newswire",
+      "intro": "Press releases for robotics and automation companies, placed on robotics trade publications, with syndication to AP News and Google News.",
+      "packages": [
+        {
+          "id": "ROB-1",
+          "name": "Robotics Launch",
+          "tier": "Launch",
+          "price": 849,
+          "checkoutUrl": "https://buy.stripe.com/dRm28scUd5Ig7yw4UObV60c",
+          "outlets": [
+            {
+              "name": "EIN Presswire syndication",
+              "url": "https://www.einpresswire.com",
+              "note": "Syndication to AP News, Google News and around 100 US local TV news sites"
+            },
+            {
+              "name": "Robotics 24/7",
+              "url": "https://robotics247.com",
+              "dr": 67,
+              "traffic": 2301
+            },
+            {
+              "name": "Robotics & Automation News",
+              "url": "https://roboticsandautomationnews.com",
+              "dr": 74,
+              "traffic": 6101
+            }
+          ],
+          "includes": [
+            "Release edited to each outlet's rules",
+            "AI-visibility check: what ChatGPT, Perplexity and Gemini say about you, before and after",
+            "Placement report with live links"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "longevity",
+      "label": "Longevity",
+      "title": "Longevity newswire",
+      "intro": "Press releases for longevity, biotech and life-science companies, placed on life-science publications, with syndication to AP News and Google News.",
+      "packages": [
+        {
+          "id": "LNG-1",
+          "name": "Longevity Launch",
+          "tier": "Launch",
+          "price": 699,
+          "checkoutUrl": "https://buy.stripe.com/9B6bJ207r9Ywg52bjcbV60d",
+          "outlets": [
+            {
+              "name": "EIN Presswire syndication",
+              "url": "https://www.einpresswire.com",
+              "note": "Syndication to AP News, Google News and around 100 US local TV news sites"
+            },
+            {
+              "name": "BioSpace",
+              "url": "https://biospace.com",
+              "dr": 83,
+              "traffic": 71567
+            },
+            {
+              "name": "Life Science Daily News",
+              "url": "https://lifesciencedaily.news",
+              "dr": 36,
+              "traffic": 61
+            }
+          ],
+          "includes": [
+            "Health-claims review before submission",
+            "Release edited to each outlet's rules",
+            "AI-visibility check (ChatGPT, Perplexity, Gemini), before and after",
+            "Placement report with live links"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "forex",
+      "label": "Forex",
+      "title": "Forex newswire",
+      "intro": "Press releases for brokers, trading platforms and fintech firms, placed on a forex industry publication, with syndication to AP News and Google News.",
+      "packages": [
+        {
+          "id": "FX-1",
+          "name": "Forex Launch",
+          "tier": "Launch",
+          "price": 949,
+          "checkoutUrl": "https://buy.stripe.com/7sY3cw4nH9Yw9GE4UObV60e",
+          "outlets": [
+            {
+              "name": "EIN Presswire syndication",
+              "url": "https://www.einpresswire.com",
+              "note": "Syndication to AP News, Google News and around 100 US local TV news sites"
+            },
+            {
+              "name": "FinanceFeeds",
+              "url": "https://financefeeds.com"
+            }
+          ],
+          "includes": [
+            "Release edited to the outlet's rules",
+            "AI-visibility check (ChatGPT, Perplexity, Gemini), before and after",
+            "Placement report with live links"
+          ]
+        }
+      ]
+    }
+  ],
+  "legacy": {
+    "woo-9169": "https://buy.stripe.com/6oUfZig6p3A84mk0EybV602",
+    "woo-9168": "https://buy.stripe.com/9B614o1bv6Mk5qo0EybV603",
+    "woo-9167": "https://buy.stripe.com/bJefZif2l4Ec9GE9b4bV604",
+    "woo-17150": "https://buy.stripe.com/8x2fZi2fz5Ig9GE870bV605",
+    "woo-18137": "https://buy.stripe.com/6oU00kaM57Qo1a82MGbV606",
+    "woo-18138": "https://buy.stripe.com/fZu00k3jDgmU3ig0EybV607",
+    "woo-18139": "https://buy.stripe.com/3cIaEYaM5daIbOM72WbV608"
+  }
+}

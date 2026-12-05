@@ -1,7 +1,8 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { legacyCheckout } from './checkout.ts';
 
-const commerce = /^\/(?:cart|checkout|my-account)(?:\/|$)/i;
+const commerce = /^\/(?:cart|checkout|my-account|shop|product)(?:\/|$)/i;
 const privateRoute = /^\/(?:wp-admin|wp-json|wp-login\.php|wp-cron\.php|xmlrpc\.php|wc-api|wp-comments-post\.php)(?:\/|$)/i;
 const commerceKeys = ['add-to-cart', 'wc-ajax', 'remove_item'];
 const collections = new Set(['pages', 'press-releases', 'events']);
@@ -79,7 +80,13 @@ export async function serveSite(request: Request, { root = process.cwd(), legacy
   if (privateRoute.test(path) || url.searchParams.has('rest_route')) return page(404, 'Not found', 'This WordPress endpoint is not exposed by the migration.');
   if (commerce.test(path) || commerceKeys.some(k => url.searchParams.has(k))) {
     const dest = legacyDestination(url, legacy);
-    if (!dest) return page(503, 'Commerce not configured', 'The existing checkout and account backend must be connected before accepting payments or credentials.');
+    if (!dest) {
+      // WooCommerce is retired: ?add-to-cart=<id> goes to that package's Stripe Payment Link, cart/checkout/account/shop pages to pricing.
+      const stripe = legacyCheckout(url.searchParams.get('add-to-cart') ?? '');
+      if (stripe) return new Response(null, { status: 302, headers: { Location: stripe, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } });
+      if (url.searchParams.has('wc-ajax') || url.searchParams.has('remove_item')) return page(410, 'Gone', 'The old shop has been replaced. See /wire/pricing/.');
+      return new Response(null, { status: 301, headers: { Location: '/wire/pricing/', 'Cache-Control': 'no-store' } });
+    }
     return new Response(null, { status: 302, headers: { Location: dest, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } });
   }
   let manifest;
