@@ -7,6 +7,8 @@ import WireNode from '../../components/wire/pages/WireNode.astro';
 import type { LayoutNode } from '../../components/wire/pages/node.ts';
 import { liveTransform } from '../../lib/live-lists.ts';
 import { serveSite } from '../../lib/site.ts';
+import { rewriteCartButtons, sectors } from '../../lib/checkout.ts';
+import SectorPackages from '../../components/wire/sector/SectorPackages.astro';
 
 export const prerender = false;
 
@@ -34,9 +36,16 @@ const sections = content.sections.filter(s => !s.hidden && byId.has(s.id)).map(s
 }));
 
 // Post lists on the page show live WordPress content (and Keystatic articles first in the newsroom).
-const transform = await liveTransform(layout.sections, { page: listPage ? Number(listPage[1]) : 1, loopBase: '/wire/newsroom/' });
+const live = await liveTransform(layout.sections, { page: listPage ? Number(listPage[1]) : 1, loopBase: '/wire/newsroom/' });
+// Old WooCommerce "Get Started" buttons open Stripe Payment Links instead.
+const transform = (id: string, html: string) => rewriteCartButtons(live ? live(id, html) : html);
+// /wire/pricing/ also lists the sector packages, after its first section (the existing packages).
+const withSectors = slug === 'pricing';
 ---
 <WireLayout title={content.seo.title} description={content.seo.description} pageId={layout.pageId} bodyClass={layout.bodyClass} shell={layout.shell}
   head={pick(heads, `${slug}.head.html`)} bodyEnd={pick(tails, `${slug}.body-end.html`)}>
-  {sections.map(s => <WireNode node={s.node} blocks={s.blocks} transform={transform} />)}
+  {sections.map((s, i) => <>
+    <WireNode node={s.node} blocks={s.blocks} transform={transform} />
+    {withSectors && i === 0 && <div class="kdw-sectors-block"><h2 class="kdw-h2" style="padding-top:48px">Sector packages</h2>{sectors.map(sec => <SectorPackages sector={sec} table={false} />)}</div>}
+  </>)}
 </WireLayout>

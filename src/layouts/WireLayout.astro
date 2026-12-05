@@ -18,6 +18,7 @@ const indexing = process.env.KD_ENABLE_INDEXING === '1';
   {description && <meta name="description" content={description} />}
   {!indexing && <meta name="robots" content="noindex, nofollow" />}
   <Fragment set:html={head} />
+  <slot name="head" />
 </head>
 <body itemtype="https://schema.org/WebPage" itemscope="itemscope" class={bodyClass ?? `wp-singular page-template-default page page-id-${pageId} page-parent wp-theme-astra theme-astra woocommerce-no-js ast-desktop ast-page-builder-template ast-no-sidebar astra-4.11.5 group-blog ast-single-post ast-inherit-site-logo-transparent ast-hfb-header thjmf-theme-astra elementor-page-3299 elementor-default elementor-kit-7 elementor-page elementor-page-${pageId}`}>
   <a class="skip-link screen-reader-text" href="#content" title="Skip to content">Skip to content</a>

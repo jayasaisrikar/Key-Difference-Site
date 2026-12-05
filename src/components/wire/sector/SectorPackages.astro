@@ -1,0 +1,85 @@
+---
+// Package cards + outlet table for one KD Wire sector. Data: src/data/kdw-packages.json (via src/lib/checkout.ts).
+import { money, visits, type Sector } from '../../../lib/checkout.ts';
+interface Props { sector: Sector; heading?: boolean; table?: boolean }
+const { sector, heading = true, table = true } = Astro.props;
+const many = sector.packages.length > 1;
+// Every outlet across the sector's packages, once, with the tiers that include it.
+const rows = new Map<string, { o: Sector['packages'][number]['outlets'][number]; tiers: string[] }>();
+for (const p of sector.packages) for (const o of p.outlets) {
+  const r = rows.get(o.name) ?? { o, tiers: [] };
+  r.tiers.push(p.tier); rows.set(o.name, r);
+}
+---
+<section class="kdw-sector" id={sector.slug}>
+  {heading && <h2 class="kdw-h2">{sector.title}</h2>}
+  <div class={`kdw-cards ${many ? 'kdw-cards--many' : ''}`}>
+    {sector.packages.map(p => (
+      <article class="kdw-card">
+        <p class="kdw-tier">{p.tier}</p>
+        <h3 class="kdw-name">{p.name}</h3>
+        <p class="kdw-price">{money(p.price)}<span> per release</span></p>
+        <ul class="kdw-list">
+          {p.outlets.map(o => <li>{o.name}{o.dr ? <span class="kdw-dr"> DR {o.dr}</span> : null}</li>)}
+          {p.includes.map(i => <li class="kdw-inc">{i}</li>)}
+        </ul>
+        <a class="kdw-btn" href={p.checkoutUrl} rel="noopener">Order {p.name}</a>
+      </article>
+    ))}
+  </div>
+  {!table && <p class="kdw-more"><a href={`/wire/${sector.slug}/`}>See every {sector.label} outlet with Domain Rating and traffic →</a></p>}
+  {table && <div class="kdw-table-wrap">
+    <table class="kdw-table">
+      <caption>Where your release is published</caption>
+      <thead><tr><th scope="col">Outlet</th><th scope="col">Domain Rating</th><th scope="col">Organic visits / month</th>{many && <th scope="col">Included in</th>}</tr></thead>
+      <tbody>
+        {[...rows.values()].map(({ o, tiers }) => (
+          <tr>
+            <th scope="row"><a href={o.url} target="_blank" rel="noopener nofollow">{o.name}</a>{o.note && <small>{o.note}</small>}</th>
+            <td data-label="Domain Rating">{o.dr ?? '–'}</td>
+            <td data-label="Organic visits / month">{visits(o.traffic) || '–'}</td>
+            {many && <td data-label="Included in">{tiers.join(', ')}</td>}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="kdw-source">Domain Rating and organic visits: Ahrefs, November 2026. Link attributes and labels are set by each publisher.</p>
+  </div>}
+</section>
+<style is:global>
+  .kdw-sector{max-width:1180px;margin:0 auto;padding:40px 20px;color:#fff}
+  .kdw-h2{font-family:"Work Sans",sans-serif;font-size:36px;line-height:1.2;margin:0 0 24px;text-align:center;color:#fff}
+  .kdw-cards{display:grid;gap:20px;grid-template-columns:minmax(0,440px);justify-content:center}
+  .kdw-cards--many{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .kdw-card{display:flex;flex-direction:column;border-radius:32px;padding:28px;background:#1a1b1c;border:1px solid #2a2b2d}
+  .kdw-tier{margin:0;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#a6a7ab}
+  .kdw-card .kdw-name{font-family:"Work Sans",sans-serif;margin:6px 0 6px;font-size:26px;color:#fff}
+  .kdw-price{font-family:"Work Sans",sans-serif;margin:0 0 18px;font-size:36px;font-weight:700;color:#DEFF60}
+  .kdw-price span{font-size:14px;font-weight:400;color:#a6a7ab}
+  .kdw-list{list-style:none;margin:0 0 24px;padding:0;flex:1}
+  .kdw-list li{padding:7px 0 7px 24px;position:relative;border-top:1px solid #2a2b2d;font-size:15px;line-height:1.45;color:#fff}
+  .kdw-list li::before{content:"✓";position:absolute;left:0;color:#DEFF60;font-weight:700}
+  .kdw-list li.kdw-inc{color:#c9cacd}
+  .kdw-dr{color:#a6a7ab;font-size:13px}
+  .kdw-btn{display:block;text-align:center;background:#DEFF60;color:#000 !important;border-radius:40px;padding:14px 18px;font-weight:600;font-size:16px;text-decoration:none}
+  .kdw-btn:hover,.kdw-btn:focus-visible{background:#fff}
+  .kdw-table-wrap{margin-top:40px}
+  .kdw-table{border:0 !important;width:100%;border-collapse:collapse;font-size:15px;color:#fff;background:transparent}
+  .kdw-table caption{text-align:left;font-weight:700;font-size:20px;margin-bottom:12px;color:#fff}
+  .kdw-table th,.kdw-table td{padding:12px;border:0;border-bottom:1px solid #2a2b2d;text-align:left;vertical-align:top;background:transparent;color:#fff}
+  .kdw-table thead th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#a6a7ab}
+  .kdw-table tbody th a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  .kdw-table tbody th small{display:block;font-weight:400;color:#a6a7ab;margin-top:2px}
+  .kdw-more{text-align:center;margin:20px 0 0}
+  .kdw-more a{color:#DEFF60}
+  .kdw-source{font-size:13px;color:#a6a7ab;margin-top:12px}
+  @media (max-width:640px){
+    .kdw-sector{padding:28px 16px}
+    .kdw-h2{font-size:28px}
+    .kdw-card{padding:22px;border-radius:24px}
+    .kdw-table thead{display:none}
+    .kdw-table tr{border-left:0;border-right:0;display:block;border-bottom:1px solid #2a2b2d;padding:10px 0}
+    .kdw-table th,.kdw-table td{display:block;border:0;padding:3px 0}
+    .kdw-table td::before{content:attr(data-label) ": ";color:#a6a7ab}
+  }
+</style>
