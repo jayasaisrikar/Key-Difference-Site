@@ -27,23 +27,24 @@
     "mock:wp": "node --experimental-strip-types tests/mock-wp.ts"
   },
   "dependencies": {
-    "astro": "^5.0.0",
     "@astrojs/node": "^9.0.0",
     "@astrojs/react": "^4.0.0",
+    "@astrojs/vercel": "^8.2.11",
     "@keystatic/astro": "5.2.0",
     "@keystatic/core": "0.5.51",
+    "astro": "^5.0.0",
+    "cheerio": "^1.1.2",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "cheerio": "^1.1.2"
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.0",
-    "typescript": "^5.8.0",
+    "@types/node": "^22.0.0",
+    "@types/pngjs": "^6.0.5",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "playwright": "^1.56.0",
     "pngjs": "^7.0.0",
-    "@types/pngjs": "^6.0.5",
-    "@types/node": "^22.0.0"
+    "typescript": "^5.8.0"
   }
 }

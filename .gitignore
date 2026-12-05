@@ -7,3 +7,4 @@ reports/
 # Over GitHub 100MB limit
 public/wp-content/uploads/2022/08/Forward__KDM__Utopian-Video-2.mp4-Google-Drive_2.mp4
 .DS_Store
+.vercel
