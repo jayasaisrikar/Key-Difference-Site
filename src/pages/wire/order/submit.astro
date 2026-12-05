@@ -1,0 +1,85 @@
+---
+// After a Stripe payment, the client submits their press release here (Stripe redirects with ?session_id=...).
+// Shown and accepted only for a real paid order of ours, once per payment: see src/lib/order.ts.
+import WireLayout from '../../../layouts/WireLayout.astro';
+import { lookupOrder, markSubmitted, readSubmission, forward, FIELDS, MAX_IMAGE, type FieldName } from '../../../lib/order.ts';
+import { money } from '../../../lib/checkout.ts';
+export const prerender = false;
+
+const url = new URL(Astro.request.url);
+let sessionId = url.searchParams.get('session_id');
+let form: FormData | null = null;
+if (Astro.request.method === 'POST') {
+  try { form = await Astro.request.formData(); } catch { form = null; }
+  sessionId = String(form?.get('session_id') ?? '');
+}
+const lookup = await lookupOrder(sessionId);
+let state: 'form' | 'done' | 'already' | 'blocked' | 'failed' = lookup.ok ? (lookup.order.submittedAt ? 'already' : 'form') : 'blocked';
+let errors: Partial<Record<string, string>> = {};
+let values: Record<string, string> = {};
+if (lookup.ok) values = { first_name: lookup.order.name, email: lookup.order.email };
+
+if (lookup.ok && state === 'form' && form) {
+  const read = await readSubmission(form);
+  errors = read.errors; values = read.values;
+  if (read.submission) {
+    // Re-checked with Stripe on this request (lookupOrder above); forward, then record the submission on the payment.
+    if (await forward(lookup.order, read.submission)) { await markSubmitted(lookup.order); state = 'done'; }
+    else state = 'failed';
+  }
+}
+if (!lookup.ok) Astro.response.status = lookup.status;
+else if (state === 'failed') Astro.response.status = 502;
+else if (Object.keys(errors).length) Astro.response.status = 422;
+const blockedText = !lookup.ok && lookup.reason === 'config'
+  ? 'Online submission is being set up. Please email your release to wire@keydifference.com and we will take it from there.'
+  : 'This page opens after you pay for a package. If you have paid, use the link from your Stripe confirmation, or email wire@keydifference.com with your receipt.';
+const fields = Object.entries(FIELDS) as [FieldName, (typeof FIELDS)[FieldName]][];
+---
+<WireLayout title="Submit your press release | KEY Difference Wire" description="Submit your press release after ordering a KEY Difference Wire package.">
+  <Fragment slot="head"><meta name="robots" content="noindex, nofollow" /></Fragment>
+  <div class="kdw-order">
+    {state === 'blocked' && <><h1>Submit your press release</h1><p>{blockedText}</p><p><a href="/wire/pricing/">See packages</a></p></>}
+    {state === 'already' && <><h1>We already have your release</h1><p>The release for this order was submitted. To change it, reply to the confirmation email or write to <a href="mailto:wire@keydifference.com">wire@keydifference.com</a>.</p></>}
+    {state === 'done' && <><h1>Thank you. Your release is in.</h1><p>We sent a confirmation to {lookup.ok && lookup.order.email}. We'll review it against our <a href="/wire/editorial-guidelines/">editorial guidelines</a>, then publish and send your placement report.</p></>}
+    {state === 'failed' && <><h1>That didn't go through</h1><p>Your payment is fine, but we couldn't save the release. Please try again in a minute, or email it to <a href="mailto:wire@keydifference.com">wire@keydifference.com</a>.</p></>}
+    {(state === 'form' || state === 'failed') && lookup.ok && (
+      <>
+        {state === 'form' && <h1>Submit your press release</h1>}
+        <p class="kdw-paid">Paid: <strong>{lookup.order.packageName}</strong> · {money(lookup.order.amount)} {lookup.order.currency}{lookup.order.company && <> · {lookup.order.company}</>}</p>
+        <p>Please make sure the release follows our <a href="/wire/editorial-guidelines/">editorial guidelines</a>.</p>
+        <form method="post" enctype="multipart/form-data" class="kdw-form" novalidate>
+          <input type="hidden" name="session_id" value={lookup.order.sessionId} />
+          {fields.map(([name, f]) => (
+            <label class={'area' in f ? 'kdw-wide' : ''}>
+              <span>{f.label}{f.required && ' *'}</span>
+              {'area' in f
+                ? <textarea name={name} rows={f.area} maxlength={f.max} required={f.required}>{values[name] ?? ''}</textarea>
+                : <input name={name} type={'type' in f ? f.type : 'text'} maxlength={f.max} required={f.required} value={values[name] ?? ''} />}
+              {errors[name] && <em>{errors[name]}</em>}
+            </label>
+          ))}
+          <label class="kdw-check"><input type="checkbox" name="post_immediately" /> <span>Publish as soon as possible</span></label>
+          <label class="kdw-wide"><span>Featured image (JPG, PNG or WebP, up to {MAX_IMAGE / 1024 / 1024} MB)</span><input type="file" name="featured_image" accept="image/jpeg,image/png,image/webp" />{errors.featured_image && <em>{errors.featured_image}</em>}</label>
+          <button type="submit" class="kdw-btn">Submit press release</button>
+        </form>
+      </>
+    )}
+  </div>
+</WireLayout>
+<style is:global>
+  .kdw-order{max-width:820px;margin:0 auto;padding:64px 20px 80px;color:#e4e4e7;font-size:16px;line-height:1.6}
+  .kdw-order h1{font-family:"Work Sans",sans-serif;font-size:40px;line-height:1.15;color:#fff;margin:0 0 16px}
+  .kdw-order a{color:#DEFF60}
+  .kdw-paid{background:#1a1b1c;border:1px solid #2a2b2d;border-radius:16px;padding:14px 18px;color:#fff}
+  .kdw-form{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;margin-top:24px}
+  .kdw-form label{display:flex;flex-direction:column;gap:6px;color:#fff;font-size:14px}
+  .kdw-form .kdw-wide{grid-column:1/-1}
+  .kdw-form input,.kdw-form textarea{background:#111;border:1px solid #3a3b3e;border-radius:10px;color:#fff;padding:11px 12px;font:inherit;font-size:15px;width:100%;box-sizing:border-box}
+  .kdw-form input:focus,.kdw-form textarea:focus{outline:2px solid #DEFF60;outline-offset:1px}
+  .kdw-form em{color:#ff8a80;font-style:normal;font-size:13px}
+  .kdw-form .kdw-check{flex-direction:row;align-items:center;grid-column:1/-1}
+  .kdw-form .kdw-check input{width:auto}
+  .kdw-form .kdw-btn{grid-column:1/-1;border:0;cursor:pointer;display:block;text-align:center;background:#DEFF60;color:#000;border-radius:40px;padding:14px 18px;font-weight:600;font-size:16px}
+  @media (max-width:640px){.kdw-form{grid-template-columns:1fr}.kdw-order h1{font-size:30px}.kdw-order{padding-top:40px}}
+</style>

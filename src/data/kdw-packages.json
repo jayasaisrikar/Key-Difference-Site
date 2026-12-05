@@ -49,7 +49,8 @@
             "Release edited to each outlet's rules",
             "AI-visibility check: what ChatGPT, Perplexity and Gemini say about you, before and after",
             "Placement report with live links"
-          ]
+          ],
+          "paymentLinkId": "plink_1UjQTjJ3FajiJ5OHta554x3u"
         },
         {
           "id": "AI-2",
@@ -92,7 +93,8 @@
             "Release edited to each outlet's rules",
             "AI-visibility check (ChatGPT, Perplexity, Gemini), before and after",
             "Placement report with live links"
-          ]
+          ],
+          "paymentLinkId": "plink_1UjQTlJ3FajiJ5OHQIW712if"
         },
         {
           "id": "AI-3",
@@ -153,7 +155,8 @@
             "Everything in AI Sector, plus HackerNoon and The Decoder",
             "AI-visibility check (ChatGPT, Perplexity, Gemini), before and after",
             "Placement report with live links"
-          ]
+          ],
+          "paymentLinkId": "plink_1UjQTnJ3FajiJ5OHgUi403vF"
         }
       ]
     },
@@ -192,7 +195,8 @@
             "Release edited to each outlet's rules",
             "AI-visibility check: what ChatGPT, Perplexity and Gemini say about you, before and after",
             "Placement report with live links"
-          ]
+          ],
+          "paymentLinkId": "plink_1UjQTpJ3FajiJ5OHXje1Oxz5"
         }
       ]
     },
@@ -232,7 +236,8 @@
             "Release edited to each outlet's rules",
             "AI-visibility check (ChatGPT, Perplexity, Gemini), before and after",
             "Placement report with live links"
-          ]
+          ],
+          "paymentLinkId": "plink_1UjQTrJ3FajiJ5OHFQjEY0yK"
         }
       ]
     },
@@ -263,18 +268,54 @@
             "Release edited to the outlet's rules",
             "AI-visibility check (ChatGPT, Perplexity, Gemini), before and after",
             "Placement report with live links"
-          ]
+          ],
+          "paymentLinkId": "plink_1UjQTtJ3FajiJ5OHutvUrx7N"
         }
       ]
     }
   ],
   "legacy": {
-    "woo-9169": "https://buy.stripe.com/6oUfZig6p3A84mk0EybV602",
-    "woo-9168": "https://buy.stripe.com/9B614o1bv6Mk5qo0EybV603",
-    "woo-9167": "https://buy.stripe.com/bJefZif2l4Ec9GE9b4bV604",
-    "woo-17150": "https://buy.stripe.com/8x2fZi2fz5Ig9GE870bV605",
-    "woo-18137": "https://buy.stripe.com/6oU00kaM57Qo1a82MGbV606",
-    "woo-18138": "https://buy.stripe.com/fZu00k3jDgmU3ig0EybV607",
-    "woo-18139": "https://buy.stripe.com/3cIaEYaM5daIbOM72WbV608"
+    "woo-9169": {
+      "name": "Launch Visibility",
+      "price": 1040,
+      "url": "https://buy.stripe.com/6oUfZig6p3A84mk0EybV602",
+      "paymentLinkId": "plink_1UjQTUJ3FajiJ5OHrnZhESfz"
+    },
+    "woo-9168": {
+      "name": "SEO Boost",
+      "price": 3900,
+      "url": "https://buy.stripe.com/9B614o1bv6Mk5qo0EybV603",
+      "paymentLinkId": "plink_1UjQTWJ3FajiJ5OHhe1yOtob"
+    },
+    "woo-9167": {
+      "name": "Momentum & Buzz",
+      "price": 6900,
+      "url": "https://buy.stripe.com/bJefZif2l4Ec9GE9b4bV604",
+      "paymentLinkId": "plink_1UjQTYJ3FajiJ5OHNQvTqRLN"
+    },
+    "woo-17150": {
+      "name": "A-list",
+      "price": 14000,
+      "url": "https://buy.stripe.com/8x2fZi2fz5Ig9GE870bV605",
+      "paymentLinkId": "plink_1UjQTbJ3FajiJ5OHHPE3XMfd"
+    },
+    "woo-18137": {
+      "name": "Web3 Gaming",
+      "price": 3700,
+      "url": "https://buy.stripe.com/6oU00kaM57Qo1a82MGbV606",
+      "paymentLinkId": "plink_1UjQTdJ3FajiJ5OHGeEzIgBB"
+    },
+    "woo-18138": {
+      "name": "FinTech",
+      "price": 3000,
+      "url": "https://buy.stripe.com/fZu00k3jDgmU3ig0EybV607",
+      "paymentLinkId": "plink_1UjQTfJ3FajiJ5OH2GyGxg2o"
+    },
+    "woo-18139": {
+      "name": "Casino",
+      "price": 11000,
+      "url": "https://buy.stripe.com/3cIaEYaM5daIbOM72WbV608",
+      "paymentLinkId": "plink_1UjQThJ3FajiJ5OHWVY72Dl9"
+    }
   }
 }
